@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T23:16:32Z",
+ "updated": "2026-11-28T23:26:43Z",
  "months": {
   "2026-11": {
    "requests": {
@@ -7,7 +7,9 @@
     "All I Want for Christmas Is You": 2,
     "Taylor Swift Compilation": 1,
     "Dance Mode": 1,
-    "disney mashup": 1
+    "disney mashup": 1,
+    "The Greatest Show": 1,
+    "You're Welcome": 1
    },
    "plays": {
     "How Far I'll Go from Moana": 1,
@@ -18,19 +20,19 @@
     "Little Drummer Boy": 1,
     "Santa Shark": 2,
     "Best of Frozen v2": 1,
-    "disney mashup": 1,
+    "disney mashup": 2,
     "You're Welcome": 2,
     "The Polar Express": 2,
     "Hot Chocolate": 2,
     "Encanto Compilation": 1,
-    "Dance Mode": 1,
+    "Dance Mode": 2,
     "Pirates": 2,
     "Rudolph The Red-Nosed Reindeer": 1,
     "Sleigh Ride": 1,
     "Shake The Snow Globe": 1,
     "Taylor Swift Compilation": 1
    },
-   "totalRequests": 6,
+   "totalRequests": 8,
    "nights": {
     "2026-11-28": {
      "requests": {
@@ -38,7 +40,9 @@
       "All I Want for Christmas Is You": 2,
       "Taylor Swift Compilation": 1,
       "Dance Mode": 1,
-      "disney mashup": 1
+      "disney mashup": 1,
+      "The Greatest Show": 1,
+      "You're Welcome": 1
      },
      "plays": {
       "How Far I'll Go from Moana": 1,
@@ -49,19 +53,19 @@
       "Little Drummer Boy": 1,
       "Santa Shark": 2,
       "Best of Frozen v2": 1,
-      "disney mashup": 1,
+      "disney mashup": 2,
       "You're Welcome": 2,
       "The Polar Express": 2,
       "Hot Chocolate": 2,
       "Encanto Compilation": 1,
-      "Dance Mode": 1,
+      "Dance Mode": 2,
       "Pirates": 2,
       "Rudolph The Red-Nosed Reindeer": 1,
       "Sleigh Ride": 1,
       "Shake The Snow Globe": 1,
       "Taylor Swift Compilation": 1
      },
-     "totalRequests": 6
+     "totalRequests": 8
     }
    }
   }
