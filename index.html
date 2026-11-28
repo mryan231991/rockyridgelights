@@ -500,7 +500,16 @@ function viewerId() {
 /* ---------- State ---------- */
 let show = null, failures = 0, filterCat = 'All', query = '', busy = false;
 const tonightKey = () => 'rrl-mine-' + new Date(Date.now() - 6 * 3600e3).toISOString().slice(0, 10); // show night (rolls over at 6 AM)
-let mine = store.get(tonightKey(), []);   // song names this phone requested tonight
+// This phone's requests still waiting or playing: [{name, at}]. Old saves were plain names — treat as stale.
+let mine = store.get(tonightKey(), []).map((m) => typeof m === 'string' ? { name: m, at: 0 } : m);
+const isMineName = (n) => !!n && mine.some((m) => m.name === n);
+function addMine(name) { mine = [...mine.filter((m) => m.name !== name), { name, at: Date.now() }]; if (!DEMO) store.set(tonightKey(), mine); }
+// Once a request has played (no longer queued or playing), forget it so someone else's later
+// request for the same song isn't labeled "Yours". 90 s grace covers the gap right after requesting.
+function pruneMine(queued, nowName) {
+  const keep = mine.filter((m) => queued.has(m.name) || m.name === nowName || Date.now() - m.at < 90e3);
+  if (keep.length !== mine.length) { mine = keep; if (!DEMO) store.set(tonightKey(), mine); }
+}
 let lastPlaying = null;
 const openGroups = store.get('rrl-open', {});
 
@@ -549,9 +558,10 @@ function render() {
   } else img?.remove();
   setGlow(np?.imageUrl || null);
   const nowName = np?.name || show.playingNow;
-  $('npMine').hidden = !(nowName && mine.includes(nowName));
+  pruneMine(new Set((show.requests || []).map((r) => r.sequence?.name).filter(Boolean)), nowName);
+  $('npMine').hidden = !isMineName(nowName);
   if (nowName && nowName !== lastPlaying) {
-    if (lastPlaying !== null && mine.includes(nowName)) { toast('🎉 Your song is playing now!', 'ok', 5000); navigator.vibrate?.([200, 100, 200]); }
+    if (lastPlaying !== null && isMineName(nowName)) { toast('🎉 Your song is playing now!', 'ok', 5000); navigator.vibrate?.([200, 100, 200]); }
     if (lastPlaying) notePlay(lastPlaying, Date.now());   // the song that just finished
     lastPlaying = nowName;
   }
@@ -570,7 +580,7 @@ function render() {
       const s = seqByName(r.sequence?.name) || {};
       const eta = i === 0 ? 'Next' : fmtMin(wait);
       wait += s.duration || 210;
-      const isMine = mine.includes(r.sequence?.name);
+      const isMine = isMineName(r.sequence?.name);
       return `<li class="${isMine ? 'mine' : ''}"><span class="pos">${i + 1}</span>
         ${r.sequence?.imageUrl ? `<img src="${esc(r.sequence.imageUrl)}" alt="" loading="lazy">` : '<span class="qimg"></span>'}
         <span class="qt"><b>${esc(r.sequence?.displayName || r.sequence?.name)}</b><small>${esc(r.sequence?.artist || '')}</small></span>
@@ -632,7 +642,7 @@ function renderSongs(voting) {
   let html = '<div class="rows">';
   for (const s of rows) {
     const off = isUnavailable(s) || p.viewerPageViewOnly;
-    const isMine = !voting && mine.includes(s.name) && queued.has(s.name);
+    const isMine = !voting && isMineName(s.name) && queued.has(s.name);
     const taken = !voting && !off && !isMine && (queued.has(s.name) || s.name === nowName);
     const hint = off && !p.viewerPageViewOnly ? `<em>${(s.visibilityCount ?? 0) > 0 ? 'Available again soon' : 'Back next show'}</em>`
       : isMine ? '<em>In line ✓</em>'
@@ -735,7 +745,7 @@ function demoPick(name) {
   const sq = seqByName(name);
   if (DEMO === 'vote') { demo.votes[name] = (demo.votes[name] || 0) + 1; toast('🗳️ Vote counted! (demo)', 'ok'); }
   else if (demo.queue.some((q) => q.name === name) || demo.now.name === name) { toast(ERRORS.SEQUENCE_REQUESTED(), 'err'); return; }
-  else { demo.queue.push(sq); mine = [...new Set([...mine, name])]; toast(S.okMsg + ' (demo)', 'ok'); }
+  else { demo.queue.push(sq); addMine(name); toast(S.okMsg + ' (demo)', 'ok'); }
   applyDemo(show); renderedKey = ''; render();
 }
 $('demoPill').hidden = !DEMO;
@@ -754,7 +764,7 @@ async function pick(name, rowEl) {
     const err = res?.errors?.[0]?.message;
     if (err) { toast((ERRORS[err] || (() => 'Something went wrong. Please try again.'))(), 'err'); return; }
     if (voting) toast('🗳️ Vote counted!', 'ok');
-    else { toast(S.okMsg, 'ok'); mine = [...new Set([...mine, name])]; store.set(tonightKey(), mine); countEvent('request/' + name); }
+    else { toast(S.okMsg, 'ok'); addMine(name); countEvent('request/' + name); }
     await refresh();
   } catch (e) {
     if (e.message === 'CANCELLED') return;
