@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T22:56:11Z",
+ "updated": "2026-11-28T23:06:21Z",
  "months": {
   "2026-11": {
    "requests": {
@@ -11,16 +11,19 @@
     "KPOP Demon Hunters": 3,
     "Feliz Navidad": 1,
     "All I Want for Christmas Is You": 1,
-    "PSA_Santa": 2,
+    "PSA_Santa": 3,
     "Little Drummer Boy": 1,
     "Santa Shark": 1,
     "Best of Frozen v2": 1,
     "disney mashup": 1,
     "You're Welcome": 2,
-    "The Polar Express": 1,
+    "The Polar Express": 2,
     "Hot Chocolate": 1,
     "Encanto Compilation": 1,
-    "Dance Mode": 1
+    "Dance Mode": 1,
+    "Pirates": 2,
+    "Rudolph The Red-Nosed Reindeer": 1,
+    "Sleigh Ride": 1
    },
    "totalRequests": 2,
    "nights": {
@@ -34,16 +37,19 @@
       "KPOP Demon Hunters": 3,
       "Feliz Navidad": 1,
       "All I Want for Christmas Is You": 1,
-      "PSA_Santa": 2,
+      "PSA_Santa": 3,
       "Little Drummer Boy": 1,
       "Santa Shark": 1,
       "Best of Frozen v2": 1,
       "disney mashup": 1,
       "You're Welcome": 2,
-      "The Polar Express": 1,
+      "The Polar Express": 2,
       "Hot Chocolate": 1,
       "Encanto Compilation": 1,
-      "Dance Mode": 1
+      "Dance Mode": 1,
+      "Pirates": 2,
+      "Rudolph The Red-Nosed Reindeer": 1,
+      "Sleigh Ride": 1
      },
      "totalRequests": 2
     }
