@@ -1,27 +1,29 @@
 {
- "updated": "2026-11-28T23:26:43Z",
+ "updated": "2026-11-28T23:36:53Z",
  "months": {
   "2026-11": {
    "requests": {
     "Feliz Navidad": 1,
-    "All I Want for Christmas Is You": 2,
+    "All I Want for Christmas Is You": 3,
     "Taylor Swift Compilation": 1,
     "Dance Mode": 1,
     "disney mashup": 1,
     "The Greatest Show": 1,
-    "You're Welcome": 1
+    "You're Welcome": 1,
+    "Best of Frozen v2": 1,
+    "9 to 5": 1
    },
    "plays": {
     "How Far I'll Go from Moana": 1,
     "KPOP Demon Hunters": 3,
     "Feliz Navidad": 1,
-    "All I Want for Christmas Is You": 1,
+    "All I Want for Christmas Is You": 2,
     "PSA_Santa": 4,
     "Little Drummer Boy": 1,
     "Santa Shark": 2,
     "Best of Frozen v2": 1,
     "disney mashup": 2,
-    "You're Welcome": 2,
+    "You're Welcome": 3,
     "The Polar Express": 2,
     "Hot Chocolate": 2,
     "Encanto Compilation": 1,
@@ -30,31 +32,34 @@
     "Rudolph The Red-Nosed Reindeer": 1,
     "Sleigh Ride": 1,
     "Shake The Snow Globe": 1,
-    "Taylor Swift Compilation": 1
+    "Taylor Swift Compilation": 1,
+    "The Greatest Show": 1
    },
-   "totalRequests": 8,
+   "totalRequests": 11,
    "nights": {
     "2026-11-28": {
      "requests": {
       "Feliz Navidad": 1,
-      "All I Want for Christmas Is You": 2,
+      "All I Want for Christmas Is You": 3,
       "Taylor Swift Compilation": 1,
       "Dance Mode": 1,
       "disney mashup": 1,
       "The Greatest Show": 1,
-      "You're Welcome": 1
+      "You're Welcome": 1,
+      "Best of Frozen v2": 1,
+      "9 to 5": 1
      },
      "plays": {
       "How Far I'll Go from Moana": 1,
       "KPOP Demon Hunters": 3,
       "Feliz Navidad": 1,
-      "All I Want for Christmas Is You": 1,
+      "All I Want for Christmas Is You": 2,
       "PSA_Santa": 4,
       "Little Drummer Boy": 1,
       "Santa Shark": 2,
       "Best of Frozen v2": 1,
       "disney mashup": 2,
-      "You're Welcome": 2,
+      "You're Welcome": 3,
       "The Polar Express": 2,
       "Hot Chocolate": 2,
       "Encanto Compilation": 1,
@@ -63,9 +68,10 @@
       "Rudolph The Red-Nosed Reindeer": 1,
       "Sleigh Ride": 1,
       "Shake The Snow Globe": 1,
-      "Taylor Swift Compilation": 1
+      "Taylor Swift Compilation": 1,
+      "The Greatest Show": 1
      },
-     "totalRequests": 8
+     "totalRequests": 11
     }
    }
   }
