@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T22:46:01Z",
+ "updated": "2026-11-28T22:56:11Z",
  "months": {
   "2026-11": {
    "requests": {
@@ -18,7 +18,9 @@
     "disney mashup": 1,
     "You're Welcome": 2,
     "The Polar Express": 1,
-    "Hot Chocolate": 1
+    "Hot Chocolate": 1,
+    "Encanto Compilation": 1,
+    "Dance Mode": 1
    },
    "totalRequests": 2,
    "nights": {
@@ -39,7 +41,9 @@
       "disney mashup": 1,
       "You're Welcome": 2,
       "The Polar Express": 1,
-      "Hot Chocolate": 1
+      "Hot Chocolate": 1,
+      "Encanto Compilation": 1,
+      "Dance Mode": 1
      },
      "totalRequests": 2
     }
