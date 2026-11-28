@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T22:15:29Z",
+ "updated": "2026-11-28T22:25:39Z",
  "months": {
   "2026-11": {
    "requests": {
@@ -8,11 +8,13 @@
    },
    "plays": {
     "How Far I'll Go from Moana": 1,
-    "KPOP Demon Hunters": 2,
+    "KPOP Demon Hunters": 3,
     "Feliz Navidad": 1,
     "All I Want for Christmas Is You": 1,
     "PSA_Santa": 1,
-    "Little Drummer Boy": 1
+    "Little Drummer Boy": 1,
+    "Santa Shark": 1,
+    "Best of Frozen v2": 1
    },
    "totalRequests": 2,
    "nights": {
@@ -23,11 +25,13 @@
      },
      "plays": {
       "How Far I'll Go from Moana": 1,
-      "KPOP Demon Hunters": 2,
+      "KPOP Demon Hunters": 3,
       "Feliz Navidad": 1,
       "All I Want for Christmas Is You": 1,
       "PSA_Santa": 1,
-      "Little Drummer Boy": 1
+      "Little Drummer Boy": 1,
+      "Santa Shark": 1,
+      "Best of Frozen v2": 1
      },
      "totalRequests": 2
     }
