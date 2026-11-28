@@ -1,57 +1,67 @@
 {
- "updated": "2026-11-28T23:06:21Z",
+ "updated": "2026-11-28T23:16:32Z",
  "months": {
   "2026-11": {
    "requests": {
     "Feliz Navidad": 1,
-    "All I Want for Christmas Is You": 1
+    "All I Want for Christmas Is You": 2,
+    "Taylor Swift Compilation": 1,
+    "Dance Mode": 1,
+    "disney mashup": 1
    },
    "plays": {
     "How Far I'll Go from Moana": 1,
     "KPOP Demon Hunters": 3,
     "Feliz Navidad": 1,
     "All I Want for Christmas Is You": 1,
-    "PSA_Santa": 3,
+    "PSA_Santa": 4,
     "Little Drummer Boy": 1,
-    "Santa Shark": 1,
+    "Santa Shark": 2,
     "Best of Frozen v2": 1,
     "disney mashup": 1,
     "You're Welcome": 2,
     "The Polar Express": 2,
-    "Hot Chocolate": 1,
+    "Hot Chocolate": 2,
     "Encanto Compilation": 1,
     "Dance Mode": 1,
     "Pirates": 2,
     "Rudolph The Red-Nosed Reindeer": 1,
-    "Sleigh Ride": 1
+    "Sleigh Ride": 1,
+    "Shake The Snow Globe": 1,
+    "Taylor Swift Compilation": 1
    },
-   "totalRequests": 2,
+   "totalRequests": 6,
    "nights": {
     "2026-11-28": {
      "requests": {
       "Feliz Navidad": 1,
-      "All I Want for Christmas Is You": 1
+      "All I Want for Christmas Is You": 2,
+      "Taylor Swift Compilation": 1,
+      "Dance Mode": 1,
+      "disney mashup": 1
      },
      "plays": {
       "How Far I'll Go from Moana": 1,
       "KPOP Demon Hunters": 3,
       "Feliz Navidad": 1,
       "All I Want for Christmas Is You": 1,
-      "PSA_Santa": 3,
+      "PSA_Santa": 4,
       "Little Drummer Boy": 1,
-      "Santa Shark": 1,
+      "Santa Shark": 2,
       "Best of Frozen v2": 1,
       "disney mashup": 1,
       "You're Welcome": 2,
       "The Polar Express": 2,
-      "Hot Chocolate": 1,
+      "Hot Chocolate": 2,
       "Encanto Compilation": 1,
       "Dance Mode": 1,
       "Pirates": 2,
       "Rudolph The Red-Nosed Reindeer": 1,
-      "Sleigh Ride": 1
+      "Sleigh Ride": 1,
+      "Shake The Snow Globe": 1,
+      "Taylor Swift Compilation": 1
      },
-     "totalRequests": 2
+     "totalRequests": 6
     }
    }
   }
