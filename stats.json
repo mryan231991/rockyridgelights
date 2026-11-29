@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T01:16:46Z",
+ "updated": "2026-11-29T01:26:57Z",
  "months": {
   "2026-11": {
    "requests": {
@@ -54,7 +54,9 @@
     "Christmas Can can": 1,
     "Uptown Funk": 1,
     "Don't Start Now": 1,
-    "Shut Up and Dance": 1
+    "Shut Up and Dance": 1,
+    "John William Mashup": 1,
+    "Best of Wicked Part 1 Medley - Final": 1
    },
    "totalRequests": 13,
    "nights": {
@@ -111,7 +113,9 @@
       "Christmas Can can": 1,
       "Uptown Funk": 1,
       "Don't Start Now": 1,
-      "Shut Up and Dance": 1
+      "Shut Up and Dance": 1,
+      "John William Mashup": 1,
+      "Best of Wicked Part 1 Medley - Final": 1
      },
      "totalRequests": 13
     }
