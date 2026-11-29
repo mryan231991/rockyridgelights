@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T00:17:34Z",
+ "updated": "2026-11-29T00:27:45Z",
  "months": {
   "2026-11": {
    "requests": {
@@ -38,7 +38,10 @@
     "Magic": 1,
     "Dont stop the santa man": 1,
     "What Christmas Means to Me": 1,
-    "Merry Christmas": 1
+    "Merry Christmas": 1,
+    "December": 1,
+    "Candy Cane Lane": 1,
+    "Step Into Christmas": 1
    },
    "totalRequests": 11,
    "nights": {
@@ -79,7 +82,10 @@
       "Magic": 1,
       "Dont stop the santa man": 1,
       "What Christmas Means to Me": 1,
-      "Merry Christmas": 1
+      "Merry Christmas": 1,
+      "December": 1,
+      "Candy Cane Lane": 1,
+      "Step Into Christmas": 1
      },
      "totalRequests": 11
     }
