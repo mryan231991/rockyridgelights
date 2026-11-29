@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T22:16:13Z",
+ "updated": "2026-11-29T22:26:23Z",
  "months": {
   "2026-11": {
    "requests": {
@@ -23,7 +23,7 @@
     "PSA_Santa": 13,
     "Little Drummer Boy": 1,
     "Santa Shark": 3,
-    "Best of Frozen v2": 2,
+    "Best of Frozen v2": 3,
     "disney mashup": 3,
     "You're Welcome": 3,
     "The Polar Express": 2,
@@ -135,7 +135,8 @@
       "Santa Shark": 1,
       "How Far I'll Go from Moana": 1,
       "Encanto Compilation": 2,
-      "PSA_Santa": 1
+      "PSA_Santa": 1,
+      "Best of Frozen v2": 1
      },
      "totalRequests": 0
     }
