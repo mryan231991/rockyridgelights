@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T23:17:18Z",
+ "updated": "2026-11-29T23:27:28Z",
  "months": {
   "2026-11": {
    "requests": {
@@ -18,7 +18,7 @@
    "plays": {
     "How Far I'll Go from Moana": 2,
     "KPOP Demon Hunters": 6,
-    "Feliz Navidad": 2,
+    "Feliz Navidad": 3,
     "All I Want for Christmas Is You": 4,
     "PSA_Santa": 16,
     "Little Drummer Boy": 1,
@@ -39,9 +39,9 @@
     "9 to 5": 2,
     "Magic": 1,
     "Dont stop the santa man": 1,
-    "What Christmas Means to Me": 1,
+    "What Christmas Means to Me": 2,
     "Merry Christmas": 2,
-    "December": 1,
+    "December": 2,
     "Candy Cane Lane": 1,
     "Step Into Christmas": 3,
     "Sounding Joy": 1,
@@ -145,7 +145,10 @@
       "Merry Christmas": 1,
       "Shake The Snow Globe": 1,
       "Sleigh Ride": 1,
-      "Step Into Christmas": 2
+      "Step Into Christmas": 2,
+      "What Christmas Means to Me": 1,
+      "Feliz Navidad": 1,
+      "December": 1
      },
      "totalRequests": 0
     }
