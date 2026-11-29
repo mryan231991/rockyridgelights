@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T23:37:39Z",
+ "updated": "2026-11-29T23:47:50Z",
  "months": {
   "2026-11": {
    "requests": {
@@ -20,25 +20,25 @@
     "KPOP Demon Hunters": 6,
     "Feliz Navidad": 3,
     "All I Want for Christmas Is You": 5,
-    "PSA_Santa": 17,
+    "PSA_Santa": 18,
     "Little Drummer Boy": 1,
     "Santa Shark": 4,
     "Best of Frozen v2": 3,
     "disney mashup": 4,
     "You're Welcome": 5,
     "The Polar Express": 3,
-    "Hot Chocolate": 5,
+    "Hot Chocolate": 6,
     "Encanto Compilation": 3,
     "Dance Mode": 3,
     "Pirates": 4,
-    "Rudolph The Red-Nosed Reindeer": 1,
+    "Rudolph The Red-Nosed Reindeer": 2,
     "Sleigh Ride": 2,
     "Shake The Snow Globe": 2,
     "Taylor Swift Compilation": 2,
     "The Greatest Show": 2,
     "9 to 5": 2,
     "Magic": 1,
-    "Dont stop the santa man": 1,
+    "Dont stop the santa man": 2,
     "What Christmas Means to Me": 2,
     "Merry Christmas": 2,
     "December": 2,
@@ -60,7 +60,8 @@
     "Queen Mashup": 1,
     "Danger Zone": 1,
     "Lets Groove": 1,
-    "Believer": 1
+    "Believer": 1,
+    "Christmas Eve Sarajevo": 1
    },
    "totalRequests": 13,
    "nights": {
@@ -135,10 +136,10 @@
       "Santa Shark": 2,
       "How Far I'll Go from Moana": 1,
       "Encanto Compilation": 2,
-      "PSA_Santa": 5,
+      "PSA_Santa": 6,
       "Best of Frozen v2": 1,
       "Dance Mode": 1,
-      "Hot Chocolate": 1,
+      "Hot Chocolate": 2,
       "You're Welcome": 2,
       "Pirates": 2,
       "The Polar Express": 1,
@@ -151,7 +152,10 @@
       "December": 1,
       "The Christmas Song": 1,
       "You Make It Feel Like Christmas": 1,
-      "All I Want for Christmas Is You": 1
+      "All I Want for Christmas Is You": 1,
+      "Rudolph The Red-Nosed Reindeer": 1,
+      "Christmas Eve Sarajevo": 1,
+      "Dont stop the santa man": 1
      },
      "totalRequests": 0
     }
