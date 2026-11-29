@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T23:47:50Z",
+ "updated": "2026-11-29T23:58:00Z",
  "months": {
   "2026-11": {
    "requests": {
@@ -37,14 +37,14 @@
     "Taylor Swift Compilation": 2,
     "The Greatest Show": 2,
     "9 to 5": 2,
-    "Magic": 1,
+    "Magic": 2,
     "Dont stop the santa man": 2,
     "What Christmas Means to Me": 2,
     "Merry Christmas": 2,
     "December": 2,
     "Candy Cane Lane": 1,
     "Step Into Christmas": 3,
-    "Sounding Joy": 1,
+    "Sounding Joy": 2,
     "Kid On Christmas (Innovative Version)": 1,
     "The Christmas Song": 2,
     "It's Beginning To Look a Lot Like Christmas": 1,
@@ -155,7 +155,9 @@
       "All I Want for Christmas Is You": 1,
       "Rudolph The Red-Nosed Reindeer": 1,
       "Christmas Eve Sarajevo": 1,
-      "Dont stop the santa man": 1
+      "Dont stop the santa man": 1,
+      "Sounding Joy": 1,
+      "Magic": 1
      },
      "totalRequests": 0
     }
