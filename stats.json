@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T00:07:24Z",
+ "updated": "2026-11-29T00:17:34Z",
  "months": {
   "2026-11": {
    "requests": {
@@ -17,8 +17,8 @@
     "How Far I'll Go from Moana": 1,
     "KPOP Demon Hunters": 3,
     "Feliz Navidad": 1,
-    "All I Want for Christmas Is You": 3,
-    "PSA_Santa": 6,
+    "All I Want for Christmas Is You": 4,
+    "PSA_Santa": 7,
     "Little Drummer Boy": 1,
     "Santa Shark": 2,
     "Best of Frozen v2": 2,
@@ -36,7 +36,9 @@
     "The Greatest Show": 1,
     "9 to 5": 1,
     "Magic": 1,
-    "Dont stop the santa man": 1
+    "Dont stop the santa man": 1,
+    "What Christmas Means to Me": 1,
+    "Merry Christmas": 1
    },
    "totalRequests": 11,
    "nights": {
@@ -56,8 +58,8 @@
       "How Far I'll Go from Moana": 1,
       "KPOP Demon Hunters": 3,
       "Feliz Navidad": 1,
-      "All I Want for Christmas Is You": 3,
-      "PSA_Santa": 6,
+      "All I Want for Christmas Is You": 4,
+      "PSA_Santa": 7,
       "Little Drummer Boy": 1,
       "Santa Shark": 2,
       "Best of Frozen v2": 2,
@@ -75,7 +77,9 @@
       "The Greatest Show": 1,
       "9 to 5": 1,
       "Magic": 1,
-      "Dont stop the santa man": 1
+      "Dont stop the santa man": 1,
+      "What Christmas Means to Me": 1,
+      "Merry Christmas": 1
      },
      "totalRequests": 11
     }
