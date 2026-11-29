@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T01:26:57Z",
+ "updated": "2026-11-29T01:37:07Z",
  "months": {
   "2026-11": {
    "requests": {
@@ -20,7 +20,7 @@
     "KPOP Demon Hunters": 4,
     "Feliz Navidad": 2,
     "All I Want for Christmas Is You": 4,
-    "PSA_Santa": 10,
+    "PSA_Santa": 11,
     "Little Drummer Boy": 1,
     "Santa Shark": 2,
     "Best of Frozen v2": 2,
@@ -36,7 +36,7 @@
     "Shake The Snow Globe": 1,
     "Taylor Swift Compilation": 1,
     "The Greatest Show": 1,
-    "9 to 5": 1,
+    "9 to 5": 2,
     "Magic": 1,
     "Dont stop the santa man": 1,
     "What Christmas Means to Me": 1,
@@ -56,7 +56,8 @@
     "Don't Start Now": 1,
     "Shut Up and Dance": 1,
     "John William Mashup": 1,
-    "Best of Wicked Part 1 Medley - Final": 1
+    "Best of Wicked Part 1 Medley - Final": 1,
+    "Queen Mashup": 1
    },
    "totalRequests": 13,
    "nights": {
@@ -79,7 +80,7 @@
       "KPOP Demon Hunters": 4,
       "Feliz Navidad": 2,
       "All I Want for Christmas Is You": 4,
-      "PSA_Santa": 10,
+      "PSA_Santa": 11,
       "Little Drummer Boy": 1,
       "Santa Shark": 2,
       "Best of Frozen v2": 2,
@@ -95,7 +96,7 @@
       "Shake The Snow Globe": 1,
       "Taylor Swift Compilation": 1,
       "The Greatest Show": 1,
-      "9 to 5": 1,
+      "9 to 5": 2,
       "Magic": 1,
       "Dont stop the santa man": 1,
       "What Christmas Means to Me": 1,
@@ -115,7 +116,8 @@
       "Don't Start Now": 1,
       "Shut Up and Dance": 1,
       "John William Mashup": 1,
-      "Best of Wicked Part 1 Medley - Final": 1
+      "Best of Wicked Part 1 Medley - Final": 1,
+      "Queen Mashup": 1
      },
      "totalRequests": 13
     }
