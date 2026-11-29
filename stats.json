@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T01:47:16Z",
+ "updated": "2026-11-29T01:57:28Z",
  "months": {
   "2026-11": {
    "requests": {
@@ -20,7 +20,7 @@
     "KPOP Demon Hunters": 4,
     "Feliz Navidad": 2,
     "All I Want for Christmas Is You": 4,
-    "PSA_Santa": 11,
+    "PSA_Santa": 12,
     "Little Drummer Boy": 1,
     "Santa Shark": 2,
     "Best of Frozen v2": 2,
@@ -35,7 +35,7 @@
     "Sleigh Ride": 1,
     "Shake The Snow Globe": 1,
     "Taylor Swift Compilation": 2,
-    "The Greatest Show": 1,
+    "The Greatest Show": 2,
     "9 to 5": 2,
     "Magic": 1,
     "Dont stop the santa man": 1,
@@ -58,7 +58,9 @@
     "John William Mashup": 1,
     "Best of Wicked Part 1 Medley - Final": 1,
     "Queen Mashup": 1,
-    "Danger Zone": 1
+    "Danger Zone": 1,
+    "Lets Groove": 1,
+    "Believer": 1
    },
    "totalRequests": 13,
    "nights": {
@@ -81,7 +83,7 @@
       "KPOP Demon Hunters": 4,
       "Feliz Navidad": 2,
       "All I Want for Christmas Is You": 4,
-      "PSA_Santa": 11,
+      "PSA_Santa": 12,
       "Little Drummer Boy": 1,
       "Santa Shark": 2,
       "Best of Frozen v2": 2,
@@ -96,7 +98,7 @@
       "Sleigh Ride": 1,
       "Shake The Snow Globe": 1,
       "Taylor Swift Compilation": 2,
-      "The Greatest Show": 1,
+      "The Greatest Show": 2,
       "9 to 5": 2,
       "Magic": 1,
       "Dont stop the santa man": 1,
@@ -119,7 +121,9 @@
       "John William Mashup": 1,
       "Best of Wicked Part 1 Medley - Final": 1,
       "Queen Mashup": 1,
-      "Danger Zone": 1
+      "Danger Zone": 1,
+      "Lets Groove": 1,
+      "Believer": 1
      },
      "totalRequests": 13
     }
