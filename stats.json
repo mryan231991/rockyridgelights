@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T00:37:55Z",
+ "updated": "2026-11-29T00:45:48Z",
  "months": {
   "2026-11": {
    "requests": {
@@ -43,7 +43,10 @@
     "Candy Cane Lane": 1,
     "Step Into Christmas": 1,
     "Sounding Joy": 1,
-    "Kid On Christmas (Innovative Version)": 1
+    "Kid On Christmas (Innovative Version)": 1,
+    "The Christmas Song": 1,
+    "It's Beginning To Look a Lot Like Christmas": 1,
+    "Light Of Christmas": 1
    },
    "totalRequests": 11,
    "nights": {
@@ -89,7 +92,10 @@
       "Candy Cane Lane": 1,
       "Step Into Christmas": 1,
       "Sounding Joy": 1,
-      "Kid On Christmas (Innovative Version)": 1
+      "Kid On Christmas (Innovative Version)": 1,
+      "The Christmas Song": 1,
+      "It's Beginning To Look a Lot Like Christmas": 1,
+      "Light Of Christmas": 1
      },
      "totalRequests": 11
     }
