@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T00:27:45Z",
+ "updated": "2026-11-29T00:37:55Z",
  "months": {
   "2026-11": {
    "requests": {
@@ -18,7 +18,7 @@
     "KPOP Demon Hunters": 3,
     "Feliz Navidad": 1,
     "All I Want for Christmas Is You": 4,
-    "PSA_Santa": 7,
+    "PSA_Santa": 8,
     "Little Drummer Boy": 1,
     "Santa Shark": 2,
     "Best of Frozen v2": 2,
@@ -41,7 +41,9 @@
     "Merry Christmas": 1,
     "December": 1,
     "Candy Cane Lane": 1,
-    "Step Into Christmas": 1
+    "Step Into Christmas": 1,
+    "Sounding Joy": 1,
+    "Kid On Christmas (Innovative Version)": 1
    },
    "totalRequests": 11,
    "nights": {
@@ -62,7 +64,7 @@
       "KPOP Demon Hunters": 3,
       "Feliz Navidad": 1,
       "All I Want for Christmas Is You": 4,
-      "PSA_Santa": 7,
+      "PSA_Santa": 8,
       "Little Drummer Boy": 1,
       "Santa Shark": 2,
       "Best of Frozen v2": 2,
@@ -85,7 +87,9 @@
       "Merry Christmas": 1,
       "December": 1,
       "Candy Cane Lane": 1,
-      "Step Into Christmas": 1
+      "Step Into Christmas": 1,
+      "Sounding Joy": 1,
+      "Kid On Christmas (Innovative Version)": 1
      },
      "totalRequests": 11
     }
