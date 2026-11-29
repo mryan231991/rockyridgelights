@@ -11,7 +11,9 @@
     "The Greatest Show": 1,
     "You're Welcome": 1,
     "Best of Frozen v2": 1,
-    "9 to 5": 1
+    "9 to 5": 1,
+    "Santa Shark": 1,
+    "Little Drummer Boy": 1
    },
    "plays": {
     "How Far I'll Go from Moana": 1,
@@ -48,7 +50,7 @@
     "It's Beginning To Look a Lot Like Christmas": 1,
     "Light Of Christmas": 1
    },
-   "totalRequests": 11,
+   "totalRequests": 13,
    "nights": {
     "2026-11-28": {
      "requests": {
@@ -60,7 +62,9 @@
       "The Greatest Show": 1,
       "You're Welcome": 1,
       "Best of Frozen v2": 1,
-      "9 to 5": 1
+      "9 to 5": 1,
+      "Santa Shark": 1,
+      "Little Drummer Boy": 1
      },
      "plays": {
       "How Far I'll Go from Moana": 1,
@@ -97,7 +101,7 @@
       "It's Beginning To Look a Lot Like Christmas": 1,
       "Light Of Christmas": 1
      },
-     "totalRequests": 11
+     "totalRequests": 13
     }
    }
   }
