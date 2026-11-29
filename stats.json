@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T22:26:23Z",
+ "updated": "2026-11-29T22:36:35Z",
  "months": {
   "2026-11": {
    "requests": {
@@ -29,7 +29,7 @@
     "The Polar Express": 2,
     "Hot Chocolate": 4,
     "Encanto Compilation": 3,
-    "Dance Mode": 2,
+    "Dance Mode": 3,
     "Pirates": 2,
     "Rudolph The Red-Nosed Reindeer": 1,
     "Sleigh Ride": 1,
@@ -136,7 +136,8 @@
       "How Far I'll Go from Moana": 1,
       "Encanto Compilation": 2,
       "PSA_Santa": 1,
-      "Best of Frozen v2": 1
+      "Best of Frozen v2": 1,
+      "Dance Mode": 1
      },
      "totalRequests": 0
     }
