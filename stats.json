@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T23:57:14Z",
+ "updated": "2026-11-29T00:07:24Z",
  "months": {
   "2026-11": {
    "requests": {
@@ -18,14 +18,14 @@
     "KPOP Demon Hunters": 3,
     "Feliz Navidad": 1,
     "All I Want for Christmas Is You": 3,
-    "PSA_Santa": 5,
+    "PSA_Santa": 6,
     "Little Drummer Boy": 1,
     "Santa Shark": 2,
     "Best of Frozen v2": 2,
     "disney mashup": 2,
     "You're Welcome": 3,
     "The Polar Express": 2,
-    "Hot Chocolate": 2,
+    "Hot Chocolate": 4,
     "Encanto Compilation": 1,
     "Dance Mode": 2,
     "Pirates": 2,
@@ -34,7 +34,9 @@
     "Shake The Snow Globe": 1,
     "Taylor Swift Compilation": 1,
     "The Greatest Show": 1,
-    "9 to 5": 1
+    "9 to 5": 1,
+    "Magic": 1,
+    "Dont stop the santa man": 1
    },
    "totalRequests": 11,
    "nights": {
@@ -55,14 +57,14 @@
       "KPOP Demon Hunters": 3,
       "Feliz Navidad": 1,
       "All I Want for Christmas Is You": 3,
-      "PSA_Santa": 5,
+      "PSA_Santa": 6,
       "Little Drummer Boy": 1,
       "Santa Shark": 2,
       "Best of Frozen v2": 2,
       "disney mashup": 2,
       "You're Welcome": 3,
       "The Polar Express": 2,
-      "Hot Chocolate": 2,
+      "Hot Chocolate": 4,
       "Encanto Compilation": 1,
       "Dance Mode": 2,
       "Pirates": 2,
@@ -71,7 +73,9 @@
       "Shake The Snow Globe": 1,
       "Taylor Swift Compilation": 1,
       "The Greatest Show": 1,
-      "9 to 5": 1
+      "9 to 5": 1,
+      "Magic": 1,
+      "Dont stop the santa man": 1
      },
      "totalRequests": 11
     }
