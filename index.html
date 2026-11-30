@@ -345,16 +345,16 @@ const SETTINGS = {
   location: { lat: 39.1157, lon: -77.5636 },  // Leesburg, VA (for sunset times)
   showEndText: '9:00 PM',
   // Seasons. Dates are month-day; a season can wrap the new year.
+  // The FPP request recorder reads theme/from/to from here to file stats by season (christmas-2026, ...),
+  // so each year's counts start fresh. Keep each season's "theme: '…', from: '…', to: '…'" together.
   seasons: [
     // from/to = when the page wears this theme. runs/ends = show nights. start = 'sunset' or a 24h time like '17:00'.
     { theme: 'halloween', from: '09-01', to: '11-03', runs: '10-01', ends: '10-31', start: 'sunset',
       eyebrow: '{year} Halloween Light Show', tagline: '8,000 individually controllable RGB lights. Pick a song … if you dare.',
-      restLabel: 'The spirits are resting', icon: '🎃', okMsg: '👻 Added to the queue!',
-      statMonths: ['10'] },   // months whose request stats count toward Fan favorites
+      restLabel: 'The spirits are resting', icon: '🎃', okMsg: '👻 Added to the queue!' },
     { theme: 'christmas', from: '11-04', to: '01-10', runs: '11-28', ends: '01-03', hideEnd: true, start: '17:00',
       eyebrow: '{year} Christmas Light Show', tagline: '20,000 individually controllable RGB lights. Pick a song and watch the house light up.',
-      restLabel: 'The lights are resting', icon: '🎄', okMsg: '🎁 Added to the queue!', featuredCategories: ['Christmas'],
-      statMonths: ['12', '01'] }  // December + the January after it
+      restLabel: 'The lights are resting', icon: '🎄', okMsg: '🎁 Added to the queue!', featuredCategories: ['Christmas'] }
   ],
   offSeason: { theme: 'christmas', eyebrow: 'Rocky Ridge Lights', tagline: 'Thanks for a great season! See you next year.',
     restLabel: 'See you next year', icon: '🎄', okMsg: 'Added to the queue!' }
@@ -822,26 +822,21 @@ async function recordVisit() {
 }
 
 /* ---------- Popularity (stats.json is written nightly by the GitHub request recorder) ---------- */
-let pop = { fav: new Map(), hot: new Map(), total: 0, tonight: 0 }, popScope = 'this season';
+let pop = { fav: new Map(), hot: new Map(), total: 0, tonight: 0 }, popScope = 'this Christmas';
 async function loadStats() {
   try {
     const r = await fetch('stats.json?t=' + Math.floor(Date.now() / 60000), { cache: 'no-store' });
     if (!r.ok) return;
     const st = await r.json();
-    const now = new Date();
-    const n6 = new Date(now.getTime() - 6 * 3600e3);              // show night rolls over at 6 AM
+    const n6 = new Date(Date.now() - 6 * 3600e3);                // show night rolls over at 6 AM
     const nk = `${n6.getFullYear()}-${pad(n6.getMonth() + 1)}-${pad(n6.getDate())}`;
-    const mk = nk.slice(0, 7), mm = nk.slice(5, 7);
-    // Fan favorites = this season's stat months (e.g. Dec + Jan). Outside them (test nights), just this month.
-    let months = [mk];
-    if (season?.statMonths?.includes(mm)) {
-      const y0 = seasonYear(season, n6);
-      months = season.statMonths.map((m) => `${+m < +season.statMonths[0] ? y0 + 1 : y0}-${m}`);
-    }
-    popScope = months.length > 1 || season?.statMonths?.includes(mm) ? 'this season' : 'this month';
-    const sum = {}; let total = 0;
-    for (const m of months) { const b = st.months?.[m]; if (!b) continue; total += b.totalRequests || 0; for (const [k, c] of Object.entries(b.requests || {})) sum[k] = (sum[k] || 0) + c; }
-    const night = st.months?.[mk]?.nights?.[nk];
+    // Stats are filed by holiday season, using the same windows as the theme (christmas-2026 runs
+    // Nov 4, 2026 – Jan 10, 2027), so they start over every season and every year.
+    const ss = currentSeason(n6);
+    const b = ss ? st.seasons?.[`${ss.theme}-${seasonYear(ss, n6)}`] : null;
+    popScope = ss?.theme === 'halloween' ? 'this Halloween' : 'this Christmas';
+    const sum = b?.requests || {}, total = b?.totalRequests || 0;
+    const night = b?.nights?.[nk];
     const top = (obj, n, min) => new Map(Object.entries(obj || {}).filter(([, c]) => c >= min).sort((a, b) => b[1] - a[1]).slice(0, n));
     pop = { fav: top(sum, 5, 3), hot: top(night?.requests, 3, 2), total, tonight: night?.totalRequests || 0 };
     if (show) render();
