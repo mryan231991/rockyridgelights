@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T01:39:48Z",
+ "updated": "2026-11-30T01:46:47Z",
  "months": {
   "2026-11": {
    "requests": {
@@ -17,7 +17,7 @@
    },
    "plays": {
     "How Far I'll Go from Moana": 2,
-    "KPOP Demon Hunters": 6,
+    "KPOP Demon Hunters": 7,
     "Feliz Navidad": 3,
     "All I Want for Christmas Is You": 6,
     "PSA_Santa": 23,
@@ -62,7 +62,8 @@
     "Lets Groove": 1,
     "Believer": 2,
     "Christmas Eve Sarajevo": 1,
-    "Best of Michael Jackson": 2
+    "Best of Michael Jackson": 2,
+    "Gangnam Style": 1
    },
    "totalRequests": 13,
    "nights": {
@@ -133,7 +134,7 @@
      "requests": {},
      "plays": {
       "disney mashup": 2,
-      "KPOP Demon Hunters": 2,
+      "KPOP Demon Hunters": 3,
       "Santa Shark": 2,
       "How Far I'll Go from Moana": 1,
       "Encanto Compilation": 2,
@@ -173,7 +174,8 @@
       "Don't Start Now": 1,
       "Taylor Swift Compilation": 2,
       "Shut Up and Dance": 1,
-      "Believer": 1
+      "Believer": 1,
+      "Gangnam Style": 1
      },
      "totalRequests": 0
     }
