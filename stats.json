@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T01:46:53Z",
+ "updated": "2026-11-30T01:57:05Z",
  "months": {
   "2026-11": {
    "requests": {
@@ -20,7 +20,7 @@
     "KPOP Demon Hunters": 7,
     "Feliz Navidad": 3,
     "All I Want for Christmas Is You": 6,
-    "PSA_Santa": 23,
+    "PSA_Santa": 24,
     "Little Drummer Boy": 2,
     "Santa Shark": 4,
     "Best of Frozen v2": 3,
@@ -59,11 +59,12 @@
     "Best of Wicked Part 1 Medley - Final": 2,
     "Queen Mashup": 1,
     "Danger Zone": 2,
-    "Lets Groove": 1,
+    "Lets Groove": 2,
     "Believer": 2,
     "Christmas Eve Sarajevo": 1,
     "Best of Michael Jackson": 2,
-    "Gangnam Style": 1
+    "Gangnam Style": 1,
+    "Fireflies": 1
    },
    "totalRequests": 14,
    "nights": {
@@ -140,7 +141,7 @@
       "Santa Shark": 2,
       "How Far I'll Go from Moana": 1,
       "Encanto Compilation": 2,
-      "PSA_Santa": 11,
+      "PSA_Santa": 12,
       "Best of Frozen v2": 1,
       "Dance Mode": 1,
       "Hot Chocolate": 3,
@@ -177,7 +178,9 @@
       "Taylor Swift Compilation": 2,
       "Shut Up and Dance": 1,
       "Believer": 1,
-      "Gangnam Style": 1
+      "Gangnam Style": 1,
+      "Fireflies": 1,
+      "Lets Groove": 1
      },
      "totalRequests": 1
     }
