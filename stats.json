@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T01:57:05Z",
+ "updated": "2026-11-30T02:07:14Z",
  "months": {
   "2026-11": {
    "requests": {
@@ -57,7 +57,7 @@
     "Shut Up and Dance": 2,
     "John William Mashup": 1,
     "Best of Wicked Part 1 Medley - Final": 2,
-    "Queen Mashup": 1,
+    "Queen Mashup": 2,
     "Danger Zone": 2,
     "Lets Groove": 2,
     "Believer": 2,
@@ -180,7 +180,8 @@
       "Believer": 1,
       "Gangnam Style": 1,
       "Fireflies": 1,
-      "Lets Groove": 1
+      "Lets Groove": 1,
+      "Queen Mashup": 1
      },
      "totalRequests": 1
     }
