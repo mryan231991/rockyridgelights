@@ -1,12 +1,12 @@
 {
- "updated": "2026-11-30T22:05:35Z",
+ "updated": "2026-11-30T22:15:49Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
     "Feliz Navidad": 1,
     "All I Want for Christmas Is You": 3,
     "Taylor Swift Compilation": 1,
-    "Dance Mode": 1,
+    "Dance Mode": 2,
     "disney mashup": 1,
     "The Greatest Show": 1,
     "You're Welcome": 1,
@@ -16,20 +16,20 @@
     "Little Drummer Boy": 1
    },
    "plays": {
-    "How Far I'll Go from Moana": 2,
-    "KPOP Demon Hunters": 8,
+    "How Far I'll Go from Moana": 3,
+    "KPOP Demon Hunters": 9,
     "Feliz Navidad": 3,
     "All I Want for Christmas Is You": 6,
-    "PSA_Santa": 24,
+    "PSA_Santa": 25,
     "Little Drummer Boy": 2,
-    "Santa Shark": 4,
+    "Santa Shark": 5,
     "Best of Frozen v2": 3,
     "disney mashup": 4,
     "You're Welcome": 5,
     "The Polar Express": 4,
-    "Hot Chocolate": 7,
+    "Hot Chocolate": 8,
     "Encanto Compilation": 3,
-    "Dance Mode": 3,
+    "Dance Mode": 4,
     "Pirates": 4,
     "Rudolph The Red-Nosed Reindeer": 2,
     "Sleigh Ride": 2,
@@ -66,7 +66,7 @@
     "Gangnam Style": 1,
     "Fireflies": 1
    },
-   "totalRequests": 15,
+   "totalRequests": 16,
    "nights": {
     "2026-11-28": {
      "requests": {
@@ -187,13 +187,19 @@
     },
     "2026-11-30": {
      "requests": {
-      "9 to 5": 1
+      "9 to 5": 1,
+      "Dance Mode": 1
      },
      "plays": {
-      "KPOP Demon Hunters": 1,
-      "9 to 5": 1
+      "KPOP Demon Hunters": 2,
+      "9 to 5": 1,
+      "Dance Mode": 1,
+      "PSA_Santa": 1,
+      "Santa Shark": 1,
+      "Hot Chocolate": 1,
+      "How Far I'll Go from Moana": 1
      },
-     "totalRequests": 1
+     "totalRequests": 2
     }
    }
   }
