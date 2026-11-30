@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T00:48:53Z",
+ "updated": "2026-11-30T00:59:04Z",
  "months": {
   "2026-11": {
    "requests": {
@@ -33,7 +33,7 @@
     "Pirates": 4,
     "Rudolph The Red-Nosed Reindeer": 2,
     "Sleigh Ride": 2,
-    "Shake The Snow Globe": 2,
+    "Shake The Snow Globe": 3,
     "Taylor Swift Compilation": 2,
     "The Greatest Show": 2,
     "9 to 5": 2,
@@ -42,8 +42,8 @@
     "What Christmas Means to Me": 3,
     "Merry Christmas": 3,
     "December": 2,
-    "Candy Cane Lane": 2,
-    "Step Into Christmas": 3,
+    "Candy Cane Lane": 3,
+    "Step Into Christmas": 4,
     "Sounding Joy": 2,
     "Kid On Christmas (Innovative Version)": 3,
     "The Christmas Song": 2,
@@ -144,9 +144,9 @@
       "Pirates": 2,
       "The Polar Express": 2,
       "Merry Christmas": 2,
-      "Shake The Snow Globe": 1,
+      "Shake The Snow Globe": 2,
       "Sleigh Ride": 1,
-      "Step Into Christmas": 2,
+      "Step Into Christmas": 3,
       "What Christmas Means to Me": 2,
       "Feliz Navidad": 1,
       "December": 1,
@@ -159,7 +159,7 @@
       "Sounding Joy": 1,
       "Magic": 1,
       "It's Beginning To Look a Lot Like Christmas": 2,
-      "Candy Cane Lane": 1,
+      "Candy Cane Lane": 2,
       "Christmas Can can": 1,
       "Light Of Christmas": 1,
       "Noel (He Is Born)": 1,
