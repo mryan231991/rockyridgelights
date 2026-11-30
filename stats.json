@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T22:56:37Z",
+ "updated": "2026-11-30T23:06:50Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -41,7 +41,7 @@
     "Dont stop the santa man": 2,
     "What Christmas Means to Me": 3,
     "Merry Christmas": 3,
-    "December": 2,
+    "December": 3,
     "Candy Cane Lane": 3,
     "Step Into Christmas": 4,
     "Sounding Joy": 2,
@@ -49,7 +49,7 @@
     "The Christmas Song": 2,
     "It's Beginning To Look a Lot Like Christmas": 3,
     "Light Of Christmas": 2,
-    "Noel (He Is Born)": 2,
+    "Noel (He Is Born)": 3,
     "You Make It Feel Like Christmas": 2,
     "Christmas Can can": 2,
     "Uptown Funk": 1,
@@ -203,7 +203,9 @@
       "Best of Frozen v2": 1,
       "The Polar Express": 1,
       "disney mashup": 1,
-      "Pirates": 1
+      "Pirates": 1,
+      "December": 1,
+      "Noel (He Is Born)": 1
      },
      "totalRequests": 2
     }
