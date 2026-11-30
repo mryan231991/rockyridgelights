@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T01:09:15Z",
+ "updated": "2026-11-30T01:19:25Z",
  "months": {
   "2026-11": {
    "requests": {
@@ -35,7 +35,7 @@
     "Sleigh Ride": 2,
     "Shake The Snow Globe": 3,
     "Taylor Swift Compilation": 2,
-    "The Greatest Show": 2,
+    "The Greatest Show": 3,
     "9 to 5": 2,
     "Magic": 2,
     "Dont stop the santa man": 2,
@@ -167,7 +167,8 @@
       "Little Drummer Boy": 1,
       "Kid On Christmas (Innovative Version)": 2,
       "Best of Michael Jackson": 2,
-      "Best of Wicked Part 1 Medley - Final": 1
+      "Best of Wicked Part 1 Medley - Final": 1,
+      "The Greatest Show": 1
      },
      "totalRequests": 0
     }
