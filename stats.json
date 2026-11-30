@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T23:58:00Z",
+ "updated": "2026-11-30T00:08:11Z",
  "months": {
   "2026-11": {
    "requests": {
@@ -20,13 +20,13 @@
     "KPOP Demon Hunters": 6,
     "Feliz Navidad": 3,
     "All I Want for Christmas Is You": 5,
-    "PSA_Santa": 18,
+    "PSA_Santa": 19,
     "Little Drummer Boy": 1,
     "Santa Shark": 4,
     "Best of Frozen v2": 3,
     "disney mashup": 4,
     "You're Welcome": 5,
-    "The Polar Express": 3,
+    "The Polar Express": 4,
     "Hot Chocolate": 6,
     "Encanto Compilation": 3,
     "Dance Mode": 3,
@@ -42,12 +42,12 @@
     "What Christmas Means to Me": 2,
     "Merry Christmas": 2,
     "December": 2,
-    "Candy Cane Lane": 1,
+    "Candy Cane Lane": 2,
     "Step Into Christmas": 3,
     "Sounding Joy": 2,
     "Kid On Christmas (Innovative Version)": 1,
     "The Christmas Song": 2,
-    "It's Beginning To Look a Lot Like Christmas": 1,
+    "It's Beginning To Look a Lot Like Christmas": 2,
     "Light Of Christmas": 1,
     "Noel (He Is Born)": 1,
     "You Make It Feel Like Christmas": 2,
@@ -136,13 +136,13 @@
       "Santa Shark": 2,
       "How Far I'll Go from Moana": 1,
       "Encanto Compilation": 2,
-      "PSA_Santa": 6,
+      "PSA_Santa": 7,
       "Best of Frozen v2": 1,
       "Dance Mode": 1,
       "Hot Chocolate": 2,
       "You're Welcome": 2,
       "Pirates": 2,
-      "The Polar Express": 1,
+      "The Polar Express": 2,
       "Merry Christmas": 1,
       "Shake The Snow Globe": 1,
       "Sleigh Ride": 1,
@@ -157,7 +157,9 @@
       "Christmas Eve Sarajevo": 1,
       "Dont stop the santa man": 1,
       "Sounding Joy": 1,
-      "Magic": 1
+      "Magic": 1,
+      "It's Beginning To Look a Lot Like Christmas": 1,
+      "Candy Cane Lane": 1
      },
      "totalRequests": 0
     }
