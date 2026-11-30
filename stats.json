@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T01:19:25Z",
+ "updated": "2026-11-30T01:29:36Z",
  "months": {
   "2026-11": {
    "requests": {
@@ -20,7 +20,7 @@
     "KPOP Demon Hunters": 6,
     "Feliz Navidad": 3,
     "All I Want for Christmas Is You": 6,
-    "PSA_Santa": 22,
+    "PSA_Santa": 23,
     "Little Drummer Boy": 2,
     "Santa Shark": 4,
     "Best of Frozen v2": 3,
@@ -34,7 +34,7 @@
     "Rudolph The Red-Nosed Reindeer": 2,
     "Sleigh Ride": 2,
     "Shake The Snow Globe": 3,
-    "Taylor Swift Compilation": 2,
+    "Taylor Swift Compilation": 4,
     "The Greatest Show": 3,
     "9 to 5": 2,
     "Magic": 2,
@@ -53,12 +53,12 @@
     "You Make It Feel Like Christmas": 2,
     "Christmas Can can": 2,
     "Uptown Funk": 1,
-    "Don't Start Now": 1,
+    "Don't Start Now": 2,
     "Shut Up and Dance": 1,
     "John William Mashup": 1,
     "Best of Wicked Part 1 Medley - Final": 2,
     "Queen Mashup": 1,
-    "Danger Zone": 1,
+    "Danger Zone": 2,
     "Lets Groove": 1,
     "Believer": 1,
     "Christmas Eve Sarajevo": 1,
@@ -137,7 +137,7 @@
       "Santa Shark": 2,
       "How Far I'll Go from Moana": 1,
       "Encanto Compilation": 2,
-      "PSA_Santa": 10,
+      "PSA_Santa": 11,
       "Best of Frozen v2": 1,
       "Dance Mode": 1,
       "Hot Chocolate": 3,
@@ -168,7 +168,10 @@
       "Kid On Christmas (Innovative Version)": 2,
       "Best of Michael Jackson": 2,
       "Best of Wicked Part 1 Medley - Final": 1,
-      "The Greatest Show": 1
+      "The Greatest Show": 1,
+      "Danger Zone": 1,
+      "Don't Start Now": 1,
+      "Taylor Swift Compilation": 2
      },
      "totalRequests": 0
     }
