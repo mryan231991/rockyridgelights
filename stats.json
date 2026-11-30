@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T23:47:39Z",
+ "updated": "2026-11-30T23:57:48Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -47,11 +47,11 @@
     "Sounding Joy": 2,
     "Kid On Christmas (Innovative Version)": 3,
     "The Christmas Song": 3,
-    "It's Beginning To Look a Lot Like Christmas": 3,
+    "It's Beginning To Look a Lot Like Christmas": 4,
     "Light Of Christmas": 3,
     "Noel (He Is Born)": 3,
-    "You Make It Feel Like Christmas": 2,
-    "Christmas Can can": 2,
+    "You Make It Feel Like Christmas": 3,
+    "Christmas Can can": 3,
     "Uptown Funk": 1,
     "Don't Start Now": 2,
     "Shut Up and Dance": 2,
@@ -215,7 +215,10 @@
       "Candy Cane Lane": 1,
       "Feliz Navidad": 1,
       "Rudolph The Red-Nosed Reindeer": 1,
-      "Christmas Eve Sarajevo": 2
+      "Christmas Eve Sarajevo": 2,
+      "You Make It Feel Like Christmas": 1,
+      "It's Beginning To Look a Lot Like Christmas": 1,
+      "Christmas Can can": 1
      },
      "totalRequests": 2
     }
