@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T23:27:16Z",
+ "updated": "2026-11-30T23:37:28Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -20,7 +20,7 @@
     "KPOP Demon Hunters": 9,
     "Feliz Navidad": 3,
     "All I Want for Christmas Is You": 7,
-    "PSA_Santa": 28,
+    "PSA_Santa": 29,
     "Little Drummer Boy": 2,
     "Santa Shark": 5,
     "Best of Frozen v2": 4,
@@ -37,16 +37,16 @@
     "Taylor Swift Compilation": 4,
     "The Greatest Show": 3,
     "9 to 5": 3,
-    "Magic": 2,
+    "Magic": 4,
     "Dont stop the santa man": 2,
     "What Christmas Means to Me": 4,
     "Merry Christmas": 3,
     "December": 3,
-    "Candy Cane Lane": 3,
+    "Candy Cane Lane": 4,
     "Step Into Christmas": 5,
     "Sounding Joy": 2,
     "Kid On Christmas (Innovative Version)": 3,
-    "The Christmas Song": 2,
+    "The Christmas Song": 3,
     "It's Beginning To Look a Lot Like Christmas": 3,
     "Light Of Christmas": 3,
     "Noel (He Is Born)": 3,
@@ -194,7 +194,7 @@
       "KPOP Demon Hunters": 2,
       "9 to 5": 1,
       "Dance Mode": 2,
-      "PSA_Santa": 4,
+      "PSA_Santa": 5,
       "Santa Shark": 1,
       "Hot Chocolate": 1,
       "How Far I'll Go from Moana": 1,
@@ -209,7 +209,10 @@
       "What Christmas Means to Me": 1,
       "Light Of Christmas": 1,
       "Step Into Christmas": 1,
-      "All I Want for Christmas Is You": 1
+      "All I Want for Christmas Is You": 1,
+      "The Christmas Song": 1,
+      "Magic": 2,
+      "Candy Cane Lane": 1
      },
      "totalRequests": 2
     }
