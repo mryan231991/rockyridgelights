@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T01:29:36Z",
+ "updated": "2026-11-30T01:39:48Z",
  "months": {
   "2026-11": {
    "requests": {
@@ -54,13 +54,13 @@
     "Christmas Can can": 2,
     "Uptown Funk": 1,
     "Don't Start Now": 2,
-    "Shut Up and Dance": 1,
+    "Shut Up and Dance": 2,
     "John William Mashup": 1,
     "Best of Wicked Part 1 Medley - Final": 2,
     "Queen Mashup": 1,
     "Danger Zone": 2,
     "Lets Groove": 1,
-    "Believer": 1,
+    "Believer": 2,
     "Christmas Eve Sarajevo": 1,
     "Best of Michael Jackson": 2
    },
@@ -171,7 +171,9 @@
       "The Greatest Show": 1,
       "Danger Zone": 1,
       "Don't Start Now": 1,
-      "Taylor Swift Compilation": 2
+      "Taylor Swift Compilation": 2,
+      "Shut Up and Dance": 1,
+      "Believer": 1
      },
      "totalRequests": 0
     }
