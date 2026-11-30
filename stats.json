@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T23:37:28Z",
+ "updated": "2026-11-30T23:47:39Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -18,20 +18,20 @@
    "plays": {
     "How Far I'll Go from Moana": 3,
     "KPOP Demon Hunters": 9,
-    "Feliz Navidad": 3,
+    "Feliz Navidad": 4,
     "All I Want for Christmas Is You": 7,
-    "PSA_Santa": 29,
+    "PSA_Santa": 30,
     "Little Drummer Boy": 2,
     "Santa Shark": 5,
     "Best of Frozen v2": 4,
     "disney mashup": 5,
     "You're Welcome": 6,
     "The Polar Express": 6,
-    "Hot Chocolate": 8,
+    "Hot Chocolate": 9,
     "Encanto Compilation": 5,
     "Dance Mode": 5,
     "Pirates": 5,
-    "Rudolph The Red-Nosed Reindeer": 2,
+    "Rudolph The Red-Nosed Reindeer": 3,
     "Sleigh Ride": 2,
     "Shake The Snow Globe": 3,
     "Taylor Swift Compilation": 4,
@@ -61,7 +61,7 @@
     "Danger Zone": 2,
     "Lets Groove": 2,
     "Believer": 2,
-    "Christmas Eve Sarajevo": 1,
+    "Christmas Eve Sarajevo": 3,
     "Best of Michael Jackson": 2,
     "Gangnam Style": 1,
     "Fireflies": 1
@@ -194,9 +194,9 @@
       "KPOP Demon Hunters": 2,
       "9 to 5": 1,
       "Dance Mode": 2,
-      "PSA_Santa": 5,
+      "PSA_Santa": 6,
       "Santa Shark": 1,
-      "Hot Chocolate": 1,
+      "Hot Chocolate": 2,
       "How Far I'll Go from Moana": 1,
       "You're Welcome": 1,
       "Encanto Compilation": 2,
@@ -212,7 +212,10 @@
       "All I Want for Christmas Is You": 1,
       "The Christmas Song": 1,
       "Magic": 2,
-      "Candy Cane Lane": 1
+      "Candy Cane Lane": 1,
+      "Feliz Navidad": 1,
+      "Rudolph The Red-Nosed Reindeer": 1,
+      "Christmas Eve Sarajevo": 2
      },
      "totalRequests": 2
     }
