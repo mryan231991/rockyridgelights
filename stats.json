@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T01:49:42Z",
+ "updated": "2026-12-01T01:59:52Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -38,7 +38,7 @@
     "Rudolph The Red-Nosed Reindeer": 4,
     "Sleigh Ride": 3,
     "Shake The Snow Globe": 4,
-    "Taylor Swift Compilation": 4,
+    "Taylor Swift Compilation": 5,
     "The Greatest Show": 3,
     "9 to 5": 4,
     "Magic": 4,
@@ -61,7 +61,7 @@
     "Shut Up and Dance": 3,
     "John William Mashup": 2,
     "Best of Wicked Part 1 Medley - Final": 3,
-    "Queen Mashup": 2,
+    "Queen Mashup": 3,
     "Danger Zone": 3,
     "Lets Groove": 2,
     "Believer": 2,
@@ -250,7 +250,9 @@
       "Best of Wicked Part 1 Medley - Final": 1,
       "John William Mashup": 1,
       "Don't Start Now": 1,
-      "Cold Heart (PNAU Remix)": 1
+      "Cold Heart (PNAU Remix)": 1,
+      "Taylor Swift Compilation": 1,
+      "Queen Mashup": 1
      },
      "totalRequests": 9
     }
