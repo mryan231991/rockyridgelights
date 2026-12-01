@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T00:08:01Z",
+ "updated": "2026-12-01T00:18:12Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -21,7 +21,7 @@
     "Feliz Navidad": 4,
     "All I Want for Christmas Is You": 7,
     "PSA_Santa": 31,
-    "Little Drummer Boy": 2,
+    "Little Drummer Boy": 3,
     "Santa Shark": 5,
     "Best of Frozen v2": 4,
     "disney mashup": 5,
@@ -38,7 +38,7 @@
     "The Greatest Show": 3,
     "9 to 5": 3,
     "Magic": 4,
-    "Dont stop the santa man": 2,
+    "Dont stop the santa man": 3,
     "What Christmas Means to Me": 4,
     "Merry Christmas": 4,
     "December": 3,
@@ -221,7 +221,9 @@
       "Christmas Can can": 1,
       "Merry Christmas": 1,
       "Sounding Joy": 1,
-      "Sleigh Ride": 1
+      "Sleigh Ride": 1,
+      "Little Drummer Boy": 1,
+      "Dont stop the santa man": 1
      },
      "totalRequests": 2
     }
