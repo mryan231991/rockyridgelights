@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T01:29:22Z",
+ "updated": "2026-12-01T01:39:32Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -59,7 +59,7 @@
     "Uptown Funk": 2,
     "Don't Start Now": 2,
     "Shut Up and Dance": 3,
-    "John William Mashup": 1,
+    "John William Mashup": 2,
     "Best of Wicked Part 1 Medley - Final": 3,
     "Queen Mashup": 2,
     "Danger Zone": 3,
@@ -246,7 +246,8 @@
       "Shut Up and Dance": 1,
       "Danger Zone": 1,
       "Gangnam Style": 1,
-      "Best of Wicked Part 1 Medley - Final": 1
+      "Best of Wicked Part 1 Medley - Final": 1,
+      "John William Mashup": 1
      },
      "totalRequests": 9
     }
