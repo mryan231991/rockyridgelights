@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T01:39:32Z",
+ "updated": "2026-12-01T01:49:42Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -24,7 +24,7 @@
     "KPOP Demon Hunters": 9,
     "Feliz Navidad": 4,
     "All I Want for Christmas Is You": 7,
-    "PSA_Santa": 35,
+    "PSA_Santa": 36,
     "Little Drummer Boy": 3,
     "Santa Shark": 6,
     "Best of Frozen v2": 4,
@@ -57,7 +57,7 @@
     "You Make It Feel Like Christmas": 4,
     "Christmas Can can": 3,
     "Uptown Funk": 2,
-    "Don't Start Now": 2,
+    "Don't Start Now": 3,
     "Shut Up and Dance": 3,
     "John William Mashup": 2,
     "Best of Wicked Part 1 Medley - Final": 3,
@@ -66,11 +66,12 @@
     "Lets Groove": 2,
     "Believer": 2,
     "Christmas Eve Sarajevo": 3,
-    "Best of Michael Jackson": 3,
+    "Best of Michael Jackson": 4,
     "Gangnam Style": 2,
     "Fireflies": 2,
     "let_it_go": 1,
-    "Best of Star Wars Medley": 1
+    "Best of Star Wars Medley": 1,
+    "Cold Heart (PNAU Remix)": 1
    },
    "totalRequests": 23,
    "nights": {
@@ -206,7 +207,7 @@
       "KPOP Demon Hunters": 2,
       "9 to 5": 2,
       "Dance Mode": 3,
-      "PSA_Santa": 11,
+      "PSA_Santa": 12,
       "Santa Shark": 2,
       "Hot Chocolate": 3,
       "How Far I'll Go from Moana": 1,
@@ -238,7 +239,7 @@
       "Dont stop the santa man": 1,
       "Kid On Christmas (Innovative Version)": 1,
       "Shake The Snow Globe": 1,
-      "Best of Michael Jackson": 1,
+      "Best of Michael Jackson": 2,
       "let_it_go": 1,
       "Uptown Funk": 1,
       "Fireflies": 1,
@@ -247,7 +248,9 @@
       "Danger Zone": 1,
       "Gangnam Style": 1,
       "Best of Wicked Part 1 Medley - Final": 1,
-      "John William Mashup": 1
+      "John William Mashup": 1,
+      "Don't Start Now": 1,
+      "Cold Heart (PNAU Remix)": 1
      },
      "totalRequests": 9
     }
