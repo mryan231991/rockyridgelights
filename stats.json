@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T23:36:48Z",
+ "updated": "2026-12-01T23:46:59Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -53,10 +53,10 @@
     "Step Into Christmas": 5,
     "Sounding Joy": 3,
     "Kid On Christmas (Innovative Version)": 7,
-    "The Christmas Song": 5,
+    "The Christmas Song": 6,
     "It's Beginning To Look a Lot Like Christmas": 5,
     "Light Of Christmas": 3,
-    "Noel (He Is Born)": 3,
+    "Noel (He Is Born)": 4,
     "You Make It Feel Like Christmas": 4,
     "Christmas Can can": 3,
     "Uptown Funk": 2,
@@ -291,7 +291,9 @@
       "Feliz Navidad": 1,
       "Magic": 2,
       "Best of Star Wars Medley": 1,
-      "Danger Zone": 1
+      "Danger Zone": 1,
+      "The Christmas Song": 1,
+      "Noel (He Is Born)": 1
      },
      "totalRequests": 7
     }
