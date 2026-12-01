@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T23:26:35Z",
+ "updated": "2026-12-01T23:36:48Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -19,14 +19,15 @@
     "let_it_go": 1,
     "Hot Chocolate": 1,
     "Dont stop the santa man": 1,
-    "Best of Star Wars Medley": 1
+    "Best of Star Wars Medley": 1,
+    "Danger Zone": 1
    },
    "plays": {
     "How Far I'll Go from Moana": 4,
     "KPOP Demon Hunters": 10,
     "Feliz Navidad": 5,
     "All I Want for Christmas Is You": 8,
-    "PSA_Santa": 41,
+    "PSA_Santa": 42,
     "Little Drummer Boy": 4,
     "Santa Shark": 7,
     "Best of Frozen v2": 6,
@@ -43,8 +44,8 @@
     "Taylor Swift Compilation": 5,
     "The Greatest Show": 4,
     "9 to 5": 5,
-    "Magic": 5,
-    "Dont stop the santa man": 4,
+    "Magic": 6,
+    "Dont stop the santa man": 5,
     "What Christmas Means to Me": 4,
     "Merry Christmas": 4,
     "December": 4,
@@ -64,7 +65,7 @@
     "John William Mashup": 2,
     "Best of Wicked Part 1 Medley - Final": 3,
     "Queen Mashup": 3,
-    "Danger Zone": 3,
+    "Danger Zone": 4,
     "Lets Groove": 2,
     "Believer": 2,
     "Christmas Eve Sarajevo": 3,
@@ -75,7 +76,7 @@
     "Best of Star Wars Medley": 2,
     "Cold Heart (PNAU Remix)": 1
    },
-   "totalRequests": 29,
+   "totalRequests": 30,
    "nights": {
     "2026-11-28": {
      "requests": {
@@ -264,11 +265,12 @@
       "Dance Mode": 2,
       "Dont stop the santa man": 1,
       "The Greatest Show": 1,
-      "Best of Star Wars Medley": 1
+      "Best of Star Wars Medley": 1,
+      "Danger Zone": 1
      },
      "plays": {
       "Dance Mode": 4,
-      "PSA_Santa": 5,
+      "PSA_Santa": 6,
       "Santa Shark": 1,
       "You're Welcome": 1,
       "Hot Chocolate": 1,
@@ -279,7 +281,7 @@
       "The Polar Express": 1,
       "Best of Frozen v2": 2,
       "9 to 5": 1,
-      "Dont stop the santa man": 1,
+      "Dont stop the santa man": 2,
       "The Greatest Show": 1,
       "KPOP Demon Hunters": 1,
       "Kid On Christmas (Innovative Version)": 3,
@@ -287,10 +289,11 @@
       "It's Beginning To Look a Lot Like Christmas": 1,
       "Little Drummer Boy": 1,
       "Feliz Navidad": 1,
-      "Magic": 1,
-      "Best of Star Wars Medley": 1
+      "Magic": 2,
+      "Best of Star Wars Medley": 1,
+      "Danger Zone": 1
      },
-     "totalRequests": 6
+     "totalRequests": 7
     }
    }
   }
