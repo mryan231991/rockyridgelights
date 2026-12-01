@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T23:06:23Z",
+ "updated": "2026-12-01T23:15:48Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -26,7 +26,7 @@
     "Feliz Navidad": 4,
     "All I Want for Christmas Is You": 8,
     "PSA_Santa": 40,
-    "Little Drummer Boy": 3,
+    "Little Drummer Boy": 4,
     "Santa Shark": 7,
     "Best of Frozen v2": 6,
     "disney mashup": 7,
@@ -50,9 +50,9 @@
     "Candy Cane Lane": 4,
     "Step Into Christmas": 5,
     "Sounding Joy": 3,
-    "Kid On Christmas (Innovative Version)": 6,
+    "Kid On Christmas (Innovative Version)": 7,
     "The Christmas Song": 5,
-    "It's Beginning To Look a Lot Like Christmas": 4,
+    "It's Beginning To Look a Lot Like Christmas": 5,
     "Light Of Christmas": 3,
     "Noel (He Is Born)": 3,
     "You Make It Feel Like Christmas": 4,
@@ -281,8 +281,10 @@
       "Dont stop the santa man": 1,
       "The Greatest Show": 1,
       "KPOP Demon Hunters": 1,
-      "Kid On Christmas (Innovative Version)": 2,
-      "All I Want for Christmas Is You": 1
+      "Kid On Christmas (Innovative Version)": 3,
+      "All I Want for Christmas Is You": 1,
+      "It's Beginning To Look a Lot Like Christmas": 1,
+      "Little Drummer Boy": 1
      },
      "totalRequests": 5
     }
