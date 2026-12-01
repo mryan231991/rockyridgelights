@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T00:18:12Z",
+ "updated": "2026-12-01T00:28:22Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -20,7 +20,7 @@
     "KPOP Demon Hunters": 9,
     "Feliz Navidad": 4,
     "All I Want for Christmas Is You": 7,
-    "PSA_Santa": 31,
+    "PSA_Santa": 32,
     "Little Drummer Boy": 3,
     "Santa Shark": 5,
     "Best of Frozen v2": 4,
@@ -33,7 +33,7 @@
     "Pirates": 5,
     "Rudolph The Red-Nosed Reindeer": 3,
     "Sleigh Ride": 3,
-    "Shake The Snow Globe": 3,
+    "Shake The Snow Globe": 4,
     "Taylor Swift Compilation": 4,
     "The Greatest Show": 3,
     "9 to 5": 3,
@@ -41,11 +41,11 @@
     "Dont stop the santa man": 3,
     "What Christmas Means to Me": 4,
     "Merry Christmas": 4,
-    "December": 3,
+    "December": 4,
     "Candy Cane Lane": 4,
     "Step Into Christmas": 5,
     "Sounding Joy": 3,
-    "Kid On Christmas (Innovative Version)": 3,
+    "Kid On Christmas (Innovative Version)": 4,
     "The Christmas Song": 3,
     "It's Beginning To Look a Lot Like Christmas": 4,
     "Light Of Christmas": 3,
@@ -194,7 +194,7 @@
       "KPOP Demon Hunters": 2,
       "9 to 5": 1,
       "Dance Mode": 2,
-      "PSA_Santa": 7,
+      "PSA_Santa": 8,
       "Santa Shark": 1,
       "Hot Chocolate": 2,
       "How Far I'll Go from Moana": 1,
@@ -204,7 +204,7 @@
       "The Polar Express": 2,
       "disney mashup": 1,
       "Pirates": 1,
-      "December": 1,
+      "December": 2,
       "Noel (He Is Born)": 1,
       "What Christmas Means to Me": 1,
       "Light Of Christmas": 1,
@@ -223,7 +223,9 @@
       "Sounding Joy": 1,
       "Sleigh Ride": 1,
       "Little Drummer Boy": 1,
-      "Dont stop the santa man": 1
+      "Dont stop the santa man": 1,
+      "Kid On Christmas (Innovative Version)": 1,
+      "Shake The Snow Globe": 1
      },
      "totalRequests": 2
     }
