@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T22:25:33Z",
+ "updated": "2026-12-01T22:35:47Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -11,7 +11,7 @@
     "The Greatest Show": 1,
     "You're Welcome": 1,
     "Best of Frozen v2": 1,
-    "9 to 5": 2,
+    "9 to 5": 3,
     "Santa Shark": 3,
     "Little Drummer Boy": 1,
     "Best of Michael Jackson": 1,
@@ -27,20 +27,20 @@
     "PSA_Santa": 38,
     "Little Drummer Boy": 3,
     "Santa Shark": 7,
-    "Best of Frozen v2": 4,
+    "Best of Frozen v2": 5,
     "disney mashup": 7,
     "You're Welcome": 7,
-    "The Polar Express": 7,
+    "The Polar Express": 8,
     "Hot Chocolate": 11,
     "Encanto Compilation": 6,
     "Dance Mode": 8,
-    "Pirates": 5,
+    "Pirates": 6,
     "Rudolph The Red-Nosed Reindeer": 4,
     "Sleigh Ride": 3,
     "Shake The Snow Globe": 4,
     "Taylor Swift Compilation": 5,
     "The Greatest Show": 3,
-    "9 to 5": 4,
+    "9 to 5": 5,
     "Magic": 4,
     "Dont stop the santa man": 3,
     "What Christmas Means to Me": 4,
@@ -73,7 +73,7 @@
     "Best of Star Wars Medley": 1,
     "Cold Heart (PNAU Remix)": 1
    },
-   "totalRequests": 23,
+   "totalRequests": 24,
    "nights": {
     "2026-11-28": {
      "requests": {
@@ -257,7 +257,9 @@
      "totalRequests": 9
     },
     "2026-12-01": {
-     "requests": {},
+     "requests": {
+      "9 to 5": 1
+     },
      "plays": {
       "Dance Mode": 2,
       "PSA_Santa": 2,
@@ -266,9 +268,13 @@
       "Hot Chocolate": 1,
       "disney mashup": 1,
       "How Far I'll Go from Moana": 1,
-      "Encanto Compilation": 1
+      "Encanto Compilation": 1,
+      "Pirates": 1,
+      "The Polar Express": 1,
+      "Best of Frozen v2": 1,
+      "9 to 5": 1
      },
-     "totalRequests": 0
+     "totalRequests": 1
     }
    }
   }
