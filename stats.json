@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T22:15:31Z",
+ "updated": "2026-12-01T22:25:33Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -32,7 +32,7 @@
     "You're Welcome": 7,
     "The Polar Express": 7,
     "Hot Chocolate": 11,
-    "Encanto Compilation": 5,
+    "Encanto Compilation": 6,
     "Dance Mode": 8,
     "Pirates": 5,
     "Rudolph The Red-Nosed Reindeer": 4,
@@ -265,7 +265,8 @@
       "You're Welcome": 1,
       "Hot Chocolate": 1,
       "disney mashup": 1,
-      "How Far I'll Go from Moana": 1
+      "How Far I'll Go from Moana": 1,
+      "Encanto Compilation": 1
      },
      "totalRequests": 0
     }
