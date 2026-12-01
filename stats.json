@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T00:38:34Z",
+ "updated": "2026-12-01T00:48:43Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -12,9 +12,11 @@
     "You're Welcome": 1,
     "Best of Frozen v2": 1,
     "9 to 5": 2,
-    "Santa Shark": 2,
+    "Santa Shark": 3,
     "Little Drummer Boy": 1,
-    "Best of Michael Jackson": 1
+    "Best of Michael Jackson": 1,
+    "The Polar Express": 1,
+    "let_it_go": 1
    },
    "plays": {
     "How Far I'll Go from Moana": 3,
@@ -23,11 +25,11 @@
     "All I Want for Christmas Is You": 7,
     "PSA_Santa": 33,
     "Little Drummer Boy": 3,
-    "Santa Shark": 5,
+    "Santa Shark": 6,
     "Best of Frozen v2": 4,
     "disney mashup": 5,
     "You're Welcome": 6,
-    "The Polar Express": 6,
+    "The Polar Express": 7,
     "Hot Chocolate": 9,
     "Encanto Compilation": 5,
     "Dance Mode": 6,
@@ -65,9 +67,10 @@
     "Christmas Eve Sarajevo": 3,
     "Best of Michael Jackson": 3,
     "Gangnam Style": 1,
-    "Fireflies": 1
+    "Fireflies": 1,
+    "let_it_go": 1
    },
-   "totalRequests": 18,
+   "totalRequests": 21,
    "nights": {
     "2026-11-28": {
      "requests": {
@@ -190,20 +193,23 @@
      "requests": {
       "9 to 5": 1,
       "Dance Mode": 2,
-      "Best of Michael Jackson": 1
+      "Best of Michael Jackson": 1,
+      "Santa Shark": 1,
+      "The Polar Express": 1,
+      "let_it_go": 1
      },
      "plays": {
       "KPOP Demon Hunters": 2,
       "9 to 5": 1,
       "Dance Mode": 3,
       "PSA_Santa": 9,
-      "Santa Shark": 1,
+      "Santa Shark": 2,
       "Hot Chocolate": 2,
       "How Far I'll Go from Moana": 1,
       "You're Welcome": 1,
       "Encanto Compilation": 2,
       "Best of Frozen v2": 1,
-      "The Polar Express": 2,
+      "The Polar Express": 3,
       "disney mashup": 1,
       "Pirates": 1,
       "December": 2,
@@ -228,9 +234,10 @@
       "Dont stop the santa man": 1,
       "Kid On Christmas (Innovative Version)": 1,
       "Shake The Snow Globe": 1,
-      "Best of Michael Jackson": 1
+      "Best of Michael Jackson": 1,
+      "let_it_go": 1
      },
-     "totalRequests": 4
+     "totalRequests": 7
     }
    }
   }
