@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-01T22:56:10Z",
+ "updated": "2026-12-01T23:06:23Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
     "Feliz Navidad": 1,
-    "All I Want for Christmas Is You": 3,
+    "All I Want for Christmas Is You": 4,
     "Taylor Swift Compilation": 1,
     "Dance Mode": 4,
     "disney mashup": 2,
@@ -22,10 +22,10 @@
    },
    "plays": {
     "How Far I'll Go from Moana": 4,
-    "KPOP Demon Hunters": 9,
+    "KPOP Demon Hunters": 10,
     "Feliz Navidad": 4,
-    "All I Want for Christmas Is You": 7,
-    "PSA_Santa": 39,
+    "All I Want for Christmas Is You": 8,
+    "PSA_Santa": 40,
     "Little Drummer Boy": 3,
     "Santa Shark": 7,
     "Best of Frozen v2": 6,
@@ -50,7 +50,7 @@
     "Candy Cane Lane": 4,
     "Step Into Christmas": 5,
     "Sounding Joy": 3,
-    "Kid On Christmas (Innovative Version)": 4,
+    "Kid On Christmas (Innovative Version)": 6,
     "The Christmas Song": 5,
     "It's Beginning To Look a Lot Like Christmas": 4,
     "Light Of Christmas": 3,
@@ -74,7 +74,7 @@
     "Best of Star Wars Medley": 1,
     "Cold Heart (PNAU Remix)": 1
    },
-   "totalRequests": 27,
+   "totalRequests": 28,
    "nights": {
     "2026-11-28": {
      "requests": {
@@ -262,11 +262,12 @@
       "9 to 5": 1,
       "Dance Mode": 1,
       "Dont stop the santa man": 1,
-      "The Greatest Show": 1
+      "The Greatest Show": 1,
+      "All I Want for Christmas Is You": 1
      },
      "plays": {
       "Dance Mode": 3,
-      "PSA_Santa": 3,
+      "PSA_Santa": 4,
       "Santa Shark": 1,
       "You're Welcome": 1,
       "Hot Chocolate": 1,
@@ -278,9 +279,12 @@
       "Best of Frozen v2": 2,
       "9 to 5": 1,
       "Dont stop the santa man": 1,
-      "The Greatest Show": 1
+      "The Greatest Show": 1,
+      "KPOP Demon Hunters": 1,
+      "Kid On Christmas (Innovative Version)": 2,
+      "All I Want for Christmas Is You": 1
      },
-     "totalRequests": 4
+     "totalRequests": 5
     }
    }
   }
