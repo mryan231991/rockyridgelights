@@ -666,7 +666,9 @@ function notePlay(name, at) {
 }
 function renderRecent(nowName) {
   // merge, newest first; the same song within 2 minutes is one play
-  const all = [...seenPlays].sort((a, b) => b.at - a.at);
+  // PSAs (Remote Falcon Special Roles, or anything named like one) aren't songs; leave them out
+  const isPSA = (n) => (show?.psaSequences || []).some((p) => p.name === n) || /psa/i.test(n);
+  const all = seenPlays.filter((p) => !isPSA(p.name)).sort((a, b) => b.at - a.at);
   const plays = [];
   for (const p of all) if (!plays.some((x) => x.name === p.name && Math.abs(x.at - p.at) < 120e3)) plays.push(p);
   const list = plays.filter((p) => Date.now() - p.at < 90 * 60e3).slice(0, 3);
