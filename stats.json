@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T00:48:43Z",
+ "updated": "2026-12-01T00:58:55Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -7,7 +7,7 @@
     "All I Want for Christmas Is You": 3,
     "Taylor Swift Compilation": 1,
     "Dance Mode": 3,
-    "disney mashup": 1,
+    "disney mashup": 2,
     "The Greatest Show": 1,
     "You're Welcome": 1,
     "Best of Frozen v2": 1,
@@ -16,21 +16,22 @@
     "Little Drummer Boy": 1,
     "Best of Michael Jackson": 1,
     "The Polar Express": 1,
-    "let_it_go": 1
+    "let_it_go": 1,
+    "Hot Chocolate": 1
    },
    "plays": {
     "How Far I'll Go from Moana": 3,
     "KPOP Demon Hunters": 9,
     "Feliz Navidad": 4,
     "All I Want for Christmas Is You": 7,
-    "PSA_Santa": 33,
+    "PSA_Santa": 34,
     "Little Drummer Boy": 3,
     "Santa Shark": 6,
     "Best of Frozen v2": 4,
-    "disney mashup": 5,
+    "disney mashup": 6,
     "You're Welcome": 6,
     "The Polar Express": 7,
-    "Hot Chocolate": 9,
+    "Hot Chocolate": 10,
     "Encanto Compilation": 5,
     "Dance Mode": 6,
     "Pirates": 5,
@@ -49,7 +50,7 @@
     "Step Into Christmas": 5,
     "Sounding Joy": 3,
     "Kid On Christmas (Innovative Version)": 4,
-    "The Christmas Song": 4,
+    "The Christmas Song": 5,
     "It's Beginning To Look a Lot Like Christmas": 4,
     "Light Of Christmas": 3,
     "Noel (He Is Born)": 3,
@@ -70,7 +71,7 @@
     "Fireflies": 1,
     "let_it_go": 1
    },
-   "totalRequests": 21,
+   "totalRequests": 23,
    "nights": {
     "2026-11-28": {
      "requests": {
@@ -196,21 +197,23 @@
       "Best of Michael Jackson": 1,
       "Santa Shark": 1,
       "The Polar Express": 1,
-      "let_it_go": 1
+      "let_it_go": 1,
+      "Hot Chocolate": 1,
+      "disney mashup": 1
      },
      "plays": {
       "KPOP Demon Hunters": 2,
       "9 to 5": 1,
       "Dance Mode": 3,
-      "PSA_Santa": 9,
+      "PSA_Santa": 10,
       "Santa Shark": 2,
-      "Hot Chocolate": 2,
+      "Hot Chocolate": 3,
       "How Far I'll Go from Moana": 1,
       "You're Welcome": 1,
       "Encanto Compilation": 2,
       "Best of Frozen v2": 1,
       "The Polar Express": 3,
-      "disney mashup": 1,
+      "disney mashup": 2,
       "Pirates": 1,
       "December": 2,
       "Noel (He Is Born)": 1,
@@ -218,7 +221,7 @@
       "Light Of Christmas": 1,
       "Step Into Christmas": 1,
       "All I Want for Christmas Is You": 1,
-      "The Christmas Song": 2,
+      "The Christmas Song": 3,
       "Magic": 2,
       "Candy Cane Lane": 1,
       "Feliz Navidad": 1,
@@ -237,7 +240,7 @@
       "Best of Michael Jackson": 1,
       "let_it_go": 1
      },
-     "totalRequests": 7
+     "totalRequests": 9
     }
    }
   }
