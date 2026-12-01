@@ -4,7 +4,7 @@
   "christmas-2026": {
    "requests": {
     "Feliz Navidad": 1,
-    "All I Want for Christmas Is You": 4,
+    "All I Want for Christmas Is You": 3,
     "Taylor Swift Compilation": 1,
     "Dance Mode": 4,
     "disney mashup": 2,
@@ -74,7 +74,7 @@
     "Best of Star Wars Medley": 1,
     "Cold Heart (PNAU Remix)": 1
    },
-   "totalRequests": 28,
+   "totalRequests": 27,
    "nights": {
     "2026-11-28": {
      "requests": {
@@ -262,8 +262,7 @@
       "9 to 5": 1,
       "Dance Mode": 1,
       "Dont stop the santa man": 1,
-      "The Greatest Show": 1,
-      "All I Want for Christmas Is You": 1
+      "The Greatest Show": 1
      },
      "plays": {
       "Dance Mode": 3,
@@ -286,7 +285,7 @@
       "It's Beginning To Look a Lot Like Christmas": 1,
       "Little Drummer Boy": 1
      },
-     "totalRequests": 5
+     "totalRequests": 4
     }
    }
   }
