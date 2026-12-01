@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-01T23:15:48Z",
+ "updated": "2026-12-01T23:26:35Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
     "Feliz Navidad": 1,
     "All I Want for Christmas Is You": 3,
     "Taylor Swift Compilation": 1,
-    "Dance Mode": 4,
+    "Dance Mode": 5,
     "disney mashup": 2,
     "The Greatest Show": 2,
     "You're Welcome": 1,
@@ -18,14 +18,15 @@
     "The Polar Express": 1,
     "let_it_go": 1,
     "Hot Chocolate": 1,
-    "Dont stop the santa man": 1
+    "Dont stop the santa man": 1,
+    "Best of Star Wars Medley": 1
    },
    "plays": {
     "How Far I'll Go from Moana": 4,
     "KPOP Demon Hunters": 10,
-    "Feliz Navidad": 4,
+    "Feliz Navidad": 5,
     "All I Want for Christmas Is You": 8,
-    "PSA_Santa": 40,
+    "PSA_Santa": 41,
     "Little Drummer Boy": 4,
     "Santa Shark": 7,
     "Best of Frozen v2": 6,
@@ -34,7 +35,7 @@
     "The Polar Express": 8,
     "Hot Chocolate": 11,
     "Encanto Compilation": 6,
-    "Dance Mode": 9,
+    "Dance Mode": 10,
     "Pirates": 6,
     "Rudolph The Red-Nosed Reindeer": 4,
     "Sleigh Ride": 3,
@@ -42,7 +43,7 @@
     "Taylor Swift Compilation": 5,
     "The Greatest Show": 4,
     "9 to 5": 5,
-    "Magic": 4,
+    "Magic": 5,
     "Dont stop the santa man": 4,
     "What Christmas Means to Me": 4,
     "Merry Christmas": 4,
@@ -71,10 +72,10 @@
     "Gangnam Style": 2,
     "Fireflies": 2,
     "let_it_go": 1,
-    "Best of Star Wars Medley": 1,
+    "Best of Star Wars Medley": 2,
     "Cold Heart (PNAU Remix)": 1
    },
-   "totalRequests": 27,
+   "totalRequests": 29,
    "nights": {
     "2026-11-28": {
      "requests": {
@@ -260,13 +261,14 @@
     "2026-12-01": {
      "requests": {
       "9 to 5": 1,
-      "Dance Mode": 1,
+      "Dance Mode": 2,
       "Dont stop the santa man": 1,
-      "The Greatest Show": 1
+      "The Greatest Show": 1,
+      "Best of Star Wars Medley": 1
      },
      "plays": {
-      "Dance Mode": 3,
-      "PSA_Santa": 4,
+      "Dance Mode": 4,
+      "PSA_Santa": 5,
       "Santa Shark": 1,
       "You're Welcome": 1,
       "Hot Chocolate": 1,
@@ -283,9 +285,12 @@
       "Kid On Christmas (Innovative Version)": 3,
       "All I Want for Christmas Is You": 1,
       "It's Beginning To Look a Lot Like Christmas": 1,
-      "Little Drummer Boy": 1
+      "Little Drummer Boy": 1,
+      "Feliz Navidad": 1,
+      "Magic": 1,
+      "Best of Star Wars Medley": 1
      },
-     "totalRequests": 4
+     "totalRequests": 6
     }
    }
   }
