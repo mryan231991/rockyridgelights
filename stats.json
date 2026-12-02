@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T22:56:24Z",
+ "updated": "2026-12-02T23:06:37Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -44,11 +44,11 @@
     "Taylor Swift Compilation": 5,
     "The Greatest Show": 5,
     "9 to 5": 6,
-    "Magic": 6,
+    "Magic": 7,
     "Dont stop the santa man": 6,
     "What Christmas Means to Me": 5,
     "Merry Christmas": 5,
-    "December": 5,
+    "December": 6,
     "Candy Cane Lane": 6,
     "Step Into Christmas": 7,
     "Sounding Joy": 4,
@@ -333,7 +333,9 @@
       "Pirates": 1,
       "The Polar Express": 1,
       "Best of Frozen v2": 2,
-      "disney mashup": 1
+      "disney mashup": 1,
+      "Magic": 1,
+      "December": 1
      },
      "totalRequests": 0
     }
