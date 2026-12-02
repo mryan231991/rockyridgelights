@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T01:38:55Z",
+ "updated": "2026-12-02T01:49:07Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -69,8 +69,8 @@
     "Lets Groove": 2,
     "Believer": 2,
     "Christmas Eve Sarajevo": 4,
-    "Best of Michael Jackson": 4,
-    "Gangnam Style": 2,
+    "Best of Michael Jackson": 5,
+    "Gangnam Style": 3,
     "Fireflies": 3,
     "let_it_go": 1,
     "Best of Star Wars Medley": 3,
@@ -311,7 +311,9 @@
       "Queen Mashup": 1,
       "Fireflies": 1,
       "John William Mashup": 1,
-      "Uptown Funk": 1
+      "Uptown Funk": 1,
+      "Gangnam Style": 1,
+      "Best of Michael Jackson": 1
      },
      "totalRequests": 7
     }
