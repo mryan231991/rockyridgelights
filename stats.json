@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T23:57:09Z",
+ "updated": "2026-12-02T00:07:10Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -26,8 +26,8 @@
     "How Far I'll Go from Moana": 4,
     "KPOP Demon Hunters": 10,
     "Feliz Navidad": 5,
-    "All I Want for Christmas Is You": 8,
-    "PSA_Santa": 43,
+    "All I Want for Christmas Is You": 9,
+    "PSA_Santa": 44,
     "Little Drummer Boy": 4,
     "Santa Shark": 7,
     "Best of Frozen v2": 6,
@@ -46,12 +46,12 @@
     "9 to 5": 5,
     "Magic": 6,
     "Dont stop the santa man": 5,
-    "What Christmas Means to Me": 4,
+    "What Christmas Means to Me": 5,
     "Merry Christmas": 4,
     "December": 4,
     "Candy Cane Lane": 4,
     "Step Into Christmas": 5,
-    "Sounding Joy": 3,
+    "Sounding Joy": 4,
     "Kid On Christmas (Innovative Version)": 7,
     "The Christmas Song": 6,
     "It's Beginning To Look a Lot Like Christmas": 5,
@@ -270,7 +270,7 @@
      },
      "plays": {
       "Dance Mode": 4,
-      "PSA_Santa": 7,
+      "PSA_Santa": 8,
       "Santa Shark": 1,
       "You're Welcome": 1,
       "Hot Chocolate": 1,
@@ -285,7 +285,7 @@
       "The Greatest Show": 1,
       "KPOP Demon Hunters": 1,
       "Kid On Christmas (Innovative Version)": 3,
-      "All I Want for Christmas Is You": 1,
+      "All I Want for Christmas Is You": 2,
       "It's Beginning To Look a Lot Like Christmas": 1,
       "Little Drummer Boy": 1,
       "Feliz Navidad": 1,
@@ -296,7 +296,9 @@
       "Noel (He Is Born)": 1,
       "Sleigh Ride": 1,
       "Christmas Can can": 1,
-      "You Make It Feel Like Christmas": 1
+      "You Make It Feel Like Christmas": 1,
+      "Sounding Joy": 1,
+      "What Christmas Means to Me": 1
      },
      "totalRequests": 7
     }
