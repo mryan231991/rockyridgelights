@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T23:26:59Z",
+ "updated": "2026-12-02T23:37:09Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -30,8 +30,8 @@
     "KPOP Demon Hunters": 12,
     "Feliz Navidad": 5,
     "All I Want for Christmas Is You": 10,
-    "PSA_Santa": 54,
-    "Little Drummer Boy": 4,
+    "PSA_Santa": 55,
+    "Little Drummer Boy": 5,
     "Santa Shark": 9,
     "Best of Frozen v2": 8,
     "disney mashup": 8,
@@ -49,7 +49,7 @@
     "9 to 5": 6,
     "Magic": 7,
     "Dont stop the santa man": 6,
-    "What Christmas Means to Me": 5,
+    "What Christmas Means to Me": 6,
     "Merry Christmas": 5,
     "December": 6,
     "Candy Cane Lane": 6,
@@ -334,7 +334,7 @@
      },
      "plays": {
       "How Far I'll Go from Moana": 1,
-      "PSA_Santa": 4,
+      "PSA_Santa": 5,
       "Hot Chocolate": 2,
       "KPOP Demon Hunters": 1,
       "You're Welcome": 1,
@@ -351,7 +351,9 @@
       "do_you_want_to_build_a_snowman": 1,
       "some_things_never_change": 1,
       "Gangnam Style": 1,
-      "You Make It Feel Like Christmas": 1
+      "You Make It Feel Like Christmas": 1,
+      "Little Drummer Boy": 1,
+      "What Christmas Means to Me": 1
      },
      "totalRequests": 5
     }
