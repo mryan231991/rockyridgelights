@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T00:37:46Z",
+ "updated": "2026-12-02T00:47:56Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -38,17 +38,17 @@
     "Encanto Compilation": 6,
     "Dance Mode": 10,
     "Pirates": 6,
-    "Rudolph The Red-Nosed Reindeer": 5,
+    "Rudolph The Red-Nosed Reindeer": 6,
     "Sleigh Ride": 4,
     "Shake The Snow Globe": 5,
     "Taylor Swift Compilation": 5,
     "The Greatest Show": 4,
     "9 to 5": 5,
     "Magic": 6,
-    "Dont stop the santa man": 5,
+    "Dont stop the santa man": 6,
     "What Christmas Means to Me": 5,
     "Merry Christmas": 5,
-    "December": 4,
+    "December": 5,
     "Candy Cane Lane": 5,
     "Step Into Christmas": 6,
     "Sounding Joy": 4,
@@ -281,7 +281,7 @@
       "The Polar Express": 2,
       "Best of Frozen v2": 2,
       "9 to 5": 1,
-      "Dont stop the santa man": 2,
+      "Dont stop the santa man": 3,
       "The Greatest Show": 1,
       "KPOP Demon Hunters": 1,
       "Kid On Christmas (Innovative Version)": 3,
@@ -305,7 +305,8 @@
       "Merry Christmas": 1,
       "Step Into Christmas": 1,
       "Shake The Snow Globe": 1,
-      "Rudolph The Red-Nosed Reindeer": 1
+      "Rudolph The Red-Nosed Reindeer": 2,
+      "December": 1
      },
      "totalRequests": 7
     }
