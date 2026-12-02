@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T00:27:36Z",
+ "updated": "2026-12-02T00:37:46Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -27,7 +27,7 @@
     "KPOP Demon Hunters": 10,
     "Feliz Navidad": 5,
     "All I Want for Christmas Is You": 9,
-    "PSA_Santa": 45,
+    "PSA_Santa": 46,
     "Little Drummer Boy": 4,
     "Santa Shark": 7,
     "Best of Frozen v2": 6,
@@ -38,9 +38,9 @@
     "Encanto Compilation": 6,
     "Dance Mode": 10,
     "Pirates": 6,
-    "Rudolph The Red-Nosed Reindeer": 4,
+    "Rudolph The Red-Nosed Reindeer": 5,
     "Sleigh Ride": 4,
-    "Shake The Snow Globe": 4,
+    "Shake The Snow Globe": 5,
     "Taylor Swift Compilation": 5,
     "The Greatest Show": 4,
     "9 to 5": 5,
@@ -50,7 +50,7 @@
     "Merry Christmas": 5,
     "December": 4,
     "Candy Cane Lane": 5,
-    "Step Into Christmas": 5,
+    "Step Into Christmas": 6,
     "Sounding Joy": 4,
     "Kid On Christmas (Innovative Version)": 7,
     "The Christmas Song": 6,
@@ -270,7 +270,7 @@
      },
      "plays": {
       "Dance Mode": 4,
-      "PSA_Santa": 9,
+      "PSA_Santa": 10,
       "Santa Shark": 1,
       "You're Welcome": 1,
       "Hot Chocolate": 2,
@@ -302,7 +302,10 @@
       "Light Of Christmas": 1,
       "Candy Cane Lane": 1,
       "Christmas Eve Sarajevo": 1,
-      "Merry Christmas": 1
+      "Merry Christmas": 1,
+      "Step Into Christmas": 1,
+      "Shake The Snow Globe": 1,
+      "Rudolph The Red-Nosed Reindeer": 1
      },
      "totalRequests": 7
     }
