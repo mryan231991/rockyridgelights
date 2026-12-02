@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-02T23:47:18Z",
+ "updated": "2026-12-02T23:57:28Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
     "Feliz Navidad": 1,
-    "All I Want for Christmas Is You": 3,
+    "All I Want for Christmas Is You": 4,
     "Taylor Swift Compilation": 1,
     "Dance Mode": 7,
     "disney mashup": 2,
@@ -20,16 +20,17 @@
     "Hot Chocolate": 1,
     "Dont stop the santa man": 1,
     "Best of Star Wars Medley": 1,
-    "Danger Zone": 1,
+    "Danger Zone": 2,
     "do_you_want_to_build_a_snowman": 1,
     "some_things_never_change": 1,
-    "Gangnam Style": 1
+    "Gangnam Style": 1,
+    "John William Mashup": 1
    },
    "plays": {
     "How Far I'll Go from Moana": 5,
     "KPOP Demon Hunters": 12,
     "Feliz Navidad": 5,
-    "All I Want for Christmas Is You": 10,
+    "All I Want for Christmas Is You": 11,
     "PSA_Santa": 55,
     "Little Drummer Boy": 5,
     "Santa Shark": 9,
@@ -48,7 +49,7 @@
     "The Greatest Show": 5,
     "9 to 5": 6,
     "Magic": 7,
-    "Dont stop the santa man": 6,
+    "Dont stop the santa man": 7,
     "What Christmas Means to Me": 6,
     "Merry Christmas": 7,
     "December": 6,
@@ -65,10 +66,10 @@
     "Uptown Funk": 3,
     "Don't Start Now": 3,
     "Shut Up and Dance": 4,
-    "John William Mashup": 3,
+    "John William Mashup": 4,
     "Best of Wicked Part 1 Medley - Final": 3,
     "Queen Mashup": 4,
-    "Danger Zone": 5,
+    "Danger Zone": 6,
     "Lets Groove": 3,
     "Believer": 2,
     "Christmas Eve Sarajevo": 4,
@@ -81,7 +82,7 @@
     "do_you_want_to_build_a_snowman": 1,
     "some_things_never_change": 1
    },
-   "totalRequests": 36,
+   "totalRequests": 39,
    "nights": {
     "2026-11-28": {
      "requests": {
@@ -330,7 +331,10 @@
       "do_you_want_to_build_a_snowman": 1,
       "some_things_never_change": 1,
       "Gangnam Style": 1,
-      "Santa Shark": 1
+      "Santa Shark": 1,
+      "All I Want for Christmas Is You": 1,
+      "Danger Zone": 1,
+      "John William Mashup": 1
      },
      "plays": {
       "How Far I'll Go from Moana": 1,
@@ -356,9 +360,13 @@
       "What Christmas Means to Me": 1,
       "Candy Cane Lane": 1,
       "Rudolph The Red-Nosed Reindeer": 1,
-      "Merry Christmas": 2
+      "Merry Christmas": 2,
+      "Dont stop the santa man": 1,
+      "All I Want for Christmas Is You": 1,
+      "Danger Zone": 1,
+      "John William Mashup": 1
      },
-     "totalRequests": 6
+     "totalRequests": 9
     }
    }
   }
