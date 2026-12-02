@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T01:28:42Z",
+ "updated": "2026-12-02T01:38:55Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -27,7 +27,7 @@
     "KPOP Demon Hunters": 11,
     "Feliz Navidad": 5,
     "All I Want for Christmas Is You": 10,
-    "PSA_Santa": 48,
+    "PSA_Santa": 49,
     "Little Drummer Boy": 4,
     "Santa Shark": 7,
     "Best of Frozen v2": 6,
@@ -59,7 +59,7 @@
     "Noel (He Is Born)": 4,
     "You Make It Feel Like Christmas": 5,
     "Christmas Can can": 4,
-    "Uptown Funk": 2,
+    "Uptown Funk": 3,
     "Don't Start Now": 3,
     "Shut Up and Dance": 3,
     "John William Mashup": 3,
@@ -73,7 +73,7 @@
     "Gangnam Style": 2,
     "Fireflies": 3,
     "let_it_go": 1,
-    "Best of Star Wars Medley": 2,
+    "Best of Star Wars Medley": 3,
     "Cold Heart (PNAU Remix)": 2
    },
    "totalRequests": 30,
@@ -270,7 +270,7 @@
      },
      "plays": {
       "Dance Mode": 4,
-      "PSA_Santa": 12,
+      "PSA_Santa": 13,
       "Santa Shark": 1,
       "You're Welcome": 1,
       "Hot Chocolate": 2,
@@ -290,7 +290,7 @@
       "Little Drummer Boy": 1,
       "Feliz Navidad": 1,
       "Magic": 2,
-      "Best of Star Wars Medley": 1,
+      "Best of Star Wars Medley": 2,
       "Danger Zone": 2,
       "The Christmas Song": 2,
       "Noel (He Is Born)": 1,
@@ -310,7 +310,8 @@
       "Cold Heart (PNAU Remix)": 1,
       "Queen Mashup": 1,
       "Fireflies": 1,
-      "John William Mashup": 1
+      "John William Mashup": 1,
+      "Uptown Funk": 1
      },
      "totalRequests": 7
     }
