@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T01:49:07Z",
+ "updated": "2026-12-02T01:59:17Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -27,7 +27,7 @@
     "KPOP Demon Hunters": 11,
     "Feliz Navidad": 5,
     "All I Want for Christmas Is You": 10,
-    "PSA_Santa": 49,
+    "PSA_Santa": 50,
     "Little Drummer Boy": 4,
     "Santa Shark": 7,
     "Best of Frozen v2": 6,
@@ -42,7 +42,7 @@
     "Sleigh Ride": 4,
     "Shake The Snow Globe": 5,
     "Taylor Swift Compilation": 5,
-    "The Greatest Show": 4,
+    "The Greatest Show": 5,
     "9 to 5": 6,
     "Magic": 6,
     "Dont stop the santa man": 6,
@@ -61,12 +61,12 @@
     "Christmas Can can": 4,
     "Uptown Funk": 3,
     "Don't Start Now": 3,
-    "Shut Up and Dance": 3,
+    "Shut Up and Dance": 4,
     "John William Mashup": 3,
     "Best of Wicked Part 1 Medley - Final": 3,
     "Queen Mashup": 4,
     "Danger Zone": 5,
-    "Lets Groove": 2,
+    "Lets Groove": 3,
     "Believer": 2,
     "Christmas Eve Sarajevo": 4,
     "Best of Michael Jackson": 5,
@@ -270,7 +270,7 @@
      },
      "plays": {
       "Dance Mode": 4,
-      "PSA_Santa": 13,
+      "PSA_Santa": 14,
       "Santa Shark": 1,
       "You're Welcome": 1,
       "Hot Chocolate": 2,
@@ -282,7 +282,7 @@
       "Best of Frozen v2": 2,
       "9 to 5": 2,
       "Dont stop the santa man": 3,
-      "The Greatest Show": 1,
+      "The Greatest Show": 2,
       "KPOP Demon Hunters": 2,
       "Kid On Christmas (Innovative Version)": 3,
       "All I Want for Christmas Is You": 3,
@@ -313,7 +313,9 @@
       "John William Mashup": 1,
       "Uptown Funk": 1,
       "Gangnam Style": 1,
-      "Best of Michael Jackson": 1
+      "Best of Michael Jackson": 1,
+      "Shut Up and Dance": 1,
+      "Lets Groove": 1
      },
      "totalRequests": 7
     }
