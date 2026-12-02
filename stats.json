@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T22:36:05Z",
+ "updated": "2026-12-02T22:46:15Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -31,7 +31,7 @@
     "Little Drummer Boy": 4,
     "Santa Shark": 8,
     "Best of Frozen v2": 7,
-    "disney mashup": 7,
+    "disney mashup": 8,
     "You're Welcome": 8,
     "The Polar Express": 10,
     "Hot Chocolate": 13,
@@ -332,7 +332,8 @@
       "Dance Mode": 1,
       "Pirates": 1,
       "The Polar Express": 1,
-      "Best of Frozen v2": 1
+      "Best of Frozen v2": 1,
+      "disney mashup": 1
      },
      "totalRequests": 0
     }
