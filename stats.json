@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-02T23:06:37Z",
+ "updated": "2026-12-02T23:16:50Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
     "Feliz Navidad": 1,
     "All I Want for Christmas Is You": 3,
     "Taylor Swift Compilation": 1,
-    "Dance Mode": 5,
+    "Dance Mode": 6,
     "disney mashup": 2,
     "The Greatest Show": 2,
     "You're Welcome": 1,
@@ -20,7 +20,8 @@
     "Hot Chocolate": 1,
     "Dont stop the santa man": 1,
     "Best of Star Wars Medley": 1,
-    "Danger Zone": 1
+    "Danger Zone": 1,
+    "do_you_want_to_build_a_snowman": 1
    },
    "plays": {
     "How Far I'll Go from Moana": 5,
@@ -34,9 +35,9 @@
     "disney mashup": 8,
     "You're Welcome": 8,
     "The Polar Express": 10,
-    "Hot Chocolate": 13,
+    "Hot Chocolate": 14,
     "Encanto Compilation": 7,
-    "Dance Mode": 11,
+    "Dance Mode": 12,
     "Pirates": 7,
     "Rudolph The Red-Nosed Reindeer": 6,
     "Sleigh Ride": 4,
@@ -56,7 +57,7 @@
     "The Christmas Song": 7,
     "It's Beginning To Look a Lot Like Christmas": 5,
     "Light Of Christmas": 4,
-    "Noel (He Is Born)": 4,
+    "Noel (He Is Born)": 5,
     "You Make It Feel Like Christmas": 5,
     "Christmas Can can": 4,
     "Uptown Funk": 3,
@@ -74,9 +75,10 @@
     "Fireflies": 3,
     "let_it_go": 1,
     "Best of Star Wars Medley": 3,
-    "Cold Heart (PNAU Remix)": 2
+    "Cold Heart (PNAU Remix)": 2,
+    "do_you_want_to_build_a_snowman": 1
    },
-   "totalRequests": 30,
+   "totalRequests": 32,
    "nights": {
     "2026-11-28": {
      "requests": {
@@ -320,24 +322,29 @@
      "totalRequests": 7
     },
     "2026-12-02": {
-     "requests": {},
+     "requests": {
+      "Dance Mode": 1,
+      "do_you_want_to_build_a_snowman": 1
+     },
      "plays": {
       "How Far I'll Go from Moana": 1,
       "PSA_Santa": 4,
-      "Hot Chocolate": 1,
+      "Hot Chocolate": 2,
       "KPOP Demon Hunters": 1,
       "You're Welcome": 1,
       "Santa Shark": 1,
       "Encanto Compilation": 1,
-      "Dance Mode": 1,
+      "Dance Mode": 2,
       "Pirates": 1,
       "The Polar Express": 1,
       "Best of Frozen v2": 2,
       "disney mashup": 1,
       "Magic": 1,
-      "December": 1
+      "December": 1,
+      "Noel (He Is Born)": 1,
+      "do_you_want_to_build_a_snowman": 1
      },
-     "totalRequests": 0
+     "totalRequests": 2
     }
    }
   }
