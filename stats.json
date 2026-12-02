@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T01:08:20Z",
+ "updated": "2026-12-02T01:18:33Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -24,10 +24,10 @@
    },
    "plays": {
     "How Far I'll Go from Moana": 4,
-    "KPOP Demon Hunters": 10,
+    "KPOP Demon Hunters": 11,
     "Feliz Navidad": 5,
     "All I Want for Christmas Is You": 10,
-    "PSA_Santa": 47,
+    "PSA_Santa": 48,
     "Little Drummer Boy": 4,
     "Santa Shark": 7,
     "Best of Frozen v2": 6,
@@ -71,7 +71,7 @@
     "Christmas Eve Sarajevo": 4,
     "Best of Michael Jackson": 4,
     "Gangnam Style": 2,
-    "Fireflies": 2,
+    "Fireflies": 3,
     "let_it_go": 1,
     "Best of Star Wars Medley": 2,
     "Cold Heart (PNAU Remix)": 2
@@ -270,7 +270,7 @@
      },
      "plays": {
       "Dance Mode": 4,
-      "PSA_Santa": 11,
+      "PSA_Santa": 12,
       "Santa Shark": 1,
       "You're Welcome": 1,
       "Hot Chocolate": 2,
@@ -283,7 +283,7 @@
       "9 to 5": 1,
       "Dont stop the santa man": 3,
       "The Greatest Show": 1,
-      "KPOP Demon Hunters": 1,
+      "KPOP Demon Hunters": 2,
       "Kid On Christmas (Innovative Version)": 3,
       "All I Want for Christmas Is You": 3,
       "It's Beginning To Look a Lot Like Christmas": 1,
@@ -308,7 +308,8 @@
       "Rudolph The Red-Nosed Reindeer": 2,
       "December": 1,
       "Cold Heart (PNAU Remix)": 1,
-      "Queen Mashup": 1
+      "Queen Mashup": 1,
+      "Fireflies": 1
      },
      "totalRequests": 7
     }
