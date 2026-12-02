@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-02T23:37:09Z",
+ "updated": "2026-12-02T23:47:18Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
     "Feliz Navidad": 1,
     "All I Want for Christmas Is You": 3,
     "Taylor Swift Compilation": 1,
-    "Dance Mode": 6,
+    "Dance Mode": 7,
     "disney mashup": 2,
     "The Greatest Show": 2,
     "You're Welcome": 1,
@@ -39,9 +39,9 @@
     "The Polar Express": 10,
     "Hot Chocolate": 14,
     "Encanto Compilation": 7,
-    "Dance Mode": 12,
+    "Dance Mode": 13,
     "Pirates": 7,
-    "Rudolph The Red-Nosed Reindeer": 6,
+    "Rudolph The Red-Nosed Reindeer": 7,
     "Sleigh Ride": 4,
     "Shake The Snow Globe": 5,
     "Taylor Swift Compilation": 5,
@@ -50,9 +50,9 @@
     "Magic": 7,
     "Dont stop the santa man": 6,
     "What Christmas Means to Me": 6,
-    "Merry Christmas": 5,
+    "Merry Christmas": 7,
     "December": 6,
-    "Candy Cane Lane": 6,
+    "Candy Cane Lane": 7,
     "Step Into Christmas": 7,
     "Sounding Joy": 4,
     "Kid On Christmas (Innovative Version)": 7,
@@ -81,7 +81,7 @@
     "do_you_want_to_build_a_snowman": 1,
     "some_things_never_change": 1
    },
-   "totalRequests": 35,
+   "totalRequests": 36,
    "nights": {
     "2026-11-28": {
      "requests": {
@@ -326,7 +326,7 @@
     },
     "2026-12-02": {
      "requests": {
-      "Dance Mode": 1,
+      "Dance Mode": 2,
       "do_you_want_to_build_a_snowman": 1,
       "some_things_never_change": 1,
       "Gangnam Style": 1,
@@ -340,7 +340,7 @@
       "You're Welcome": 1,
       "Santa Shark": 2,
       "Encanto Compilation": 1,
-      "Dance Mode": 2,
+      "Dance Mode": 3,
       "Pirates": 1,
       "The Polar Express": 1,
       "Best of Frozen v2": 2,
@@ -353,9 +353,12 @@
       "Gangnam Style": 1,
       "You Make It Feel Like Christmas": 1,
       "Little Drummer Boy": 1,
-      "What Christmas Means to Me": 1
+      "What Christmas Means to Me": 1,
+      "Candy Cane Lane": 1,
+      "Rudolph The Red-Nosed Reindeer": 1,
+      "Merry Christmas": 2
      },
-     "totalRequests": 5
+     "totalRequests": 6
     }
    }
   }
