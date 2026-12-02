@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T00:17:24Z",
+ "updated": "2026-12-02T00:27:36Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -34,7 +34,7 @@
     "disney mashup": 7,
     "You're Welcome": 7,
     "The Polar Express": 9,
-    "Hot Chocolate": 11,
+    "Hot Chocolate": 12,
     "Encanto Compilation": 6,
     "Dance Mode": 10,
     "Pirates": 6,
@@ -47,7 +47,7 @@
     "Magic": 6,
     "Dont stop the santa man": 5,
     "What Christmas Means to Me": 5,
-    "Merry Christmas": 4,
+    "Merry Christmas": 5,
     "December": 4,
     "Candy Cane Lane": 5,
     "Step Into Christmas": 5,
@@ -68,7 +68,7 @@
     "Danger Zone": 4,
     "Lets Groove": 2,
     "Believer": 2,
-    "Christmas Eve Sarajevo": 3,
+    "Christmas Eve Sarajevo": 4,
     "Best of Michael Jackson": 4,
     "Gangnam Style": 2,
     "Fireflies": 2,
@@ -273,7 +273,7 @@
       "PSA_Santa": 9,
       "Santa Shark": 1,
       "You're Welcome": 1,
-      "Hot Chocolate": 1,
+      "Hot Chocolate": 2,
       "disney mashup": 1,
       "How Far I'll Go from Moana": 1,
       "Encanto Compilation": 1,
@@ -300,7 +300,9 @@
       "Sounding Joy": 1,
       "What Christmas Means to Me": 1,
       "Light Of Christmas": 1,
-      "Candy Cane Lane": 1
+      "Candy Cane Lane": 1,
+      "Christmas Eve Sarajevo": 1,
+      "Merry Christmas": 1
      },
      "totalRequests": 7
     }
