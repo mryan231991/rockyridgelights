@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T23:16:50Z",
+ "updated": "2026-12-02T23:26:59Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -12,7 +12,7 @@
     "You're Welcome": 1,
     "Best of Frozen v2": 1,
     "9 to 5": 3,
-    "Santa Shark": 3,
+    "Santa Shark": 4,
     "Little Drummer Boy": 1,
     "Best of Michael Jackson": 1,
     "The Polar Express": 1,
@@ -21,7 +21,9 @@
     "Dont stop the santa man": 1,
     "Best of Star Wars Medley": 1,
     "Danger Zone": 1,
-    "do_you_want_to_build_a_snowman": 1
+    "do_you_want_to_build_a_snowman": 1,
+    "some_things_never_change": 1,
+    "Gangnam Style": 1
    },
    "plays": {
     "How Far I'll Go from Moana": 5,
@@ -30,7 +32,7 @@
     "All I Want for Christmas Is You": 10,
     "PSA_Santa": 54,
     "Little Drummer Boy": 4,
-    "Santa Shark": 8,
+    "Santa Shark": 9,
     "Best of Frozen v2": 8,
     "disney mashup": 8,
     "You're Welcome": 8,
@@ -58,7 +60,7 @@
     "It's Beginning To Look a Lot Like Christmas": 5,
     "Light Of Christmas": 4,
     "Noel (He Is Born)": 5,
-    "You Make It Feel Like Christmas": 5,
+    "You Make It Feel Like Christmas": 6,
     "Christmas Can can": 4,
     "Uptown Funk": 3,
     "Don't Start Now": 3,
@@ -71,14 +73,15 @@
     "Believer": 2,
     "Christmas Eve Sarajevo": 4,
     "Best of Michael Jackson": 5,
-    "Gangnam Style": 3,
+    "Gangnam Style": 4,
     "Fireflies": 3,
     "let_it_go": 1,
     "Best of Star Wars Medley": 3,
     "Cold Heart (PNAU Remix)": 2,
-    "do_you_want_to_build_a_snowman": 1
+    "do_you_want_to_build_a_snowman": 1,
+    "some_things_never_change": 1
    },
-   "totalRequests": 32,
+   "totalRequests": 35,
    "nights": {
     "2026-11-28": {
      "requests": {
@@ -324,7 +327,10 @@
     "2026-12-02": {
      "requests": {
       "Dance Mode": 1,
-      "do_you_want_to_build_a_snowman": 1
+      "do_you_want_to_build_a_snowman": 1,
+      "some_things_never_change": 1,
+      "Gangnam Style": 1,
+      "Santa Shark": 1
      },
      "plays": {
       "How Far I'll Go from Moana": 1,
@@ -332,7 +338,7 @@
       "Hot Chocolate": 2,
       "KPOP Demon Hunters": 1,
       "You're Welcome": 1,
-      "Santa Shark": 1,
+      "Santa Shark": 2,
       "Encanto Compilation": 1,
       "Dance Mode": 2,
       "Pirates": 1,
@@ -342,9 +348,12 @@
       "Magic": 1,
       "December": 1,
       "Noel (He Is Born)": 1,
-      "do_you_want_to_build_a_snowman": 1
+      "do_you_want_to_build_a_snowman": 1,
+      "some_things_never_change": 1,
+      "Gangnam Style": 1,
+      "You Make It Feel Like Christmas": 1
      },
-     "totalRequests": 2
+     "totalRequests": 5
     }
    }
   }
