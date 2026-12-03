@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T00:17:42Z",
+ "updated": "2026-12-03T00:27:51Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -11,7 +11,7 @@
     "The Greatest Show": 2,
     "You're Welcome": 1,
     "Best of Frozen v2": 1,
-    "9 to 5": 3,
+    "9 to 5": 4,
     "Santa Shark": 5,
     "Little Drummer Boy": 1,
     "Best of Michael Jackson": 1,
@@ -27,7 +27,8 @@
     "John William Mashup": 1,
     "Pirates": 2,
     "Believer": 1,
-    "KPOP Demon Hunters": 1
+    "KPOP Demon Hunters": 1,
+    "Uptown Funk": 1
    },
    "plays": {
     "How Far I'll Go from Moana": 5,
@@ -50,9 +51,9 @@
     "Shake The Snow Globe": 5,
     "Taylor Swift Compilation": 5,
     "The Greatest Show": 5,
-    "9 to 5": 6,
+    "9 to 5": 7,
     "Magic": 7,
-    "Dont stop the santa man": 8,
+    "Dont stop the santa man": 9,
     "What Christmas Means to Me": 6,
     "Merry Christmas": 7,
     "December": 6,
@@ -66,7 +67,7 @@
     "Noel (He Is Born)": 5,
     "You Make It Feel Like Christmas": 6,
     "Christmas Can can": 4,
-    "Uptown Funk": 3,
+    "Uptown Funk": 4,
     "Don't Start Now": 3,
     "Shut Up and Dance": 4,
     "John William Mashup": 4,
@@ -85,7 +86,7 @@
     "do_you_want_to_build_a_snowman": 1,
     "some_things_never_change": 1
    },
-   "totalRequests": 45,
+   "totalRequests": 47,
    "nights": {
     "2026-11-28": {
      "requests": {
@@ -340,7 +341,9 @@
       "John William Mashup": 1,
       "Pirates": 2,
       "Believer": 1,
-      "KPOP Demon Hunters": 1
+      "KPOP Demon Hunters": 1,
+      "Uptown Funk": 1,
+      "9 to 5": 1
      },
      "plays": {
       "How Far I'll Go from Moana": 1,
@@ -367,13 +370,15 @@
       "Candy Cane Lane": 1,
       "Rudolph The Red-Nosed Reindeer": 1,
       "Merry Christmas": 2,
-      "Dont stop the santa man": 2,
+      "Dont stop the santa man": 3,
       "All I Want for Christmas Is You": 2,
       "Danger Zone": 1,
       "John William Mashup": 1,
-      "Believer": 1
+      "Believer": 1,
+      "Uptown Funk": 1,
+      "9 to 5": 1
      },
-     "totalRequests": 15
+     "totalRequests": 17
     }
    }
   }
