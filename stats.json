@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-03T23:06:23Z",
+ "updated": "2026-12-03T23:16:38Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
     "Feliz Navidad": 1,
     "All I Want for Christmas Is You": 5,
     "Taylor Swift Compilation": 1,
-    "Dance Mode": 7,
+    "Dance Mode": 8,
     "disney mashup": 2,
     "The Greatest Show": 3,
     "You're Welcome": 1,
@@ -37,7 +37,7 @@
     "Feliz Navidad": 5,
     "All I Want for Christmas Is You": 12,
     "PSA_Santa": 64,
-    "Little Drummer Boy": 5,
+    "Little Drummer Boy": 6,
     "Santa Shark": 11,
     "Best of Frozen v2": 9,
     "disney mashup": 9,
@@ -45,7 +45,7 @@
     "The Polar Express": 14,
     "Hot Chocolate": 16,
     "Encanto Compilation": 8,
-    "Dance Mode": 14,
+    "Dance Mode": 15,
     "Pirates": 11,
     "Rudolph The Red-Nosed Reindeer": 7,
     "Sleigh Ride": 5,
@@ -59,7 +59,7 @@
     "Merry Christmas": 7,
     "December": 7,
     "Candy Cane Lane": 7,
-    "Step Into Christmas": 8,
+    "Step Into Christmas": 9,
     "Sounding Joy": 5,
     "Kid On Christmas (Innovative Version)": 8,
     "The Christmas Song": 8,
@@ -87,7 +87,7 @@
     "do_you_want_to_build_a_snowman": 1,
     "some_things_never_change": 1
    },
-   "totalRequests": 51,
+   "totalRequests": 52,
    "nights": {
     "2026-11-28": {
      "requests": {
@@ -400,7 +400,9 @@
      "totalRequests": 21
     },
     "2026-12-03": {
-     "requests": {},
+     "requests": {
+      "Dance Mode": 1
+     },
      "plays": {
       "Santa Shark": 1,
       "PSA_Santa": 4,
@@ -413,10 +415,12 @@
       "KPOP Demon Hunters": 1,
       "Hot Chocolate": 2,
       "disney mashup": 1,
-      "Dance Mode": 1,
-      "December": 1
+      "Dance Mode": 2,
+      "December": 1,
+      "Step Into Christmas": 1,
+      "Little Drummer Boy": 1
      },
-     "totalRequests": 0
+     "totalRequests": 1
     }
    }
   }
