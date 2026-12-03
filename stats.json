@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T22:05:20Z",
+ "updated": "2026-12-03T22:15:21Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -44,7 +44,7 @@
     "You're Welcome": 8,
     "The Polar Express": 11,
     "Hot Chocolate": 14,
-    "Encanto Compilation": 7,
+    "Encanto Compilation": 8,
     "Dance Mode": 13,
     "Pirates": 9,
     "Rudolph The Red-Nosed Reindeer": 7,
@@ -404,7 +404,8 @@
      "plays": {
       "Santa Shark": 1,
       "PSA_Santa": 1,
-      "Best of Frozen v2": 1
+      "Best of Frozen v2": 1,
+      "Encanto Compilation": 1
      },
      "totalRequests": 0
     }
