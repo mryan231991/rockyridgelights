@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T23:36:58Z",
+ "updated": "2026-12-03T23:47:07Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -39,14 +39,14 @@
     "KPOP Demon Hunters": 14,
     "Feliz Navidad": 5,
     "All I Want for Christmas Is You": 12,
-    "PSA_Santa": 64,
-    "Little Drummer Boy": 6,
+    "PSA_Santa": 65,
+    "Little Drummer Boy": 7,
     "Santa Shark": 11,
     "Best of Frozen v2": 9,
     "disney mashup": 9,
     "You're Welcome": 10,
     "The Polar Express": 14,
-    "Hot Chocolate": 16,
+    "Hot Chocolate": 17,
     "Encanto Compilation": 8,
     "Dance Mode": 15,
     "Pirates": 11,
@@ -63,7 +63,7 @@
     "December": 7,
     "Candy Cane Lane": 7,
     "Step Into Christmas": 9,
-    "Sounding Joy": 5,
+    "Sounding Joy": 6,
     "Kid On Christmas (Innovative Version)": 8,
     "The Christmas Song": 8,
     "It's Beginning To Look a Lot Like Christmas": 5,
@@ -416,7 +416,7 @@
      },
      "plays": {
       "Santa Shark": 1,
-      "PSA_Santa": 4,
+      "PSA_Santa": 5,
       "Best of Frozen v2": 1,
       "Encanto Compilation": 1,
       "The Polar Express": 3,
@@ -424,19 +424,20 @@
       "How Far I'll Go from Moana": 2,
       "You're Welcome": 2,
       "KPOP Demon Hunters": 1,
-      "Hot Chocolate": 2,
+      "Hot Chocolate": 3,
       "disney mashup": 1,
       "Dance Mode": 2,
       "December": 1,
       "Step Into Christmas": 1,
-      "Little Drummer Boy": 1,
+      "Little Drummer Boy": 2,
       "Dont stop the santa man": 1,
       "some_things_never_change": 1,
       "when_i_am_older": 1,
       "Shake The Snow Globe": 1,
       "let_it_go": 1,
       "The Greatest Show": 1,
-      "Christmas Eve Sarajevo": 1
+      "Christmas Eve Sarajevo": 1,
+      "Sounding Joy": 1
      },
      "totalRequests": 8
     }
