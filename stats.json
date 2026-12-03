@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T01:49:09Z",
+ "updated": "2026-12-03T01:59:18Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -51,7 +51,7 @@
     "Sleigh Ride": 5,
     "Shake The Snow Globe": 6,
     "Taylor Swift Compilation": 5,
-    "The Greatest Show": 6,
+    "The Greatest Show": 7,
     "9 to 5": 7,
     "Magic": 7,
     "Dont stop the santa man": 9,
@@ -70,7 +70,7 @@
     "Christmas Can can": 5,
     "Uptown Funk": 6,
     "Don't Start Now": 4,
-    "Shut Up and Dance": 4,
+    "Shut Up and Dance": 5,
     "John William Mashup": 5,
     "Best of Wicked Part 1 Medley - Final": 4,
     "Queen Mashup": 4,
@@ -79,7 +79,7 @@
     "Believer": 3,
     "Christmas Eve Sarajevo": 4,
     "Best of Michael Jackson": 6,
-    "Gangnam Style": 5,
+    "Gangnam Style": 6,
     "Fireflies": 4,
     "let_it_go": 1,
     "Best of Star Wars Medley": 4,
@@ -367,7 +367,7 @@
       "Noel (He Is Born)": 1,
       "do_you_want_to_build_a_snowman": 1,
       "some_things_never_change": 1,
-      "Gangnam Style": 2,
+      "Gangnam Style": 3,
       "You Make It Feel Like Christmas": 1,
       "Little Drummer Boy": 1,
       "What Christmas Means to Me": 1,
@@ -392,9 +392,10 @@
       "Best of Star Wars Medley": 1,
       "Fireflies": 1,
       "Best of Wicked Part 1 Medley - Final": 1,
-      "The Greatest Show": 1,
+      "The Greatest Show": 2,
       "Best of Michael Jackson": 1,
-      "Don't Start Now": 1
+      "Don't Start Now": 1,
+      "Shut Up and Dance": 1
      },
      "totalRequests": 21
     }
