@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T23:16:38Z",
+ "updated": "2026-12-03T23:26:48Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -18,18 +18,20 @@
     "The Polar Express": 1,
     "let_it_go": 1,
     "Hot Chocolate": 1,
-    "Dont stop the santa man": 1,
+    "Dont stop the santa man": 2,
     "Best of Star Wars Medley": 1,
     "Danger Zone": 2,
     "do_you_want_to_build_a_snowman": 1,
-    "some_things_never_change": 1,
+    "some_things_never_change": 2,
     "Gangnam Style": 2,
     "John William Mashup": 1,
     "Pirates": 2,
     "Believer": 1,
     "KPOP Demon Hunters": 1,
     "Uptown Funk": 1,
-    "How Far I'll Go from Moana": 1
+    "How Far I'll Go from Moana": 1,
+    "when_i_am_older": 1,
+    "Shake The Snow Globe": 1
    },
    "plays": {
     "How Far I'll Go from Moana": 8,
@@ -49,12 +51,12 @@
     "Pirates": 11,
     "Rudolph The Red-Nosed Reindeer": 7,
     "Sleigh Ride": 5,
-    "Shake The Snow Globe": 6,
+    "Shake The Snow Globe": 7,
     "Taylor Swift Compilation": 5,
     "The Greatest Show": 7,
     "9 to 5": 7,
     "Magic": 7,
-    "Dont stop the santa man": 9,
+    "Dont stop the santa man": 10,
     "What Christmas Means to Me": 6,
     "Merry Christmas": 7,
     "December": 7,
@@ -85,9 +87,10 @@
     "Best of Star Wars Medley": 4,
     "Cold Heart (PNAU Remix)": 2,
     "do_you_want_to_build_a_snowman": 1,
-    "some_things_never_change": 1
+    "some_things_never_change": 2,
+    "when_i_am_older": 1
    },
-   "totalRequests": 52,
+   "totalRequests": 56,
    "nights": {
     "2026-11-28": {
      "requests": {
@@ -401,7 +404,11 @@
     },
     "2026-12-03": {
      "requests": {
-      "Dance Mode": 1
+      "Dance Mode": 1,
+      "Dont stop the santa man": 1,
+      "some_things_never_change": 1,
+      "when_i_am_older": 1,
+      "Shake The Snow Globe": 1
      },
      "plays": {
       "Santa Shark": 1,
@@ -418,9 +425,13 @@
       "Dance Mode": 2,
       "December": 1,
       "Step Into Christmas": 1,
-      "Little Drummer Boy": 1
+      "Little Drummer Boy": 1,
+      "Dont stop the santa man": 1,
+      "some_things_never_change": 1,
+      "when_i_am_older": 1,
+      "Shake The Snow Globe": 1
      },
-     "totalRequests": 1
+     "totalRequests": 5
     }
    }
   }
