@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-02T23:57:28Z",
+ "updated": "2026-12-03T00:07:32Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
     "Feliz Navidad": 1,
-    "All I Want for Christmas Is You": 4,
+    "All I Want for Christmas Is You": 5,
     "Taylor Swift Compilation": 1,
     "Dance Mode": 7,
     "disney mashup": 2,
@@ -24,14 +24,16 @@
     "do_you_want_to_build_a_snowman": 1,
     "some_things_never_change": 1,
     "Gangnam Style": 1,
-    "John William Mashup": 1
+    "John William Mashup": 1,
+    "Pirates": 1,
+    "Believer": 1
    },
    "plays": {
     "How Far I'll Go from Moana": 5,
     "KPOP Demon Hunters": 12,
     "Feliz Navidad": 5,
-    "All I Want for Christmas Is You": 11,
-    "PSA_Santa": 55,
+    "All I Want for Christmas Is You": 12,
+    "PSA_Santa": 56,
     "Little Drummer Boy": 5,
     "Santa Shark": 9,
     "Best of Frozen v2": 8,
@@ -41,7 +43,7 @@
     "Hot Chocolate": 14,
     "Encanto Compilation": 7,
     "Dance Mode": 13,
-    "Pirates": 7,
+    "Pirates": 8,
     "Rudolph The Red-Nosed Reindeer": 7,
     "Sleigh Ride": 4,
     "Shake The Snow Globe": 5,
@@ -49,7 +51,7 @@
     "The Greatest Show": 5,
     "9 to 5": 6,
     "Magic": 7,
-    "Dont stop the santa man": 7,
+    "Dont stop the santa man": 8,
     "What Christmas Means to Me": 6,
     "Merry Christmas": 7,
     "December": 6,
@@ -71,7 +73,7 @@
     "Queen Mashup": 4,
     "Danger Zone": 6,
     "Lets Groove": 3,
-    "Believer": 2,
+    "Believer": 3,
     "Christmas Eve Sarajevo": 4,
     "Best of Michael Jackson": 5,
     "Gangnam Style": 4,
@@ -82,7 +84,7 @@
     "do_you_want_to_build_a_snowman": 1,
     "some_things_never_change": 1
    },
-   "totalRequests": 39,
+   "totalRequests": 42,
    "nights": {
     "2026-11-28": {
      "requests": {
@@ -332,20 +334,22 @@
       "some_things_never_change": 1,
       "Gangnam Style": 1,
       "Santa Shark": 1,
-      "All I Want for Christmas Is You": 1,
+      "All I Want for Christmas Is You": 2,
       "Danger Zone": 1,
-      "John William Mashup": 1
+      "John William Mashup": 1,
+      "Pirates": 1,
+      "Believer": 1
      },
      "plays": {
       "How Far I'll Go from Moana": 1,
-      "PSA_Santa": 5,
+      "PSA_Santa": 6,
       "Hot Chocolate": 2,
       "KPOP Demon Hunters": 1,
       "You're Welcome": 1,
       "Santa Shark": 2,
       "Encanto Compilation": 1,
       "Dance Mode": 3,
-      "Pirates": 1,
+      "Pirates": 2,
       "The Polar Express": 1,
       "Best of Frozen v2": 2,
       "disney mashup": 1,
@@ -361,12 +365,13 @@
       "Candy Cane Lane": 1,
       "Rudolph The Red-Nosed Reindeer": 1,
       "Merry Christmas": 2,
-      "Dont stop the santa man": 1,
-      "All I Want for Christmas Is You": 1,
+      "Dont stop the santa man": 2,
+      "All I Want for Christmas Is You": 2,
       "Danger Zone": 1,
-      "John William Mashup": 1
+      "John William Mashup": 1,
+      "Believer": 1
      },
-     "totalRequests": 9
+     "totalRequests": 12
     }
    }
   }
