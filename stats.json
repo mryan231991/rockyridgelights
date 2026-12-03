@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T01:08:30Z",
+ "updated": "2026-12-03T01:18:40Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -71,7 +71,7 @@
     "Don't Start Now": 3,
     "Shut Up and Dance": 4,
     "John William Mashup": 5,
-    "Best of Wicked Part 1 Medley - Final": 3,
+    "Best of Wicked Part 1 Medley - Final": 4,
     "Queen Mashup": 4,
     "Danger Zone": 6,
     "Lets Groove": 3,
@@ -79,7 +79,7 @@
     "Christmas Eve Sarajevo": 4,
     "Best of Michael Jackson": 5,
     "Gangnam Style": 4,
-    "Fireflies": 3,
+    "Fireflies": 4,
     "let_it_go": 1,
     "Best of Star Wars Medley": 4,
     "Cold Heart (PNAU Remix)": 2,
@@ -385,7 +385,9 @@
       "Light Of Christmas": 1,
       "The Christmas Song": 1,
       "Shake The Snow Globe": 1,
-      "Best of Star Wars Medley": 1
+      "Best of Star Wars Medley": 1,
+      "Fireflies": 1,
+      "Best of Wicked Part 1 Medley - Final": 1
      },
      "totalRequests": 17
     }
