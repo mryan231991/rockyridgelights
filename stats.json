@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T00:27:51Z",
+ "updated": "2026-12-03T00:38:01Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -35,7 +35,7 @@
     "KPOP Demon Hunters": 13,
     "Feliz Navidad": 5,
     "All I Want for Christmas Is You": 12,
-    "PSA_Santa": 56,
+    "PSA_Santa": 57,
     "Little Drummer Boy": 5,
     "Santa Shark": 10,
     "Best of Frozen v2": 8,
@@ -47,7 +47,7 @@
     "Dance Mode": 13,
     "Pirates": 9,
     "Rudolph The Red-Nosed Reindeer": 7,
-    "Sleigh Ride": 4,
+    "Sleigh Ride": 5,
     "Shake The Snow Globe": 5,
     "Taylor Swift Compilation": 5,
     "The Greatest Show": 5,
@@ -59,14 +59,14 @@
     "December": 6,
     "Candy Cane Lane": 7,
     "Step Into Christmas": 7,
-    "Sounding Joy": 4,
+    "Sounding Joy": 5,
     "Kid On Christmas (Innovative Version)": 7,
     "The Christmas Song": 7,
     "It's Beginning To Look a Lot Like Christmas": 5,
     "Light Of Christmas": 4,
     "Noel (He Is Born)": 5,
     "You Make It Feel Like Christmas": 6,
-    "Christmas Can can": 4,
+    "Christmas Can can": 5,
     "Uptown Funk": 4,
     "Don't Start Now": 3,
     "Shut Up and Dance": 4,
@@ -347,7 +347,7 @@
      },
      "plays": {
       "How Far I'll Go from Moana": 1,
-      "PSA_Santa": 6,
+      "PSA_Santa": 7,
       "Hot Chocolate": 2,
       "KPOP Demon Hunters": 2,
       "You're Welcome": 1,
@@ -376,7 +376,10 @@
       "John William Mashup": 1,
       "Believer": 1,
       "Uptown Funk": 1,
-      "9 to 5": 1
+      "9 to 5": 1,
+      "Christmas Can can": 1,
+      "Sleigh Ride": 1,
+      "Sounding Joy": 1
      },
      "totalRequests": 17
     }
