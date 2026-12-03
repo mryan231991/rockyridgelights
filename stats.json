@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T00:38:01Z",
+ "updated": "2026-12-03T00:48:10Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -35,13 +35,13 @@
     "KPOP Demon Hunters": 13,
     "Feliz Navidad": 5,
     "All I Want for Christmas Is You": 12,
-    "PSA_Santa": 57,
+    "PSA_Santa": 58,
     "Little Drummer Boy": 5,
     "Santa Shark": 10,
     "Best of Frozen v2": 8,
     "disney mashup": 8,
     "You're Welcome": 8,
-    "The Polar Express": 10,
+    "The Polar Express": 11,
     "Hot Chocolate": 14,
     "Encanto Compilation": 7,
     "Dance Mode": 13,
@@ -58,9 +58,9 @@
     "Merry Christmas": 7,
     "December": 6,
     "Candy Cane Lane": 7,
-    "Step Into Christmas": 7,
+    "Step Into Christmas": 8,
     "Sounding Joy": 5,
-    "Kid On Christmas (Innovative Version)": 7,
+    "Kid On Christmas (Innovative Version)": 8,
     "The Christmas Song": 7,
     "It's Beginning To Look a Lot Like Christmas": 5,
     "Light Of Christmas": 4,
@@ -347,7 +347,7 @@
      },
      "plays": {
       "How Far I'll Go from Moana": 1,
-      "PSA_Santa": 7,
+      "PSA_Santa": 8,
       "Hot Chocolate": 2,
       "KPOP Demon Hunters": 2,
       "You're Welcome": 1,
@@ -355,7 +355,7 @@
       "Encanto Compilation": 1,
       "Dance Mode": 3,
       "Pirates": 3,
-      "The Polar Express": 1,
+      "The Polar Express": 2,
       "Best of Frozen v2": 2,
       "disney mashup": 1,
       "Magic": 1,
@@ -379,7 +379,9 @@
       "9 to 5": 1,
       "Christmas Can can": 1,
       "Sleigh Ride": 1,
-      "Sounding Joy": 1
+      "Sounding Joy": 1,
+      "Step Into Christmas": 1,
+      "Kid On Christmas (Innovative Version)": 1
      },
      "totalRequests": 17
     }
