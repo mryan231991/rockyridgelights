@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T01:28:49Z",
+ "updated": "2026-12-03T01:38:59Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -14,7 +14,7 @@
     "9 to 5": 4,
     "Santa Shark": 5,
     "Little Drummer Boy": 1,
-    "Best of Michael Jackson": 1,
+    "Best of Michael Jackson": 2,
     "The Polar Express": 1,
     "let_it_go": 1,
     "Hot Chocolate": 1,
@@ -23,15 +23,16 @@
     "Danger Zone": 2,
     "do_you_want_to_build_a_snowman": 1,
     "some_things_never_change": 1,
-    "Gangnam Style": 1,
+    "Gangnam Style": 2,
     "John William Mashup": 1,
     "Pirates": 2,
     "Believer": 1,
     "KPOP Demon Hunters": 1,
-    "Uptown Funk": 1
+    "Uptown Funk": 1,
+    "How Far I'll Go from Moana": 1
    },
    "plays": {
-    "How Far I'll Go from Moana": 5,
+    "How Far I'll Go from Moana": 6,
     "KPOP Demon Hunters": 13,
     "Feliz Navidad": 5,
     "All I Want for Christmas Is You": 12,
@@ -77,8 +78,8 @@
     "Lets Groove": 3,
     "Believer": 3,
     "Christmas Eve Sarajevo": 4,
-    "Best of Michael Jackson": 5,
-    "Gangnam Style": 4,
+    "Best of Michael Jackson": 6,
+    "Gangnam Style": 5,
     "Fireflies": 4,
     "let_it_go": 1,
     "Best of Star Wars Medley": 4,
@@ -86,7 +87,7 @@
     "do_you_want_to_build_a_snowman": 1,
     "some_things_never_change": 1
    },
-   "totalRequests": 48,
+   "totalRequests": 51,
    "nights": {
     "2026-11-28": {
      "requests": {
@@ -334,7 +335,7 @@
       "Dance Mode": 2,
       "do_you_want_to_build_a_snowman": 1,
       "some_things_never_change": 1,
-      "Gangnam Style": 1,
+      "Gangnam Style": 2,
       "Santa Shark": 2,
       "All I Want for Christmas Is You": 2,
       "Danger Zone": 1,
@@ -344,10 +345,12 @@
       "KPOP Demon Hunters": 1,
       "Uptown Funk": 1,
       "9 to 5": 1,
-      "The Greatest Show": 1
+      "The Greatest Show": 1,
+      "Best of Michael Jackson": 1,
+      "How Far I'll Go from Moana": 1
      },
      "plays": {
-      "How Far I'll Go from Moana": 1,
+      "How Far I'll Go from Moana": 2,
       "PSA_Santa": 9,
       "Hot Chocolate": 2,
       "KPOP Demon Hunters": 2,
@@ -364,7 +367,7 @@
       "Noel (He Is Born)": 1,
       "do_you_want_to_build_a_snowman": 1,
       "some_things_never_change": 1,
-      "Gangnam Style": 1,
+      "Gangnam Style": 2,
       "You Make It Feel Like Christmas": 1,
       "Little Drummer Boy": 1,
       "What Christmas Means to Me": 1,
@@ -389,9 +392,10 @@
       "Best of Star Wars Medley": 1,
       "Fireflies": 1,
       "Best of Wicked Part 1 Medley - Final": 1,
-      "The Greatest Show": 1
+      "The Greatest Show": 1,
+      "Best of Michael Jackson": 1
      },
-     "totalRequests": 18
+     "totalRequests": 21
     }
    }
   }
