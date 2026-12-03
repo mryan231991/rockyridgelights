@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T22:35:45Z",
+ "updated": "2026-12-03T22:45:57Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -40,10 +40,10 @@
     "Little Drummer Boy": 5,
     "Santa Shark": 11,
     "Best of Frozen v2": 9,
-    "disney mashup": 8,
+    "disney mashup": 9,
     "You're Welcome": 9,
     "The Polar Express": 12,
-    "Hot Chocolate": 14,
+    "Hot Chocolate": 15,
     "Encanto Compilation": 8,
     "Dance Mode": 13,
     "Pirates": 10,
@@ -410,7 +410,9 @@
       "Pirates": 1,
       "How Far I'll Go from Moana": 1,
       "You're Welcome": 1,
-      "KPOP Demon Hunters": 1
+      "KPOP Demon Hunters": 1,
+      "Hot Chocolate": 1,
+      "disney mashup": 1
      },
      "totalRequests": 0
     }
