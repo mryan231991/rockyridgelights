@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T00:07:32Z",
+ "updated": "2026-12-03T00:17:42Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -12,7 +12,7 @@
     "You're Welcome": 1,
     "Best of Frozen v2": 1,
     "9 to 5": 3,
-    "Santa Shark": 4,
+    "Santa Shark": 5,
     "Little Drummer Boy": 1,
     "Best of Michael Jackson": 1,
     "The Polar Express": 1,
@@ -25,17 +25,18 @@
     "some_things_never_change": 1,
     "Gangnam Style": 1,
     "John William Mashup": 1,
-    "Pirates": 1,
-    "Believer": 1
+    "Pirates": 2,
+    "Believer": 1,
+    "KPOP Demon Hunters": 1
    },
    "plays": {
     "How Far I'll Go from Moana": 5,
-    "KPOP Demon Hunters": 12,
+    "KPOP Demon Hunters": 13,
     "Feliz Navidad": 5,
     "All I Want for Christmas Is You": 12,
     "PSA_Santa": 56,
     "Little Drummer Boy": 5,
-    "Santa Shark": 9,
+    "Santa Shark": 10,
     "Best of Frozen v2": 8,
     "disney mashup": 8,
     "You're Welcome": 8,
@@ -43,7 +44,7 @@
     "Hot Chocolate": 14,
     "Encanto Compilation": 7,
     "Dance Mode": 13,
-    "Pirates": 8,
+    "Pirates": 9,
     "Rudolph The Red-Nosed Reindeer": 7,
     "Sleigh Ride": 4,
     "Shake The Snow Globe": 5,
@@ -84,7 +85,7 @@
     "do_you_want_to_build_a_snowman": 1,
     "some_things_never_change": 1
    },
-   "totalRequests": 42,
+   "totalRequests": 45,
    "nights": {
     "2026-11-28": {
      "requests": {
@@ -333,23 +334,24 @@
       "do_you_want_to_build_a_snowman": 1,
       "some_things_never_change": 1,
       "Gangnam Style": 1,
-      "Santa Shark": 1,
+      "Santa Shark": 2,
       "All I Want for Christmas Is You": 2,
       "Danger Zone": 1,
       "John William Mashup": 1,
-      "Pirates": 1,
-      "Believer": 1
+      "Pirates": 2,
+      "Believer": 1,
+      "KPOP Demon Hunters": 1
      },
      "plays": {
       "How Far I'll Go from Moana": 1,
       "PSA_Santa": 6,
       "Hot Chocolate": 2,
-      "KPOP Demon Hunters": 1,
+      "KPOP Demon Hunters": 2,
       "You're Welcome": 1,
-      "Santa Shark": 2,
+      "Santa Shark": 3,
       "Encanto Compilation": 1,
       "Dance Mode": 3,
-      "Pirates": 2,
+      "Pirates": 3,
       "The Polar Express": 1,
       "Best of Frozen v2": 2,
       "disney mashup": 1,
@@ -371,7 +373,7 @@
       "John William Mashup": 1,
       "Believer": 1
      },
-     "totalRequests": 12
+     "totalRequests": 15
     }
    }
   }
