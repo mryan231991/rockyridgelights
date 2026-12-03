@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T23:26:48Z",
+ "updated": "2026-12-03T23:36:58Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -8,7 +8,7 @@
     "Taylor Swift Compilation": 1,
     "Dance Mode": 8,
     "disney mashup": 2,
-    "The Greatest Show": 3,
+    "The Greatest Show": 4,
     "You're Welcome": 1,
     "Best of Frozen v2": 1,
     "9 to 5": 4,
@@ -16,7 +16,7 @@
     "Little Drummer Boy": 1,
     "Best of Michael Jackson": 2,
     "The Polar Express": 1,
-    "let_it_go": 1,
+    "let_it_go": 2,
     "Hot Chocolate": 1,
     "Dont stop the santa man": 2,
     "Best of Star Wars Medley": 1,
@@ -31,7 +31,8 @@
     "Uptown Funk": 1,
     "How Far I'll Go from Moana": 1,
     "when_i_am_older": 1,
-    "Shake The Snow Globe": 1
+    "Shake The Snow Globe": 1,
+    "Christmas Eve Sarajevo": 1
    },
    "plays": {
     "How Far I'll Go from Moana": 8,
@@ -53,7 +54,7 @@
     "Sleigh Ride": 5,
     "Shake The Snow Globe": 7,
     "Taylor Swift Compilation": 5,
-    "The Greatest Show": 7,
+    "The Greatest Show": 8,
     "9 to 5": 7,
     "Magic": 7,
     "Dont stop the santa man": 10,
@@ -79,18 +80,18 @@
     "Danger Zone": 7,
     "Lets Groove": 3,
     "Believer": 3,
-    "Christmas Eve Sarajevo": 4,
+    "Christmas Eve Sarajevo": 5,
     "Best of Michael Jackson": 6,
     "Gangnam Style": 6,
     "Fireflies": 4,
-    "let_it_go": 1,
+    "let_it_go": 2,
     "Best of Star Wars Medley": 4,
     "Cold Heart (PNAU Remix)": 2,
     "do_you_want_to_build_a_snowman": 1,
     "some_things_never_change": 2,
     "when_i_am_older": 1
    },
-   "totalRequests": 56,
+   "totalRequests": 59,
    "nights": {
     "2026-11-28": {
      "requests": {
@@ -408,7 +409,10 @@
       "Dont stop the santa man": 1,
       "some_things_never_change": 1,
       "when_i_am_older": 1,
-      "Shake The Snow Globe": 1
+      "Shake The Snow Globe": 1,
+      "let_it_go": 1,
+      "The Greatest Show": 1,
+      "Christmas Eve Sarajevo": 1
      },
      "plays": {
       "Santa Shark": 1,
@@ -429,9 +433,12 @@
       "Dont stop the santa man": 1,
       "some_things_never_change": 1,
       "when_i_am_older": 1,
-      "Shake The Snow Globe": 1
+      "Shake The Snow Globe": 1,
+      "let_it_go": 1,
+      "The Greatest Show": 1,
+      "Christmas Eve Sarajevo": 1
      },
-     "totalRequests": 5
+     "totalRequests": 8
     }
    }
   }
