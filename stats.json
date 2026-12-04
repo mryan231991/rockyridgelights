@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T00:48:10Z",
+ "updated": "2026-12-04T00:58:20Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -23,16 +23,17 @@
     "Danger Zone": 2,
     "do_you_want_to_build_a_snowman": 1,
     "some_things_never_change": 2,
-    "Gangnam Style": 2,
+    "Gangnam Style": 3,
     "John William Mashup": 1,
     "Pirates": 2,
     "Believer": 1,
     "KPOP Demon Hunters": 2,
-    "Uptown Funk": 1,
+    "Uptown Funk": 2,
     "How Far I'll Go from Moana": 1,
     "when_i_am_older": 1,
     "Shake The Snow Globe": 1,
-    "Christmas Eve Sarajevo": 1
+    "Christmas Eve Sarajevo": 1,
+    "Shut Up and Dance": 1
    },
    "plays": {
     "How Far I'll Go from Moana": 8,
@@ -71,9 +72,9 @@
     "Noel (He Is Born)": 5,
     "You Make It Feel Like Christmas": 7,
     "Christmas Can can": 6,
-    "Uptown Funk": 6,
+    "Uptown Funk": 7,
     "Don't Start Now": 4,
-    "Shut Up and Dance": 5,
+    "Shut Up and Dance": 6,
     "John William Mashup": 5,
     "Best of Wicked Part 1 Medley - Final": 4,
     "Queen Mashup": 4,
@@ -82,7 +83,7 @@
     "Believer": 3,
     "Christmas Eve Sarajevo": 6,
     "Best of Michael Jackson": 6,
-    "Gangnam Style": 6,
+    "Gangnam Style": 7,
     "Fireflies": 4,
     "let_it_go": 2,
     "Best of Star Wars Medley": 4,
@@ -91,7 +92,7 @@
     "some_things_never_change": 2,
     "when_i_am_older": 1
    },
-   "totalRequests": 62,
+   "totalRequests": 65,
    "nights": {
     "2026-11-28": {
      "requests": {
@@ -415,7 +416,10 @@
       "Christmas Eve Sarajevo": 1,
       "KPOP Demon Hunters": 1,
       "9 to 5": 1,
-      "Santa Shark": 1
+      "Santa Shark": 1,
+      "Shut Up and Dance": 1,
+      "Uptown Funk": 1,
+      "Gangnam Style": 1
      },
      "plays": {
       "Santa Shark": 2,
@@ -454,9 +458,12 @@
       "You Make It Feel Like Christmas": 1,
       "Christmas Can can": 1,
       "Feliz Navidad": 1,
-      "9 to 5": 1
+      "9 to 5": 1,
+      "Shut Up and Dance": 1,
+      "Uptown Funk": 1,
+      "Gangnam Style": 1
      },
-     "totalRequests": 11
+     "totalRequests": 14
     }
    }
   }
