@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T01:39:08Z",
+ "updated": "2026-12-04T01:49:18Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -41,7 +41,7 @@
     "KPOP Demon Hunters": 16,
     "Feliz Navidad": 7,
     "All I Want for Christmas Is You": 13,
-    "PSA_Santa": 69,
+    "PSA_Santa": 70,
     "Little Drummer Boy": 7,
     "Santa Shark": 12,
     "Best of Frozen v2": 9,
@@ -80,8 +80,8 @@
     "Best of Wicked Part 1 Medley - Final": 4,
     "Queen Mashup": 5,
     "Danger Zone": 7,
-    "Lets Groove": 3,
-    "Believer": 3,
+    "Lets Groove": 4,
+    "Believer": 4,
     "Christmas Eve Sarajevo": 6,
     "Best of Michael Jackson": 6,
     "Gangnam Style": 7,
@@ -428,7 +428,7 @@
      },
      "plays": {
       "Santa Shark": 2,
-      "PSA_Santa": 9,
+      "PSA_Santa": 10,
       "Best of Frozen v2": 1,
       "Encanto Compilation": 1,
       "The Polar Express": 3,
@@ -471,7 +471,9 @@
       "Don't Start Now": 1,
       "Queen Mashup": 1,
       "Cold Heart (PNAU Remix)": 1,
-      "Fireflies": 1
+      "Fireflies": 1,
+      "Lets Groove": 1,
+      "Believer": 1
      },
      "totalRequests": 21
     }
