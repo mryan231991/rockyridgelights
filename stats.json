@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T00:17:41Z",
+ "updated": "2026-12-04T00:27:51Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -38,7 +38,7 @@
     "How Far I'll Go from Moana": 8,
     "KPOP Demon Hunters": 14,
     "Feliz Navidad": 5,
-    "All I Want for Christmas Is You": 12,
+    "All I Want for Christmas Is You": 13,
     "PSA_Santa": 67,
     "Little Drummer Boy": 7,
     "Santa Shark": 11,
@@ -80,7 +80,7 @@
     "Danger Zone": 7,
     "Lets Groove": 3,
     "Believer": 3,
-    "Christmas Eve Sarajevo": 5,
+    "Christmas Eve Sarajevo": 6,
     "Best of Michael Jackson": 6,
     "Gangnam Style": 6,
     "Fireflies": 4,
@@ -436,7 +436,7 @@
       "Shake The Snow Globe": 2,
       "let_it_go": 1,
       "The Greatest Show": 1,
-      "Christmas Eve Sarajevo": 1,
+      "Christmas Eve Sarajevo": 2,
       "Sounding Joy": 1,
       "The Christmas Song": 1,
       "Light Of Christmas": 1,
@@ -445,7 +445,8 @@
       "Sleigh Ride": 1,
       "What Christmas Means to Me": 1,
       "Magic": 1,
-      "Merry Christmas": 1
+      "Merry Christmas": 1,
+      "All I Want for Christmas Is You": 1
      },
      "totalRequests": 8
     }
