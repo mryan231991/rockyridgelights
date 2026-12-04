@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-04T00:58:20Z",
+ "updated": "2026-12-04T01:08:36Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
     "Feliz Navidad": 1,
-    "All I Want for Christmas Is You": 5,
+    "All I Want for Christmas Is You": 6,
     "Taylor Swift Compilation": 1,
-    "Dance Mode": 8,
+    "Dance Mode": 9,
     "disney mashup": 2,
     "The Greatest Show": 4,
     "You're Welcome": 1,
@@ -21,23 +21,23 @@
     "Dont stop the santa man": 2,
     "Best of Star Wars Medley": 1,
     "Danger Zone": 2,
-    "do_you_want_to_build_a_snowman": 1,
+    "do_you_want_to_build_a_snowman": 2,
     "some_things_never_change": 2,
     "Gangnam Style": 3,
     "John William Mashup": 1,
     "Pirates": 2,
     "Believer": 1,
-    "KPOP Demon Hunters": 2,
+    "KPOP Demon Hunters": 3,
     "Uptown Funk": 2,
-    "How Far I'll Go from Moana": 1,
+    "How Far I'll Go from Moana": 2,
     "when_i_am_older": 1,
     "Shake The Snow Globe": 1,
     "Christmas Eve Sarajevo": 1,
     "Shut Up and Dance": 1
    },
    "plays": {
-    "How Far I'll Go from Moana": 8,
-    "KPOP Demon Hunters": 15,
+    "How Far I'll Go from Moana": 9,
+    "KPOP Demon Hunters": 16,
     "Feliz Navidad": 6,
     "All I Want for Christmas Is You": 13,
     "PSA_Santa": 68,
@@ -49,7 +49,7 @@
     "The Polar Express": 14,
     "Hot Chocolate": 17,
     "Encanto Compilation": 8,
-    "Dance Mode": 15,
+    "Dance Mode": 16,
     "Pirates": 11,
     "Rudolph The Red-Nosed Reindeer": 8,
     "Sleigh Ride": 6,
@@ -92,7 +92,7 @@
     "some_things_never_change": 2,
     "when_i_am_older": 1
    },
-   "totalRequests": 65,
+   "totalRequests": 70,
    "nights": {
     "2026-11-28": {
      "requests": {
@@ -406,7 +406,7 @@
     },
     "2026-12-03": {
      "requests": {
-      "Dance Mode": 1,
+      "Dance Mode": 2,
       "Dont stop the santa man": 1,
       "some_things_never_change": 1,
       "when_i_am_older": 1,
@@ -414,12 +414,15 @@
       "let_it_go": 1,
       "The Greatest Show": 1,
       "Christmas Eve Sarajevo": 1,
-      "KPOP Demon Hunters": 1,
+      "KPOP Demon Hunters": 2,
       "9 to 5": 1,
       "Santa Shark": 1,
       "Shut Up and Dance": 1,
       "Uptown Funk": 1,
-      "Gangnam Style": 1
+      "Gangnam Style": 1,
+      "All I Want for Christmas Is You": 1,
+      "do_you_want_to_build_a_snowman": 1,
+      "How Far I'll Go from Moana": 1
      },
      "plays": {
       "Santa Shark": 2,
@@ -428,12 +431,12 @@
       "Encanto Compilation": 1,
       "The Polar Express": 3,
       "Pirates": 2,
-      "How Far I'll Go from Moana": 2,
+      "How Far I'll Go from Moana": 3,
       "You're Welcome": 2,
-      "KPOP Demon Hunters": 2,
+      "KPOP Demon Hunters": 3,
       "Hot Chocolate": 3,
       "disney mashup": 1,
-      "Dance Mode": 2,
+      "Dance Mode": 3,
       "December": 1,
       "Step Into Christmas": 1,
       "Little Drummer Boy": 2,
@@ -463,7 +466,7 @@
       "Uptown Funk": 1,
       "Gangnam Style": 1
      },
-     "totalRequests": 14
+     "totalRequests": 19
     }
    }
   }
