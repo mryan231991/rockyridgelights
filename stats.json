@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T23:46:52Z",
+ "updated": "2026-12-04T23:57:01Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -41,7 +41,7 @@
    "plays": {
     "How Far I'll Go from Moana": 10,
     "KPOP Demon Hunters": 19,
-    "Feliz Navidad": 8,
+    "Feliz Navidad": 9,
     "All I Want for Christmas Is You": 13,
     "PSA_Santa": 76,
     "Little Drummer Boy": 7,
@@ -49,7 +49,7 @@
     "Best of Frozen v2": 10,
     "disney mashup": 10,
     "You're Welcome": 12,
-    "The Polar Express": 15,
+    "The Polar Express": 16,
     "Hot Chocolate": 19,
     "Encanto Compilation": 9,
     "Dance Mode": 18,
@@ -60,7 +60,7 @@
     "Taylor Swift Compilation": 6,
     "The Greatest Show": 9,
     "9 to 5": 9,
-    "Magic": 9,
+    "Magic": 10,
     "Dont stop the santa man": 11,
     "What Christmas Means to Me": 8,
     "Merry Christmas": 8,
@@ -494,7 +494,7 @@
       "KPOP Demon Hunters": 3,
       "Hot Chocolate": 2,
       "disney mashup": 1,
-      "The Polar Express": 1,
+      "The Polar Express": 2,
       "You're Welcome": 2,
       "Santa Shark": 2,
       "Best of Frozen v2": 1,
@@ -507,12 +507,13 @@
       "What Christmas Means to Me": 1,
       "Candy Cane Lane": 1,
       "Don't Start Now": 1,
-      "Feliz Navidad": 1,
+      "Feliz Navidad": 2,
       "The Christmas Song": 1,
       "Shake The Snow Globe": 1,
       "Kid On Christmas (Innovative Version)": 1,
       "It's Beginning To Look a Lot Like Christmas": 1,
-      "Sleigh Ride": 1
+      "Sleigh Ride": 1,
+      "Magic": 1
      },
      "totalRequests": 5
     }
