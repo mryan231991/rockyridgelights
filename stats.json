@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T23:36:42Z",
+ "updated": "2026-12-04T23:46:52Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -43,7 +43,7 @@
     "KPOP Demon Hunters": 19,
     "Feliz Navidad": 8,
     "All I Want for Christmas Is You": 13,
-    "PSA_Santa": 75,
+    "PSA_Santa": 76,
     "Little Drummer Boy": 7,
     "Santa Shark": 14,
     "Best of Frozen v2": 10,
@@ -55,7 +55,7 @@
     "Dance Mode": 18,
     "Pirates": 12,
     "Rudolph The Red-Nosed Reindeer": 8,
-    "Sleigh Ride": 6,
+    "Sleigh Ride": 7,
     "Shake The Snow Globe": 9,
     "Taylor Swift Compilation": 6,
     "The Greatest Show": 9,
@@ -68,9 +68,9 @@
     "Candy Cane Lane": 8,
     "Step Into Christmas": 10,
     "Sounding Joy": 7,
-    "Kid On Christmas (Innovative Version)": 9,
+    "Kid On Christmas (Innovative Version)": 10,
     "The Christmas Song": 10,
-    "It's Beginning To Look a Lot Like Christmas": 6,
+    "It's Beginning To Look a Lot Like Christmas": 7,
     "Light Of Christmas": 6,
     "Noel (He Is Born)": 5,
     "You Make It Feel Like Christmas": 7,
@@ -490,7 +490,7 @@
      },
      "plays": {
       "Encanto Compilation": 1,
-      "PSA_Santa": 5,
+      "PSA_Santa": 6,
       "KPOP Demon Hunters": 3,
       "Hot Chocolate": 2,
       "disney mashup": 1,
@@ -509,7 +509,10 @@
       "Don't Start Now": 1,
       "Feliz Navidad": 1,
       "The Christmas Song": 1,
-      "Shake The Snow Globe": 1
+      "Shake The Snow Globe": 1,
+      "Kid On Christmas (Innovative Version)": 1,
+      "It's Beginning To Look a Lot Like Christmas": 1,
+      "Sleigh Ride": 1
      },
      "totalRequests": 5
     }
