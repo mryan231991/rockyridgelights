@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T00:38:01Z",
+ "updated": "2026-12-04T00:48:10Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -11,8 +11,8 @@
     "The Greatest Show": 4,
     "You're Welcome": 1,
     "Best of Frozen v2": 1,
-    "9 to 5": 4,
-    "Santa Shark": 5,
+    "9 to 5": 5,
+    "Santa Shark": 6,
     "Little Drummer Boy": 1,
     "Best of Michael Jackson": 2,
     "The Polar Express": 1,
@@ -27,7 +27,7 @@
     "John William Mashup": 1,
     "Pirates": 2,
     "Believer": 1,
-    "KPOP Demon Hunters": 1,
+    "KPOP Demon Hunters": 2,
     "Uptown Funk": 1,
     "How Far I'll Go from Moana": 1,
     "when_i_am_older": 1,
@@ -36,12 +36,12 @@
    },
    "plays": {
     "How Far I'll Go from Moana": 8,
-    "KPOP Demon Hunters": 14,
+    "KPOP Demon Hunters": 15,
     "Feliz Navidad": 6,
     "All I Want for Christmas Is You": 13,
     "PSA_Santa": 68,
     "Little Drummer Boy": 7,
-    "Santa Shark": 11,
+    "Santa Shark": 12,
     "Best of Frozen v2": 9,
     "disney mashup": 9,
     "You're Welcome": 10,
@@ -55,7 +55,7 @@
     "Shake The Snow Globe": 8,
     "Taylor Swift Compilation": 5,
     "The Greatest Show": 8,
-    "9 to 5": 7,
+    "9 to 5": 8,
     "Magic": 8,
     "Dont stop the santa man": 11,
     "What Christmas Means to Me": 7,
@@ -91,7 +91,7 @@
     "some_things_never_change": 2,
     "when_i_am_older": 1
    },
-   "totalRequests": 59,
+   "totalRequests": 62,
    "nights": {
     "2026-11-28": {
      "requests": {
@@ -412,10 +412,13 @@
       "Shake The Snow Globe": 1,
       "let_it_go": 1,
       "The Greatest Show": 1,
-      "Christmas Eve Sarajevo": 1
+      "Christmas Eve Sarajevo": 1,
+      "KPOP Demon Hunters": 1,
+      "9 to 5": 1,
+      "Santa Shark": 1
      },
      "plays": {
-      "Santa Shark": 1,
+      "Santa Shark": 2,
       "PSA_Santa": 8,
       "Best of Frozen v2": 1,
       "Encanto Compilation": 1,
@@ -423,7 +426,7 @@
       "Pirates": 2,
       "How Far I'll Go from Moana": 2,
       "You're Welcome": 2,
-      "KPOP Demon Hunters": 1,
+      "KPOP Demon Hunters": 2,
       "Hot Chocolate": 3,
       "disney mashup": 1,
       "Dance Mode": 2,
@@ -450,9 +453,10 @@
       "It's Beginning To Look a Lot Like Christmas": 1,
       "You Make It Feel Like Christmas": 1,
       "Christmas Can can": 1,
-      "Feliz Navidad": 1
+      "Feliz Navidad": 1,
+      "9 to 5": 1
      },
-     "totalRequests": 8
+     "totalRequests": 11
     }
    }
   }
