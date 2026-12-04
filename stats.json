@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-04T23:16:23Z",
+ "updated": "2026-12-04T23:26:33Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
     "Feliz Navidad": 1,
     "All I Want for Christmas Is You": 6,
     "Taylor Swift Compilation": 1,
-    "Dance Mode": 9,
+    "Dance Mode": 10,
     "disney mashup": 2,
     "The Greatest Show": 5,
     "You're Welcome": 1,
@@ -27,18 +27,20 @@
     "John William Mashup": 1,
     "Pirates": 2,
     "Believer": 1,
-    "KPOP Demon Hunters": 3,
+    "KPOP Demon Hunters": 4,
     "Uptown Funk": 2,
     "How Far I'll Go from Moana": 2,
     "when_i_am_older": 1,
     "Shake The Snow Globe": 1,
     "Christmas Eve Sarajevo": 1,
     "Shut Up and Dance": 1,
-    "Magic": 1
+    "Magic": 1,
+    "Candy Cane Lane": 1,
+    "Don't Start Now": 1
    },
    "plays": {
     "How Far I'll Go from Moana": 10,
-    "KPOP Demon Hunters": 18,
+    "KPOP Demon Hunters": 19,
     "Feliz Navidad": 7,
     "All I Want for Christmas Is You": 13,
     "PSA_Santa": 74,
@@ -50,7 +52,7 @@
     "The Polar Express": 15,
     "Hot Chocolate": 19,
     "Encanto Compilation": 9,
-    "Dance Mode": 17,
+    "Dance Mode": 18,
     "Pirates": 12,
     "Rudolph The Red-Nosed Reindeer": 8,
     "Sleigh Ride": 6,
@@ -63,7 +65,7 @@
     "What Christmas Means to Me": 8,
     "Merry Christmas": 8,
     "December": 8,
-    "Candy Cane Lane": 7,
+    "Candy Cane Lane": 8,
     "Step Into Christmas": 10,
     "Sounding Joy": 7,
     "Kid On Christmas (Innovative Version)": 9,
@@ -74,7 +76,7 @@
     "You Make It Feel Like Christmas": 7,
     "Christmas Can can": 6,
     "Uptown Funk": 7,
-    "Don't Start Now": 5,
+    "Don't Start Now": 6,
     "Shut Up and Dance": 7,
     "John William Mashup": 5,
     "Best of Wicked Part 1 Medley - Final": 4,
@@ -93,7 +95,7 @@
     "some_things_never_change": 2,
     "when_i_am_older": 1
    },
-   "totalRequests": 72,
+   "totalRequests": 76,
    "nights": {
     "2026-11-28": {
      "requests": {
@@ -479,26 +481,33 @@
      "totalRequests": 21
     },
     "2026-12-04": {
-     "requests": {},
+     "requests": {
+      "Dance Mode": 1,
+      "KPOP Demon Hunters": 1,
+      "Candy Cane Lane": 1,
+      "Don't Start Now": 1
+     },
      "plays": {
       "Encanto Compilation": 1,
       "PSA_Santa": 4,
-      "KPOP Demon Hunters": 2,
+      "KPOP Demon Hunters": 3,
       "Hot Chocolate": 2,
       "disney mashup": 1,
       "The Polar Express": 1,
       "You're Welcome": 2,
       "Santa Shark": 2,
       "Best of Frozen v2": 1,
-      "Dance Mode": 1,
+      "Dance Mode": 2,
       "How Far I'll Go from Moana": 1,
       "Pirates": 1,
       "December": 1,
       "Sounding Joy": 1,
       "Step Into Christmas": 1,
-      "What Christmas Means to Me": 1
+      "What Christmas Means to Me": 1,
+      "Candy Cane Lane": 1,
+      "Don't Start Now": 1
      },
-     "totalRequests": 0
+     "totalRequests": 4
     }
    }
   }
