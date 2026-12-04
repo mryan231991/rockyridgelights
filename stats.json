@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T00:07:31Z",
+ "updated": "2026-12-04T00:17:41Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -39,7 +39,7 @@
     "KPOP Demon Hunters": 14,
     "Feliz Navidad": 5,
     "All I Want for Christmas Is You": 12,
-    "PSA_Santa": 66,
+    "PSA_Santa": 67,
     "Little Drummer Boy": 7,
     "Santa Shark": 11,
     "Best of Frozen v2": 9,
@@ -56,10 +56,10 @@
     "Taylor Swift Compilation": 5,
     "The Greatest Show": 8,
     "9 to 5": 7,
-    "Magic": 7,
+    "Magic": 8,
     "Dont stop the santa man": 11,
-    "What Christmas Means to Me": 6,
-    "Merry Christmas": 7,
+    "What Christmas Means to Me": 7,
+    "Merry Christmas": 8,
     "December": 7,
     "Candy Cane Lane": 7,
     "Step Into Christmas": 9,
@@ -416,7 +416,7 @@
      },
      "plays": {
       "Santa Shark": 1,
-      "PSA_Santa": 6,
+      "PSA_Santa": 7,
       "Best of Frozen v2": 1,
       "Encanto Compilation": 1,
       "The Polar Express": 3,
@@ -442,7 +442,10 @@
       "Light Of Christmas": 1,
       "Rudolph The Red-Nosed Reindeer": 1,
       "Kid On Christmas (Innovative Version)": 1,
-      "Sleigh Ride": 1
+      "Sleigh Ride": 1,
+      "What Christmas Means to Me": 1,
+      "Magic": 1,
+      "Merry Christmas": 1
      },
      "totalRequests": 8
     }
