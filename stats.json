@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T22:56:04Z",
+ "updated": "2026-12-04T23:06:14Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -48,7 +48,7 @@
     "disney mashup": 10,
     "You're Welcome": 12,
     "The Polar Express": 15,
-    "Hot Chocolate": 18,
+    "Hot Chocolate": 19,
     "Encanto Compilation": 9,
     "Dance Mode": 17,
     "Pirates": 12,
@@ -62,10 +62,10 @@
     "Dont stop the santa man": 11,
     "What Christmas Means to Me": 7,
     "Merry Christmas": 8,
-    "December": 7,
+    "December": 8,
     "Candy Cane Lane": 7,
     "Step Into Christmas": 9,
-    "Sounding Joy": 6,
+    "Sounding Joy": 7,
     "Kid On Christmas (Innovative Version)": 9,
     "The Christmas Song": 9,
     "It's Beginning To Look a Lot Like Christmas": 6,
@@ -484,7 +484,7 @@
       "Encanto Compilation": 1,
       "PSA_Santa": 4,
       "KPOP Demon Hunters": 2,
-      "Hot Chocolate": 1,
+      "Hot Chocolate": 2,
       "disney mashup": 1,
       "The Polar Express": 1,
       "You're Welcome": 2,
@@ -492,7 +492,9 @@
       "Best of Frozen v2": 1,
       "Dance Mode": 1,
       "How Far I'll Go from Moana": 1,
-      "Pirates": 1
+      "Pirates": 1,
+      "December": 1,
+      "Sounding Joy": 1
      },
      "totalRequests": 0
     }
