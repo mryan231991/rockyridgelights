@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T22:25:36Z",
+ "updated": "2026-12-04T22:35:45Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -43,8 +43,8 @@
     "All I Want for Christmas Is You": 13,
     "PSA_Santa": 72,
     "Little Drummer Boy": 7,
-    "Santa Shark": 12,
-    "Best of Frozen v2": 9,
+    "Santa Shark": 13,
+    "Best of Frozen v2": 10,
     "disney mashup": 10,
     "You're Welcome": 11,
     "The Polar Express": 15,
@@ -487,7 +487,9 @@
       "Hot Chocolate": 1,
       "disney mashup": 1,
       "The Polar Express": 1,
-      "You're Welcome": 1
+      "You're Welcome": 1,
+      "Santa Shark": 1,
+      "Best of Frozen v2": 1
      },
      "totalRequests": 0
     }
