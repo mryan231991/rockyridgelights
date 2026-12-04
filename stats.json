@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T01:59:28Z",
+ "updated": "2026-12-04T22:05:16Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -49,7 +49,7 @@
     "You're Welcome": 10,
     "The Polar Express": 14,
     "Hot Chocolate": 17,
-    "Encanto Compilation": 8,
+    "Encanto Compilation": 9,
     "Dance Mode": 16,
     "Pirates": 11,
     "Rudolph The Red-Nosed Reindeer": 8,
@@ -477,6 +477,13 @@
       "Taylor Swift Compilation": 1
      },
      "totalRequests": 21
+    },
+    "2026-12-04": {
+     "requests": {},
+     "plays": {
+      "Encanto Compilation": 1
+     },
+     "totalRequests": 0
     }
    }
   }
