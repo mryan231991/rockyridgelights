@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T23:06:14Z",
+ "updated": "2026-12-04T23:16:23Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -60,11 +60,11 @@
     "9 to 5": 9,
     "Magic": 9,
     "Dont stop the santa man": 11,
-    "What Christmas Means to Me": 7,
+    "What Christmas Means to Me": 8,
     "Merry Christmas": 8,
     "December": 8,
     "Candy Cane Lane": 7,
-    "Step Into Christmas": 9,
+    "Step Into Christmas": 10,
     "Sounding Joy": 7,
     "Kid On Christmas (Innovative Version)": 9,
     "The Christmas Song": 9,
@@ -494,7 +494,9 @@
       "How Far I'll Go from Moana": 1,
       "Pirates": 1,
       "December": 1,
-      "Sounding Joy": 1
+      "Sounding Joy": 1,
+      "Step Into Christmas": 1,
+      "What Christmas Means to Me": 1
      },
      "totalRequests": 0
     }
