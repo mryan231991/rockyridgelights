@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-04T23:26:33Z",
+ "updated": "2026-12-04T23:36:42Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
-    "Feliz Navidad": 1,
+    "Feliz Navidad": 2,
     "All I Want for Christmas Is You": 6,
     "Taylor Swift Compilation": 1,
     "Dance Mode": 10,
@@ -41,9 +41,9 @@
    "plays": {
     "How Far I'll Go from Moana": 10,
     "KPOP Demon Hunters": 19,
-    "Feliz Navidad": 7,
+    "Feliz Navidad": 8,
     "All I Want for Christmas Is You": 13,
-    "PSA_Santa": 74,
+    "PSA_Santa": 75,
     "Little Drummer Boy": 7,
     "Santa Shark": 14,
     "Best of Frozen v2": 10,
@@ -56,7 +56,7 @@
     "Pirates": 12,
     "Rudolph The Red-Nosed Reindeer": 8,
     "Sleigh Ride": 6,
-    "Shake The Snow Globe": 8,
+    "Shake The Snow Globe": 9,
     "Taylor Swift Compilation": 6,
     "The Greatest Show": 9,
     "9 to 5": 9,
@@ -69,7 +69,7 @@
     "Step Into Christmas": 10,
     "Sounding Joy": 7,
     "Kid On Christmas (Innovative Version)": 9,
-    "The Christmas Song": 9,
+    "The Christmas Song": 10,
     "It's Beginning To Look a Lot Like Christmas": 6,
     "Light Of Christmas": 6,
     "Noel (He Is Born)": 5,
@@ -95,7 +95,7 @@
     "some_things_never_change": 2,
     "when_i_am_older": 1
    },
-   "totalRequests": 76,
+   "totalRequests": 77,
    "nights": {
     "2026-11-28": {
      "requests": {
@@ -485,11 +485,12 @@
       "Dance Mode": 1,
       "KPOP Demon Hunters": 1,
       "Candy Cane Lane": 1,
-      "Don't Start Now": 1
+      "Don't Start Now": 1,
+      "Feliz Navidad": 1
      },
      "plays": {
       "Encanto Compilation": 1,
-      "PSA_Santa": 4,
+      "PSA_Santa": 5,
       "KPOP Demon Hunters": 3,
       "Hot Chocolate": 2,
       "disney mashup": 1,
@@ -505,9 +506,12 @@
       "Step Into Christmas": 1,
       "What Christmas Means to Me": 1,
       "Candy Cane Lane": 1,
-      "Don't Start Now": 1
+      "Don't Start Now": 1,
+      "Feliz Navidad": 1,
+      "The Christmas Song": 1,
+      "Shake The Snow Globe": 1
      },
-     "totalRequests": 4
+     "totalRequests": 5
     }
    }
   }
