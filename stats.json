@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T22:56:43Z",
+ "updated": "2026-12-05T23:06:53Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -46,7 +46,7 @@
     "KPOP Demon Hunters": 21,
     "Feliz Navidad": 10,
     "All I Want for Christmas Is You": 16,
-    "PSA_Santa": 86,
+    "PSA_Santa": 87,
     "Little Drummer Boy": 9,
     "Santa Shark": 14,
     "Best of Frozen v2": 12,
@@ -66,10 +66,10 @@
     "Magic": 10,
     "Dont stop the santa man": 12,
     "What Christmas Means to Me": 8,
-    "Merry Christmas": 9,
+    "Merry Christmas": 10,
     "December": 8,
     "Candy Cane Lane": 10,
-    "Step Into Christmas": 10,
+    "Step Into Christmas": 11,
     "Sounding Joy": 7,
     "Kid On Christmas (Innovative Version)": 10,
     "The Christmas Song": 10,
@@ -560,7 +560,7 @@
      },
      "plays": {
       "Encanto Compilation": 1,
-      "PSA_Santa": 4,
+      "PSA_Santa": 5,
       "How Far I'll Go from Moana": 1,
       "Hot Chocolate": 1,
       "The Polar Express": 1,
@@ -574,7 +574,9 @@
       "show_yourself": 1,
       "Little Drummer Boy": 1,
       "Rudolph The Red-Nosed Reindeer": 1,
-      "Best of Frozen v2": 1
+      "Best of Frozen v2": 1,
+      "Step Into Christmas": 1,
+      "Merry Christmas": 1
      },
      "totalRequests": 10
     }
