@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T00:47:50Z",
+ "updated": "2026-12-05T00:57:59Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -42,7 +42,7 @@
     "How Far I'll Go from Moana": 10,
     "KPOP Demon Hunters": 19,
     "Feliz Navidad": 9,
-    "All I Want for Christmas Is You": 14,
+    "All I Want for Christmas Is You": 15,
     "PSA_Santa": 79,
     "Little Drummer Boy": 8,
     "Santa Shark": 14,
@@ -54,7 +54,7 @@
     "Encanto Compilation": 9,
     "Dance Mode": 19,
     "Pirates": 12,
-    "Rudolph The Red-Nosed Reindeer": 8,
+    "Rudolph The Red-Nosed Reindeer": 9,
     "Sleigh Ride": 7,
     "Shake The Snow Globe": 9,
     "Taylor Swift Compilation": 6,
@@ -65,7 +65,7 @@
     "What Christmas Means to Me": 8,
     "Merry Christmas": 9,
     "December": 8,
-    "Candy Cane Lane": 8,
+    "Candy Cane Lane": 9,
     "Step Into Christmas": 10,
     "Sounding Joy": 7,
     "Kid On Christmas (Innovative Version)": 10,
@@ -507,7 +507,7 @@
       "Sounding Joy": 1,
       "Step Into Christmas": 1,
       "What Christmas Means to Me": 1,
-      "Candy Cane Lane": 1,
+      "Candy Cane Lane": 2,
       "Don't Start Now": 1,
       "Feliz Navidad": 2,
       "The Christmas Song": 1,
@@ -522,9 +522,10 @@
       "Christmas Can can": 1,
       "Dont stop the santa man": 1,
       "Little Drummer Boy": 1,
-      "All I Want for Christmas Is You": 1,
+      "All I Want for Christmas Is You": 2,
       "Christmas Eve Sarajevo": 1,
-      "You Make It Feel Like Christmas": 1
+      "You Make It Feel Like Christmas": 1,
+      "Rudolph The Red-Nosed Reindeer": 1
      },
      "totalRequests": 8
     }
