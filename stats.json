@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-05T23:27:13Z",
+ "updated": "2026-12-05T23:37:22Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
-    "Feliz Navidad": 3,
+    "Feliz Navidad": 4,
     "All I Want for Christmas Is You": 8,
     "Taylor Swift Compilation": 1,
     "Dance Mode": 12,
@@ -18,7 +18,7 @@
     "The Polar Express": 1,
     "let_it_go": 2,
     "Hot Chocolate": 1,
-    "Dont stop the santa man": 2,
+    "Dont stop the santa man": 3,
     "Best of Star Wars Medley": 1,
     "Danger Zone": 2,
     "do_you_want_to_build_a_snowman": 2,
@@ -45,9 +45,9 @@
    "plays": {
     "How Far I'll Go from Moana": 11,
     "KPOP Demon Hunters": 21,
-    "Feliz Navidad": 10,
+    "Feliz Navidad": 11,
     "All I Want for Christmas Is You": 16,
-    "PSA_Santa": 89,
+    "PSA_Santa": 90,
     "Little Drummer Boy": 10,
     "Santa Shark": 14,
     "Best of Frozen v2": 12,
@@ -65,7 +65,7 @@
     "The Greatest Show": 10,
     "9 to 5": 9,
     "Magic": 10,
-    "Dont stop the santa man": 13,
+    "Dont stop the santa man": 14,
     "What Christmas Means to Me": 8,
     "Merry Christmas": 10,
     "December": 8,
@@ -94,14 +94,14 @@
     "Fireflies": 6,
     "let_it_go": 2,
     "Best of Star Wars Medley": 6,
-    "Cold Heart (PNAU Remix)": 4,
+    "Cold Heart (PNAU Remix)": 5,
     "do_you_want_to_build_a_snowman": 1,
     "some_things_never_change": 2,
     "when_i_am_older": 1,
     "in_summer": 1,
     "show_yourself": 1
    },
-   "totalRequests": 91,
+   "totalRequests": 93,
    "nights": {
     "2026-11-28": {
      "requests": {
@@ -551,25 +551,26 @@
       "Dance Mode": 1,
       "KPOP Demon Hunters": 1,
       "Christmas Eve Sarajevo": 1,
-      "Feliz Navidad": 1,
+      "Feliz Navidad": 2,
       "All I Want for Christmas Is You": 1,
       "Candy Cane Lane": 1,
       "in_summer": 1,
       "show_yourself": 1,
       "Little Drummer Boy": 1,
       "Rudolph The Red-Nosed Reindeer": 1,
-      "Cold Heart (PNAU Remix)": 1
+      "Cold Heart (PNAU Remix)": 1,
+      "Dont stop the santa man": 1
      },
      "plays": {
       "Encanto Compilation": 1,
-      "PSA_Santa": 7,
+      "PSA_Santa": 8,
       "How Far I'll Go from Moana": 1,
       "Hot Chocolate": 2,
       "The Polar Express": 1,
       "Dance Mode": 1,
       "KPOP Demon Hunters": 1,
       "Christmas Eve Sarajevo": 1,
-      "Feliz Navidad": 1,
+      "Feliz Navidad": 2,
       "All I Want for Christmas Is You": 1,
       "Candy Cane Lane": 2,
       "in_summer": 1,
@@ -579,10 +580,11 @@
       "Best of Frozen v2": 1,
       "Step Into Christmas": 1,
       "Merry Christmas": 1,
-      "Dont stop the santa man": 1,
-      "Christmas Can can": 1
+      "Dont stop the santa man": 2,
+      "Christmas Can can": 1,
+      "Cold Heart (PNAU Remix)": 1
      },
-     "totalRequests": 11
+     "totalRequests": 13
     }
    }
   }
