@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-05T00:17:21Z",
+ "updated": "2026-12-05T00:27:31Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
     "Feliz Navidad": 2,
-    "All I Want for Christmas Is You": 6,
+    "All I Want for Christmas Is You": 7,
     "Taylor Swift Compilation": 1,
     "Dance Mode": 10,
     "disney mashup": 2,
@@ -42,9 +42,9 @@
     "How Far I'll Go from Moana": 10,
     "KPOP Demon Hunters": 19,
     "Feliz Navidad": 9,
-    "All I Want for Christmas Is You": 13,
+    "All I Want for Christmas Is You": 14,
     "PSA_Santa": 78,
-    "Little Drummer Boy": 7,
+    "Little Drummer Boy": 8,
     "Santa Shark": 14,
     "Best of Frozen v2": 10,
     "disney mashup": 10,
@@ -95,7 +95,7 @@
     "some_things_never_change": 2,
     "when_i_am_older": 1
    },
-   "totalRequests": 77,
+   "totalRequests": 78,
    "nights": {
     "2026-11-28": {
      "requests": {
@@ -486,7 +486,8 @@
       "KPOP Demon Hunters": 1,
       "Candy Cane Lane": 1,
       "Don't Start Now": 1,
-      "Feliz Navidad": 1
+      "Feliz Navidad": 1,
+      "All I Want for Christmas Is You": 1
      },
      "plays": {
       "Encanto Compilation": 1,
@@ -518,9 +519,11 @@
       "Light Of Christmas": 1,
       "Merry Christmas": 1,
       "Christmas Can can": 1,
-      "Dont stop the santa man": 1
+      "Dont stop the santa man": 1,
+      "Little Drummer Boy": 1,
+      "All I Want for Christmas Is You": 1
      },
-     "totalRequests": 5
+     "totalRequests": 6
     }
    }
   }
