@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T01:28:29Z",
+ "updated": "2026-12-05T01:38:39Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -40,10 +40,10 @@
    },
    "plays": {
     "How Far I'll Go from Moana": 10,
-    "KPOP Demon Hunters": 19,
+    "KPOP Demon Hunters": 20,
     "Feliz Navidad": 9,
     "All I Want for Christmas Is You": 15,
-    "PSA_Santa": 80,
+    "PSA_Santa": 81,
     "Little Drummer Boy": 8,
     "Santa Shark": 14,
     "Best of Frozen v2": 11,
@@ -89,7 +89,7 @@
     "Gangnam Style": 8,
     "Fireflies": 5,
     "let_it_go": 2,
-    "Best of Star Wars Medley": 5,
+    "Best of Star Wars Medley": 6,
     "Cold Heart (PNAU Remix)": 3,
     "do_you_want_to_build_a_snowman": 1,
     "some_things_never_change": 2,
@@ -492,8 +492,8 @@
      },
      "plays": {
       "Encanto Compilation": 1,
-      "PSA_Santa": 10,
-      "KPOP Demon Hunters": 3,
+      "PSA_Santa": 11,
+      "KPOP Demon Hunters": 4,
       "Hot Chocolate": 3,
       "disney mashup": 1,
       "The Polar Express": 2,
@@ -531,7 +531,8 @@
       "Shut Up and Dance": 1,
       "The Greatest Show": 1,
       "Danger Zone": 1,
-      "Taylor Swift Compilation": 1
+      "Taylor Swift Compilation": 1,
+      "Best of Star Wars Medley": 1
      },
      "totalRequests": 8
     }
