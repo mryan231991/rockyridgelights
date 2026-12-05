@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T01:08:09Z",
+ "updated": "2026-12-05T01:18:19Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -43,7 +43,7 @@
     "KPOP Demon Hunters": 19,
     "Feliz Navidad": 9,
     "All I Want for Christmas Is You": 15,
-    "PSA_Santa": 79,
+    "PSA_Santa": 80,
     "Little Drummer Boy": 8,
     "Santa Shark": 14,
     "Best of Frozen v2": 11,
@@ -58,7 +58,7 @@
     "Sleigh Ride": 7,
     "Shake The Snow Globe": 9,
     "Taylor Swift Compilation": 6,
-    "The Greatest Show": 9,
+    "The Greatest Show": 10,
     "9 to 5": 9,
     "Magic": 10,
     "Dont stop the santa man": 12,
@@ -76,8 +76,8 @@
     "You Make It Feel Like Christmas": 8,
     "Christmas Can can": 7,
     "Uptown Funk": 8,
-    "Don't Start Now": 6,
-    "Shut Up and Dance": 7,
+    "Don't Start Now": 7,
+    "Shut Up and Dance": 8,
     "John William Mashup": 5,
     "Best of Wicked Part 1 Medley - Final": 4,
     "Queen Mashup": 5,
@@ -492,7 +492,7 @@
      },
      "plays": {
       "Encanto Compilation": 1,
-      "PSA_Santa": 9,
+      "PSA_Santa": 10,
       "KPOP Demon Hunters": 3,
       "Hot Chocolate": 3,
       "disney mashup": 1,
@@ -508,7 +508,7 @@
       "Step Into Christmas": 1,
       "What Christmas Means to Me": 1,
       "Candy Cane Lane": 2,
-      "Don't Start Now": 1,
+      "Don't Start Now": 2,
       "Feliz Navidad": 2,
       "The Christmas Song": 1,
       "Shake The Snow Globe": 1,
@@ -527,7 +527,9 @@
       "You Make It Feel Like Christmas": 1,
       "Rudolph The Red-Nosed Reindeer": 1,
       "Uptown Funk": 1,
-      "Lets Groove": 1
+      "Lets Groove": 1,
+      "Shut Up and Dance": 1,
+      "The Greatest Show": 1
      },
      "totalRequests": 8
     }
