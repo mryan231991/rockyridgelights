@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T23:47:32Z",
+ "updated": "2026-12-05T23:57:42Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -15,9 +15,9 @@
     "Santa Shark": 6,
     "Little Drummer Boy": 2,
     "Best of Michael Jackson": 2,
-    "The Polar Express": 1,
+    "The Polar Express": 2,
     "let_it_go": 2,
-    "Hot Chocolate": 1,
+    "Hot Chocolate": 2,
     "Dont stop the santa man": 3,
     "Best of Star Wars Medley": 1,
     "Danger Zone": 2,
@@ -47,14 +47,14 @@
     "KPOP Demon Hunters": 21,
     "Feliz Navidad": 11,
     "All I Want for Christmas Is You": 17,
-    "PSA_Santa": 91,
+    "PSA_Santa": 92,
     "Little Drummer Boy": 10,
     "Santa Shark": 14,
     "Best of Frozen v2": 12,
     "disney mashup": 10,
     "You're Welcome": 12,
-    "The Polar Express": 17,
-    "Hot Chocolate": 22,
+    "The Polar Express": 18,
+    "Hot Chocolate": 23,
     "Encanto Compilation": 10,
     "Dance Mode": 20,
     "Pirates": 12,
@@ -64,7 +64,7 @@
     "Taylor Swift Compilation": 7,
     "The Greatest Show": 10,
     "9 to 5": 9,
-    "Magic": 10,
+    "Magic": 11,
     "Dont stop the santa man": 14,
     "What Christmas Means to Me": 8,
     "Merry Christmas": 10,
@@ -101,7 +101,7 @@
     "in_summer": 1,
     "show_yourself": 1
    },
-   "totalRequests": 93,
+   "totalRequests": 95,
    "nights": {
     "2026-11-28": {
      "requests": {
@@ -559,14 +559,16 @@
       "Little Drummer Boy": 1,
       "Rudolph The Red-Nosed Reindeer": 1,
       "Cold Heart (PNAU Remix)": 1,
-      "Dont stop the santa man": 1
+      "Dont stop the santa man": 1,
+      "Hot Chocolate": 1,
+      "The Polar Express": 1
      },
      "plays": {
       "Encanto Compilation": 1,
-      "PSA_Santa": 9,
+      "PSA_Santa": 10,
       "How Far I'll Go from Moana": 1,
-      "Hot Chocolate": 2,
-      "The Polar Express": 1,
+      "Hot Chocolate": 3,
+      "The Polar Express": 2,
       "Dance Mode": 1,
       "KPOP Demon Hunters": 1,
       "Christmas Eve Sarajevo": 1,
@@ -584,9 +586,10 @@
       "Christmas Can can": 1,
       "Cold Heart (PNAU Remix)": 1,
       "It's Beginning To Look a Lot Like Christmas": 1,
-      "You Make It Feel Like Christmas": 1
+      "You Make It Feel Like Christmas": 1,
+      "Magic": 1
      },
-     "totalRequests": 13
+     "totalRequests": 15
     }
    }
   }
