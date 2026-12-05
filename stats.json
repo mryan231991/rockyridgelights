@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T22:46:34Z",
+ "updated": "2026-12-05T22:56:43Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -38,7 +38,8 @@
     "Candy Cane Lane": 2,
     "Don't Start Now": 1,
     "in_summer": 1,
-    "show_yourself": 1
+    "show_yourself": 1,
+    "Rudolph The Red-Nosed Reindeer": 1
    },
    "plays": {
     "How Far I'll Go from Moana": 11,
@@ -48,7 +49,7 @@
     "PSA_Santa": 86,
     "Little Drummer Boy": 9,
     "Santa Shark": 14,
-    "Best of Frozen v2": 11,
+    "Best of Frozen v2": 12,
     "disney mashup": 10,
     "You're Welcome": 12,
     "The Polar Express": 17,
@@ -56,7 +57,7 @@
     "Encanto Compilation": 10,
     "Dance Mode": 20,
     "Pirates": 12,
-    "Rudolph The Red-Nosed Reindeer": 9,
+    "Rudolph The Red-Nosed Reindeer": 10,
     "Sleigh Ride": 7,
     "Shake The Snow Globe": 9,
     "Taylor Swift Compilation": 7,
@@ -99,7 +100,7 @@
     "in_summer": 1,
     "show_yourself": 1
    },
-   "totalRequests": 89,
+   "totalRequests": 90,
    "nights": {
     "2026-11-28": {
      "requests": {
@@ -554,7 +555,8 @@
       "Candy Cane Lane": 1,
       "in_summer": 1,
       "show_yourself": 1,
-      "Little Drummer Boy": 1
+      "Little Drummer Boy": 1,
+      "Rudolph The Red-Nosed Reindeer": 1
      },
      "plays": {
       "Encanto Compilation": 1,
@@ -570,9 +572,11 @@
       "Candy Cane Lane": 1,
       "in_summer": 1,
       "show_yourself": 1,
-      "Little Drummer Boy": 1
+      "Little Drummer Boy": 1,
+      "Rudolph The Red-Nosed Reindeer": 1,
+      "Best of Frozen v2": 1
      },
-     "totalRequests": 9
+     "totalRequests": 10
     }
    }
   }
