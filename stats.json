@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T01:58:57Z",
+ "updated": "2026-12-05T22:05:55Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -51,7 +51,7 @@
     "You're Welcome": 12,
     "The Polar Express": 16,
     "Hot Chocolate": 20,
-    "Encanto Compilation": 9,
+    "Encanto Compilation": 10,
     "Dance Mode": 19,
     "Pirates": 12,
     "Rudolph The Red-Nosed Reindeer": 9,
@@ -539,6 +539,13 @@
       "Best of Wicked Part 1 Medley - Final": 1
      },
      "totalRequests": 8
+    },
+    "2026-12-05": {
+     "requests": {},
+     "plays": {
+      "Encanto Compilation": 1
+     },
+     "totalRequests": 0
     }
    }
   }
