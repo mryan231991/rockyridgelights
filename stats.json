@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T00:27:31Z",
+ "updated": "2026-12-05T00:37:40Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -10,7 +10,7 @@
     "disney mashup": 2,
     "The Greatest Show": 5,
     "You're Welcome": 1,
-    "Best of Frozen v2": 1,
+    "Best of Frozen v2": 2,
     "9 to 5": 5,
     "Santa Shark": 6,
     "Little Drummer Boy": 1,
@@ -46,7 +46,7 @@
     "PSA_Santa": 78,
     "Little Drummer Boy": 8,
     "Santa Shark": 14,
-    "Best of Frozen v2": 10,
+    "Best of Frozen v2": 11,
     "disney mashup": 10,
     "You're Welcome": 12,
     "The Polar Express": 16,
@@ -95,7 +95,7 @@
     "some_things_never_change": 2,
     "when_i_am_older": 1
    },
-   "totalRequests": 78,
+   "totalRequests": 79,
    "nights": {
     "2026-11-28": {
      "requests": {
@@ -487,7 +487,8 @@
       "Candy Cane Lane": 1,
       "Don't Start Now": 1,
       "Feliz Navidad": 1,
-      "All I Want for Christmas Is You": 1
+      "All I Want for Christmas Is You": 1,
+      "Best of Frozen v2": 1
      },
      "plays": {
       "Encanto Compilation": 1,
@@ -498,7 +499,7 @@
       "The Polar Express": 2,
       "You're Welcome": 2,
       "Santa Shark": 2,
-      "Best of Frozen v2": 1,
+      "Best of Frozen v2": 2,
       "Dance Mode": 2,
       "How Far I'll Go from Moana": 1,
       "Pirates": 1,
@@ -523,7 +524,7 @@
       "Little Drummer Boy": 1,
       "All I Want for Christmas Is You": 1
      },
-     "totalRequests": 6
+     "totalRequests": 7
     }
    }
   }
