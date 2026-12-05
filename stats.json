@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T00:57:59Z",
+ "updated": "2026-12-05T01:08:09Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -71,18 +71,18 @@
     "Kid On Christmas (Innovative Version)": 10,
     "The Christmas Song": 10,
     "It's Beginning To Look a Lot Like Christmas": 7,
-    "Light Of Christmas": 7,
+    "Light Of Christmas": 8,
     "Noel (He Is Born)": 6,
     "You Make It Feel Like Christmas": 8,
     "Christmas Can can": 7,
-    "Uptown Funk": 7,
+    "Uptown Funk": 8,
     "Don't Start Now": 6,
     "Shut Up and Dance": 7,
     "John William Mashup": 5,
     "Best of Wicked Part 1 Medley - Final": 4,
     "Queen Mashup": 5,
     "Danger Zone": 7,
-    "Lets Groove": 4,
+    "Lets Groove": 5,
     "Believer": 4,
     "Christmas Eve Sarajevo": 7,
     "Best of Michael Jackson": 6,
@@ -517,7 +517,7 @@
       "Sleigh Ride": 1,
       "Magic": 1,
       "Noel (He Is Born)": 1,
-      "Light Of Christmas": 1,
+      "Light Of Christmas": 2,
       "Merry Christmas": 1,
       "Christmas Can can": 1,
       "Dont stop the santa man": 1,
@@ -525,7 +525,9 @@
       "All I Want for Christmas Is You": 2,
       "Christmas Eve Sarajevo": 1,
       "You Make It Feel Like Christmas": 1,
-      "Rudolph The Red-Nosed Reindeer": 1
+      "Rudolph The Red-Nosed Reindeer": 1,
+      "Uptown Funk": 1,
+      "Lets Groove": 1
      },
      "totalRequests": 8
     }
