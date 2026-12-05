@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-05T00:37:40Z",
+ "updated": "2026-12-05T00:47:50Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
     "Feliz Navidad": 2,
     "All I Want for Christmas Is You": 7,
     "Taylor Swift Compilation": 1,
-    "Dance Mode": 10,
+    "Dance Mode": 11,
     "disney mashup": 2,
     "The Greatest Show": 5,
     "You're Welcome": 1,
@@ -43,7 +43,7 @@
     "KPOP Demon Hunters": 19,
     "Feliz Navidad": 9,
     "All I Want for Christmas Is You": 14,
-    "PSA_Santa": 78,
+    "PSA_Santa": 79,
     "Little Drummer Boy": 8,
     "Santa Shark": 14,
     "Best of Frozen v2": 11,
@@ -52,7 +52,7 @@
     "The Polar Express": 16,
     "Hot Chocolate": 20,
     "Encanto Compilation": 9,
-    "Dance Mode": 18,
+    "Dance Mode": 19,
     "Pirates": 12,
     "Rudolph The Red-Nosed Reindeer": 8,
     "Sleigh Ride": 7,
@@ -73,7 +73,7 @@
     "It's Beginning To Look a Lot Like Christmas": 7,
     "Light Of Christmas": 7,
     "Noel (He Is Born)": 6,
-    "You Make It Feel Like Christmas": 7,
+    "You Make It Feel Like Christmas": 8,
     "Christmas Can can": 7,
     "Uptown Funk": 7,
     "Don't Start Now": 6,
@@ -84,7 +84,7 @@
     "Danger Zone": 7,
     "Lets Groove": 4,
     "Believer": 4,
-    "Christmas Eve Sarajevo": 6,
+    "Christmas Eve Sarajevo": 7,
     "Best of Michael Jackson": 6,
     "Gangnam Style": 8,
     "Fireflies": 5,
@@ -95,7 +95,7 @@
     "some_things_never_change": 2,
     "when_i_am_older": 1
    },
-   "totalRequests": 79,
+   "totalRequests": 80,
    "nights": {
     "2026-11-28": {
      "requests": {
@@ -482,7 +482,7 @@
     },
     "2026-12-04": {
      "requests": {
-      "Dance Mode": 1,
+      "Dance Mode": 2,
       "KPOP Demon Hunters": 1,
       "Candy Cane Lane": 1,
       "Don't Start Now": 1,
@@ -492,7 +492,7 @@
      },
      "plays": {
       "Encanto Compilation": 1,
-      "PSA_Santa": 8,
+      "PSA_Santa": 9,
       "KPOP Demon Hunters": 3,
       "Hot Chocolate": 3,
       "disney mashup": 1,
@@ -500,7 +500,7 @@
       "You're Welcome": 2,
       "Santa Shark": 2,
       "Best of Frozen v2": 2,
-      "Dance Mode": 2,
+      "Dance Mode": 3,
       "How Far I'll Go from Moana": 1,
       "Pirates": 1,
       "December": 1,
@@ -522,9 +522,11 @@
       "Christmas Can can": 1,
       "Dont stop the santa man": 1,
       "Little Drummer Boy": 1,
-      "All I Want for Christmas Is You": 1
+      "All I Want for Christmas Is You": 1,
+      "Christmas Eve Sarajevo": 1,
+      "You Make It Feel Like Christmas": 1
      },
-     "totalRequests": 7
+     "totalRequests": 8
     }
    }
   }
