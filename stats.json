@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T23:06:53Z",
+ "updated": "2026-12-05T23:17:03Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -46,14 +46,14 @@
     "KPOP Demon Hunters": 21,
     "Feliz Navidad": 10,
     "All I Want for Christmas Is You": 16,
-    "PSA_Santa": 87,
+    "PSA_Santa": 88,
     "Little Drummer Boy": 9,
     "Santa Shark": 14,
     "Best of Frozen v2": 12,
     "disney mashup": 10,
     "You're Welcome": 12,
     "The Polar Express": 17,
-    "Hot Chocolate": 21,
+    "Hot Chocolate": 22,
     "Encanto Compilation": 10,
     "Dance Mode": 20,
     "Pirates": 12,
@@ -64,11 +64,11 @@
     "The Greatest Show": 10,
     "9 to 5": 9,
     "Magic": 10,
-    "Dont stop the santa man": 12,
+    "Dont stop the santa man": 13,
     "What Christmas Means to Me": 8,
     "Merry Christmas": 10,
     "December": 8,
-    "Candy Cane Lane": 10,
+    "Candy Cane Lane": 11,
     "Step Into Christmas": 11,
     "Sounding Joy": 7,
     "Kid On Christmas (Innovative Version)": 10,
@@ -560,23 +560,24 @@
      },
      "plays": {
       "Encanto Compilation": 1,
-      "PSA_Santa": 5,
+      "PSA_Santa": 6,
       "How Far I'll Go from Moana": 1,
-      "Hot Chocolate": 1,
+      "Hot Chocolate": 2,
       "The Polar Express": 1,
       "Dance Mode": 1,
       "KPOP Demon Hunters": 1,
       "Christmas Eve Sarajevo": 1,
       "Feliz Navidad": 1,
       "All I Want for Christmas Is You": 1,
-      "Candy Cane Lane": 1,
+      "Candy Cane Lane": 2,
       "in_summer": 1,
       "show_yourself": 1,
       "Little Drummer Boy": 1,
       "Rudolph The Red-Nosed Reindeer": 1,
       "Best of Frozen v2": 1,
       "Step Into Christmas": 1,
-      "Merry Christmas": 1
+      "Merry Christmas": 1,
+      "Dont stop the santa man": 1
      },
      "totalRequests": 10
     }
