@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T23:37:22Z",
+ "updated": "2026-12-05T23:47:32Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -46,8 +46,8 @@
     "How Far I'll Go from Moana": 11,
     "KPOP Demon Hunters": 21,
     "Feliz Navidad": 11,
-    "All I Want for Christmas Is You": 16,
-    "PSA_Santa": 90,
+    "All I Want for Christmas Is You": 17,
+    "PSA_Santa": 91,
     "Little Drummer Boy": 10,
     "Santa Shark": 14,
     "Best of Frozen v2": 12,
@@ -74,10 +74,10 @@
     "Sounding Joy": 7,
     "Kid On Christmas (Innovative Version)": 10,
     "The Christmas Song": 10,
-    "It's Beginning To Look a Lot Like Christmas": 7,
+    "It's Beginning To Look a Lot Like Christmas": 8,
     "Light Of Christmas": 8,
     "Noel (He Is Born)": 6,
-    "You Make It Feel Like Christmas": 8,
+    "You Make It Feel Like Christmas": 9,
     "Christmas Can can": 8,
     "Uptown Funk": 8,
     "Don't Start Now": 7,
@@ -563,7 +563,7 @@
      },
      "plays": {
       "Encanto Compilation": 1,
-      "PSA_Santa": 8,
+      "PSA_Santa": 9,
       "How Far I'll Go from Moana": 1,
       "Hot Chocolate": 2,
       "The Polar Express": 1,
@@ -571,7 +571,7 @@
       "KPOP Demon Hunters": 1,
       "Christmas Eve Sarajevo": 1,
       "Feliz Navidad": 2,
-      "All I Want for Christmas Is You": 1,
+      "All I Want for Christmas Is You": 2,
       "Candy Cane Lane": 2,
       "in_summer": 1,
       "show_yourself": 1,
@@ -582,7 +582,9 @@
       "Merry Christmas": 1,
       "Dont stop the santa man": 2,
       "Christmas Can can": 1,
-      "Cold Heart (PNAU Remix)": 1
+      "Cold Heart (PNAU Remix)": 1,
+      "It's Beginning To Look a Lot Like Christmas": 1,
+      "You Make It Feel Like Christmas": 1
      },
      "totalRequests": 13
     }
