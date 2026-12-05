@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T22:36:24Z",
+ "updated": "2026-12-05T22:46:34Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -13,7 +13,7 @@
     "Best of Frozen v2": 2,
     "9 to 5": 5,
     "Santa Shark": 6,
-    "Little Drummer Boy": 1,
+    "Little Drummer Boy": 2,
     "Best of Michael Jackson": 2,
     "The Polar Express": 1,
     "let_it_go": 2,
@@ -36,15 +36,17 @@
     "Shut Up and Dance": 1,
     "Magic": 1,
     "Candy Cane Lane": 2,
-    "Don't Start Now": 1
+    "Don't Start Now": 1,
+    "in_summer": 1,
+    "show_yourself": 1
    },
    "plays": {
     "How Far I'll Go from Moana": 11,
     "KPOP Demon Hunters": 21,
     "Feliz Navidad": 10,
     "All I Want for Christmas Is You": 16,
-    "PSA_Santa": 84,
-    "Little Drummer Boy": 8,
+    "PSA_Santa": 86,
+    "Little Drummer Boy": 9,
     "Santa Shark": 14,
     "Best of Frozen v2": 11,
     "disney mashup": 10,
@@ -93,9 +95,11 @@
     "Cold Heart (PNAU Remix)": 4,
     "do_you_want_to_build_a_snowman": 1,
     "some_things_never_change": 2,
-    "when_i_am_older": 1
+    "when_i_am_older": 1,
+    "in_summer": 1,
+    "show_yourself": 1
    },
-   "totalRequests": 86,
+   "totalRequests": 89,
    "nights": {
     "2026-11-28": {
      "requests": {
@@ -547,11 +551,14 @@
       "Christmas Eve Sarajevo": 1,
       "Feliz Navidad": 1,
       "All I Want for Christmas Is You": 1,
-      "Candy Cane Lane": 1
+      "Candy Cane Lane": 1,
+      "in_summer": 1,
+      "show_yourself": 1,
+      "Little Drummer Boy": 1
      },
      "plays": {
       "Encanto Compilation": 1,
-      "PSA_Santa": 2,
+      "PSA_Santa": 4,
       "How Far I'll Go from Moana": 1,
       "Hot Chocolate": 1,
       "The Polar Express": 1,
@@ -560,9 +567,12 @@
       "Christmas Eve Sarajevo": 1,
       "Feliz Navidad": 1,
       "All I Want for Christmas Is You": 1,
-      "Candy Cane Lane": 1
+      "Candy Cane Lane": 1,
+      "in_summer": 1,
+      "show_yourself": 1,
+      "Little Drummer Boy": 1
      },
-     "totalRequests": 6
+     "totalRequests": 9
     }
    }
   }
