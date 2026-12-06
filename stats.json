@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-05T23:57:42Z",
+ "updated": "2026-12-06T00:07:53Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
-    "Feliz Navidad": 4,
+    "Feliz Navidad": 5,
     "All I Want for Christmas Is You": 8,
     "Taylor Swift Compilation": 1,
     "Dance Mode": 12,
@@ -13,7 +13,7 @@
     "Best of Frozen v2": 2,
     "9 to 5": 5,
     "Santa Shark": 6,
-    "Little Drummer Boy": 2,
+    "Little Drummer Boy": 3,
     "Best of Michael Jackson": 2,
     "The Polar Express": 2,
     "let_it_go": 2,
@@ -45,10 +45,10 @@
    "plays": {
     "How Far I'll Go from Moana": 11,
     "KPOP Demon Hunters": 21,
-    "Feliz Navidad": 11,
+    "Feliz Navidad": 12,
     "All I Want for Christmas Is You": 17,
-    "PSA_Santa": 92,
-    "Little Drummer Boy": 10,
+    "PSA_Santa": 94,
+    "Little Drummer Boy": 11,
     "Santa Shark": 14,
     "Best of Frozen v2": 12,
     "disney mashup": 10,
@@ -101,7 +101,7 @@
     "in_summer": 1,
     "show_yourself": 1
    },
-   "totalRequests": 95,
+   "totalRequests": 97,
    "nights": {
     "2026-11-28": {
      "requests": {
@@ -551,12 +551,12 @@
       "Dance Mode": 1,
       "KPOP Demon Hunters": 1,
       "Christmas Eve Sarajevo": 1,
-      "Feliz Navidad": 2,
+      "Feliz Navidad": 3,
       "All I Want for Christmas Is You": 1,
       "Candy Cane Lane": 1,
       "in_summer": 1,
       "show_yourself": 1,
-      "Little Drummer Boy": 1,
+      "Little Drummer Boy": 2,
       "Rudolph The Red-Nosed Reindeer": 1,
       "Cold Heart (PNAU Remix)": 1,
       "Dont stop the santa man": 1,
@@ -565,19 +565,19 @@
      },
      "plays": {
       "Encanto Compilation": 1,
-      "PSA_Santa": 10,
+      "PSA_Santa": 12,
       "How Far I'll Go from Moana": 1,
       "Hot Chocolate": 3,
       "The Polar Express": 2,
       "Dance Mode": 1,
       "KPOP Demon Hunters": 1,
       "Christmas Eve Sarajevo": 1,
-      "Feliz Navidad": 2,
+      "Feliz Navidad": 3,
       "All I Want for Christmas Is You": 2,
       "Candy Cane Lane": 2,
       "in_summer": 1,
       "show_yourself": 1,
-      "Little Drummer Boy": 2,
+      "Little Drummer Boy": 3,
       "Rudolph The Red-Nosed Reindeer": 1,
       "Best of Frozen v2": 1,
       "Step Into Christmas": 1,
@@ -589,7 +589,7 @@
       "You Make It Feel Like Christmas": 1,
       "Magic": 1
      },
-     "totalRequests": 15
+     "totalRequests": 17
     }
    }
   }
