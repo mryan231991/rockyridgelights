@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T01:49:31Z",
+ "updated": "2026-12-06T01:59:41Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -49,7 +49,7 @@
     "KPOP Demon Hunters": 22,
     "Feliz Navidad": 13,
     "All I Want for Christmas Is You": 17,
-    "PSA_Santa": 101,
+    "PSA_Santa": 102,
     "Little Drummer Boy": 11,
     "Santa Shark": 14,
     "Best of Frozen v2": 12,
@@ -64,7 +64,7 @@
     "Sleigh Ride": 9,
     "Shake The Snow Globe": 10,
     "Taylor Swift Compilation": 7,
-    "The Greatest Show": 11,
+    "The Greatest Show": 12,
     "9 to 5": 9,
     "Magic": 11,
     "Dont stop the santa man": 14,
@@ -91,7 +91,7 @@
     "Lets Groove": 5,
     "Believer": 4,
     "Christmas Eve Sarajevo": 9,
-    "Best of Michael Jackson": 6,
+    "Best of Michael Jackson": 7,
     "Gangnam Style": 9,
     "Fireflies": 8,
     "let_it_go": 2,
@@ -572,7 +572,7 @@
      },
      "plays": {
       "Encanto Compilation": 1,
-      "PSA_Santa": 19,
+      "PSA_Santa": 20,
       "How Far I'll Go from Moana": 1,
       "Hot Chocolate": 4,
       "The Polar Express": 3,
@@ -607,11 +607,12 @@
       "Best of Wicked Part 1 Medley - Final": 1,
       "Queen Mashup": 1,
       "do_you_want_to_build_a_snowman": 1,
-      "The Greatest Show": 1,
+      "The Greatest Show": 2,
       "disney mashup": 1,
       "Fireflies": 2,
       "Gangnam Style": 1,
-      "Shut Up and Dance": 1
+      "Shut Up and Dance": 1,
+      "Best of Michael Jackson": 1
      },
      "totalRequests": 24
     }
