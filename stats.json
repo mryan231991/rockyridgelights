@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T01:29:12Z",
+ "updated": "2026-12-06T01:39:22Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -41,14 +41,15 @@
     "show_yourself": 1,
     "Rudolph The Red-Nosed Reindeer": 1,
     "Cold Heart (PNAU Remix)": 2,
-    "Best of Wicked Part 1 Medley - Final": 1
+    "Best of Wicked Part 1 Medley - Final": 1,
+    "Fireflies": 1
    },
    "plays": {
     "How Far I'll Go from Moana": 11,
     "KPOP Demon Hunters": 22,
     "Feliz Navidad": 13,
     "All I Want for Christmas Is You": 17,
-    "PSA_Santa": 99,
+    "PSA_Santa": 101,
     "Little Drummer Boy": 11,
     "Santa Shark": 14,
     "Best of Frozen v2": 12,
@@ -92,7 +93,7 @@
     "Christmas Eve Sarajevo": 9,
     "Best of Michael Jackson": 6,
     "Gangnam Style": 8,
-    "Fireflies": 6,
+    "Fireflies": 8,
     "let_it_go": 2,
     "Best of Star Wars Medley": 6,
     "Cold Heart (PNAU Remix)": 6,
@@ -102,7 +103,7 @@
     "in_summer": 1,
     "show_yourself": 1
    },
-   "totalRequests": 103,
+   "totalRequests": 104,
    "nights": {
     "2026-11-28": {
      "requests": {
@@ -566,11 +567,12 @@
       "Best of Wicked Part 1 Medley - Final": 1,
       "do_you_want_to_build_a_snowman": 1,
       "The Greatest Show": 1,
-      "disney mashup": 1
+      "disney mashup": 1,
+      "Fireflies": 1
      },
      "plays": {
       "Encanto Compilation": 1,
-      "PSA_Santa": 17,
+      "PSA_Santa": 19,
       "How Far I'll Go from Moana": 1,
       "Hot Chocolate": 4,
       "The Polar Express": 3,
@@ -606,9 +608,10 @@
       "Queen Mashup": 1,
       "do_you_want_to_build_a_snowman": 1,
       "The Greatest Show": 1,
-      "disney mashup": 1
+      "disney mashup": 1,
+      "Fireflies": 2
      },
-     "totalRequests": 23
+     "totalRequests": 24
     }
    }
   }
