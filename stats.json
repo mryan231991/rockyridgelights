@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T01:19:02Z",
+ "updated": "2026-12-06T01:29:12Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -7,7 +7,7 @@
     "All I Want for Christmas Is You": 8,
     "Taylor Swift Compilation": 1,
     "Dance Mode": 12,
-    "disney mashup": 2,
+    "disney mashup": 3,
     "The Greatest Show": 6,
     "You're Welcome": 1,
     "Best of Frozen v2": 2,
@@ -40,7 +40,7 @@
     "in_summer": 1,
     "show_yourself": 1,
     "Rudolph The Red-Nosed Reindeer": 1,
-    "Cold Heart (PNAU Remix)": 1,
+    "Cold Heart (PNAU Remix)": 2,
     "Best of Wicked Part 1 Medley - Final": 1
    },
    "plays": {
@@ -52,7 +52,7 @@
     "Little Drummer Boy": 11,
     "Santa Shark": 14,
     "Best of Frozen v2": 12,
-    "disney mashup": 10,
+    "disney mashup": 11,
     "You're Welcome": 12,
     "The Polar Express": 19,
     "Hot Chocolate": 24,
@@ -95,14 +95,14 @@
     "Fireflies": 6,
     "let_it_go": 2,
     "Best of Star Wars Medley": 6,
-    "Cold Heart (PNAU Remix)": 5,
+    "Cold Heart (PNAU Remix)": 6,
     "do_you_want_to_build_a_snowman": 2,
     "some_things_never_change": 2,
     "when_i_am_older": 1,
     "in_summer": 1,
     "show_yourself": 1
    },
-   "totalRequests": 101,
+   "totalRequests": 103,
    "nights": {
     "2026-11-28": {
      "requests": {
@@ -559,13 +559,14 @@
       "show_yourself": 1,
       "Little Drummer Boy": 2,
       "Rudolph The Red-Nosed Reindeer": 1,
-      "Cold Heart (PNAU Remix)": 1,
+      "Cold Heart (PNAU Remix)": 2,
       "Dont stop the santa man": 1,
       "Hot Chocolate": 2,
       "The Polar Express": 1,
       "Best of Wicked Part 1 Medley - Final": 1,
       "do_you_want_to_build_a_snowman": 1,
-      "The Greatest Show": 1
+      "The Greatest Show": 1,
+      "disney mashup": 1
      },
      "plays": {
       "Encanto Compilation": 1,
@@ -588,7 +589,7 @@
       "Merry Christmas": 1,
       "Dont stop the santa man": 2,
       "Christmas Can can": 1,
-      "Cold Heart (PNAU Remix)": 1,
+      "Cold Heart (PNAU Remix)": 2,
       "It's Beginning To Look a Lot Like Christmas": 1,
       "You Make It Feel Like Christmas": 1,
       "Magic": 1,
@@ -604,9 +605,10 @@
       "Best of Wicked Part 1 Medley - Final": 1,
       "Queen Mashup": 1,
       "do_you_want_to_build_a_snowman": 1,
-      "The Greatest Show": 1
+      "The Greatest Show": 1,
+      "disney mashup": 1
      },
-     "totalRequests": 21
+     "totalRequests": 23
     }
    }
   }
