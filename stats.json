@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T00:58:42Z",
+ "updated": "2026-12-06T01:08:52Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -85,7 +85,7 @@
     "Shut Up and Dance": 8,
     "John William Mashup": 5,
     "Best of Wicked Part 1 Medley - Final": 6,
-    "Queen Mashup": 6,
+    "Queen Mashup": 7,
     "Danger Zone": 8,
     "Lets Groove": 5,
     "Believer": 4,
@@ -599,7 +599,8 @@
       "December": 1,
       "Kid On Christmas (Innovative Version)": 1,
       "The Christmas Song": 1,
-      "Best of Wicked Part 1 Medley - Final": 1
+      "Best of Wicked Part 1 Medley - Final": 1,
+      "Queen Mashup": 1
      },
      "totalRequests": 18
     }
