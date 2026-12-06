@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T00:07:53Z",
+ "updated": "2026-12-06T00:18:03Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -66,17 +66,17 @@
     "9 to 5": 9,
     "Magic": 11,
     "Dont stop the santa man": 14,
-    "What Christmas Means to Me": 8,
+    "What Christmas Means to Me": 9,
     "Merry Christmas": 10,
     "December": 8,
     "Candy Cane Lane": 11,
     "Step Into Christmas": 11,
-    "Sounding Joy": 7,
+    "Sounding Joy": 8,
     "Kid On Christmas (Innovative Version)": 10,
     "The Christmas Song": 10,
     "It's Beginning To Look a Lot Like Christmas": 8,
     "Light Of Christmas": 8,
-    "Noel (He Is Born)": 6,
+    "Noel (He Is Born)": 7,
     "You Make It Feel Like Christmas": 9,
     "Christmas Can can": 8,
     "Uptown Funk": 8,
@@ -587,7 +587,10 @@
       "Cold Heart (PNAU Remix)": 1,
       "It's Beginning To Look a Lot Like Christmas": 1,
       "You Make It Feel Like Christmas": 1,
-      "Magic": 1
+      "Magic": 1,
+      "What Christmas Means to Me": 1,
+      "Noel (He Is Born)": 1,
+      "Sounding Joy": 1
      },
      "totalRequests": 17
     }
