@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T00:18:03Z",
+ "updated": "2026-12-06T00:28:13Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -47,19 +47,19 @@
     "KPOP Demon Hunters": 21,
     "Feliz Navidad": 12,
     "All I Want for Christmas Is You": 17,
-    "PSA_Santa": 94,
+    "PSA_Santa": 95,
     "Little Drummer Boy": 11,
     "Santa Shark": 14,
     "Best of Frozen v2": 12,
     "disney mashup": 10,
     "You're Welcome": 12,
-    "The Polar Express": 18,
+    "The Polar Express": 19,
     "Hot Chocolate": 23,
     "Encanto Compilation": 10,
     "Dance Mode": 20,
     "Pirates": 12,
-    "Rudolph The Red-Nosed Reindeer": 10,
-    "Sleigh Ride": 7,
+    "Rudolph The Red-Nosed Reindeer": 11,
+    "Sleigh Ride": 8,
     "Shake The Snow Globe": 9,
     "Taylor Swift Compilation": 7,
     "The Greatest Show": 10,
@@ -75,7 +75,7 @@
     "Kid On Christmas (Innovative Version)": 10,
     "The Christmas Song": 10,
     "It's Beginning To Look a Lot Like Christmas": 8,
-    "Light Of Christmas": 8,
+    "Light Of Christmas": 9,
     "Noel (He Is Born)": 7,
     "You Make It Feel Like Christmas": 9,
     "Christmas Can can": 8,
@@ -565,10 +565,10 @@
      },
      "plays": {
       "Encanto Compilation": 1,
-      "PSA_Santa": 12,
+      "PSA_Santa": 13,
       "How Far I'll Go from Moana": 1,
       "Hot Chocolate": 3,
-      "The Polar Express": 2,
+      "The Polar Express": 3,
       "Dance Mode": 1,
       "KPOP Demon Hunters": 1,
       "Christmas Eve Sarajevo": 1,
@@ -578,7 +578,7 @@
       "in_summer": 1,
       "show_yourself": 1,
       "Little Drummer Boy": 3,
-      "Rudolph The Red-Nosed Reindeer": 1,
+      "Rudolph The Red-Nosed Reindeer": 2,
       "Best of Frozen v2": 1,
       "Step Into Christmas": 1,
       "Merry Christmas": 1,
@@ -590,7 +590,9 @@
       "Magic": 1,
       "What Christmas Means to Me": 1,
       "Noel (He Is Born)": 1,
-      "Sounding Joy": 1
+      "Sounding Joy": 1,
+      "Sleigh Ride": 1,
+      "Light Of Christmas": 1
      },
      "totalRequests": 17
     }
