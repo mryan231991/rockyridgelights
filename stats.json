@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T00:38:23Z",
+ "updated": "2026-12-06T00:48:33Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -45,7 +45,7 @@
    "plays": {
     "How Far I'll Go from Moana": 11,
     "KPOP Demon Hunters": 21,
-    "Feliz Navidad": 12,
+    "Feliz Navidad": 13,
     "All I Want for Christmas Is You": 17,
     "PSA_Santa": 96,
     "Little Drummer Boy": 11,
@@ -72,8 +72,8 @@
     "Candy Cane Lane": 11,
     "Step Into Christmas": 11,
     "Sounding Joy": 8,
-    "Kid On Christmas (Innovative Version)": 10,
-    "The Christmas Song": 10,
+    "Kid On Christmas (Innovative Version)": 11,
+    "The Christmas Song": 11,
     "It's Beginning To Look a Lot Like Christmas": 8,
     "Light Of Christmas": 9,
     "Noel (He Is Born)": 7,
@@ -88,7 +88,7 @@
     "Danger Zone": 8,
     "Lets Groove": 5,
     "Believer": 4,
-    "Christmas Eve Sarajevo": 8,
+    "Christmas Eve Sarajevo": 9,
     "Best of Michael Jackson": 6,
     "Gangnam Style": 8,
     "Fireflies": 6,
@@ -571,8 +571,8 @@
       "The Polar Express": 3,
       "Dance Mode": 1,
       "KPOP Demon Hunters": 1,
-      "Christmas Eve Sarajevo": 1,
-      "Feliz Navidad": 3,
+      "Christmas Eve Sarajevo": 2,
+      "Feliz Navidad": 4,
       "All I Want for Christmas Is You": 2,
       "Candy Cane Lane": 2,
       "in_summer": 1,
@@ -594,7 +594,9 @@
       "Sleigh Ride": 1,
       "Light Of Christmas": 1,
       "Shake The Snow Globe": 1,
-      "December": 1
+      "December": 1,
+      "Kid On Christmas (Innovative Version)": 1,
+      "The Christmas Song": 1
      },
      "totalRequests": 17
     }
