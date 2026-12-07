@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T22:56:44Z",
+ "updated": "2026-12-07T23:06:56Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -67,10 +67,10 @@
     "The Greatest Show": 12,
     "9 to 5": 9,
     "Magic": 11,
-    "Dont stop the santa man": 14,
+    "Dont stop the santa man": 15,
     "What Christmas Means to Me": 9,
     "Merry Christmas": 10,
-    "December": 9,
+    "December": 10,
     "Candy Cane Lane": 11,
     "Step Into Christmas": 11,
     "Sounding Joy": 8,
@@ -630,7 +630,9 @@
       "You're Welcome": 1,
       "Hot Chocolate": 1,
       "Best of Frozen v2": 2,
-      "Pirates": 1
+      "Pirates": 1,
+      "December": 1,
+      "Dont stop the santa man": 1
      },
      "totalRequests": 0
     }
