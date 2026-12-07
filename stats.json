@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T22:16:01Z",
+ "updated": "2026-12-07T22:26:12Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -57,7 +57,7 @@
     "You're Welcome": 12,
     "The Polar Express": 20,
     "Hot Chocolate": 24,
-    "Encanto Compilation": 10,
+    "Encanto Compilation": 11,
     "Dance Mode": 21,
     "Pirates": 12,
     "Rudolph The Red-Nosed Reindeer": 11,
@@ -625,7 +625,8 @@
       "How Far I'll Go from Moana": 1,
       "Dance Mode": 1,
       "disney mashup": 1,
-      "KPOP Demon Hunters": 1
+      "KPOP Demon Hunters": 1,
+      "Encanto Compilation": 1
      },
      "totalRequests": 0
     }
