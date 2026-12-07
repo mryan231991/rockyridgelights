@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T23:06:56Z",
+ "updated": "2026-12-07T23:17:06Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -18,7 +18,7 @@
     "The Polar Express": 2,
     "let_it_go": 2,
     "Hot Chocolate": 3,
-    "Dont stop the santa man": 3,
+    "Dont stop the santa man": 4,
     "Best of Star Wars Medley": 1,
     "Danger Zone": 2,
     "do_you_want_to_build_a_snowman": 3,
@@ -49,7 +49,7 @@
     "KPOP Demon Hunters": 23,
     "Feliz Navidad": 13,
     "All I Want for Christmas Is You": 17,
-    "PSA_Santa": 105,
+    "PSA_Santa": 106,
     "Little Drummer Boy": 11,
     "Santa Shark": 15,
     "Best of Frozen v2": 14,
@@ -67,9 +67,9 @@
     "The Greatest Show": 12,
     "9 to 5": 9,
     "Magic": 11,
-    "Dont stop the santa man": 15,
+    "Dont stop the santa man": 16,
     "What Christmas Means to Me": 9,
-    "Merry Christmas": 10,
+    "Merry Christmas": 11,
     "December": 10,
     "Candy Cane Lane": 11,
     "Step Into Christmas": 11,
@@ -79,7 +79,7 @@
     "It's Beginning To Look a Lot Like Christmas": 8,
     "Light Of Christmas": 9,
     "Noel (He Is Born)": 7,
-    "You Make It Feel Like Christmas": 9,
+    "You Make It Feel Like Christmas": 10,
     "Christmas Can can": 8,
     "Uptown Funk": 8,
     "Don't Start Now": 7,
@@ -103,7 +103,7 @@
     "in_summer": 1,
     "show_yourself": 1
    },
-   "totalRequests": 104,
+   "totalRequests": 105,
    "nights": {
     "2026-11-28": {
      "requests": {
@@ -617,11 +617,13 @@
      "totalRequests": 24
     },
     "2026-12-07": {
-     "requests": {},
+     "requests": {
+      "Dont stop the santa man": 1
+     },
      "plays": {
       "Santa Shark": 1,
       "The Polar Express": 1,
-      "PSA_Santa": 3,
+      "PSA_Santa": 4,
       "How Far I'll Go from Moana": 1,
       "Dance Mode": 1,
       "disney mashup": 1,
@@ -632,9 +634,11 @@
       "Best of Frozen v2": 2,
       "Pirates": 1,
       "December": 1,
-      "Dont stop the santa man": 1
+      "Dont stop the santa man": 2,
+      "You Make It Feel Like Christmas": 1,
+      "Merry Christmas": 1
      },
-     "totalRequests": 0
+     "totalRequests": 1
     }
    }
   }
