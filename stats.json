@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T22:46:33Z",
+ "updated": "2026-12-07T22:56:44Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -52,7 +52,7 @@
     "PSA_Santa": 105,
     "Little Drummer Boy": 11,
     "Santa Shark": 15,
-    "Best of Frozen v2": 13,
+    "Best of Frozen v2": 14,
     "disney mashup": 12,
     "You're Welcome": 13,
     "The Polar Express": 20,
@@ -629,7 +629,7 @@
       "Encanto Compilation": 1,
       "You're Welcome": 1,
       "Hot Chocolate": 1,
-      "Best of Frozen v2": 1,
+      "Best of Frozen v2": 2,
       "Pirates": 1
      },
      "totalRequests": 0
