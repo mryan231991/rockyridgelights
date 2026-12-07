@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T23:27:17Z",
+ "updated": "2026-12-07T23:37:29Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -20,7 +20,7 @@
     "Hot Chocolate": 3,
     "Dont stop the santa man": 4,
     "Best of Star Wars Medley": 1,
-    "Danger Zone": 2,
+    "Danger Zone": 3,
     "do_you_want_to_build_a_snowman": 3,
     "some_things_never_change": 3,
     "Gangnam Style": 3,
@@ -50,18 +50,18 @@
     "KPOP Demon Hunters": 23,
     "Feliz Navidad": 13,
     "All I Want for Christmas Is You": 17,
-    "PSA_Santa": 107,
+    "PSA_Santa": 108,
     "Little Drummer Boy": 11,
     "Santa Shark": 15,
     "Best of Frozen v2": 14,
     "disney mashup": 12,
     "You're Welcome": 14,
     "The Polar Express": 20,
-    "Hot Chocolate": 25,
+    "Hot Chocolate": 26,
     "Encanto Compilation": 11,
     "Dance Mode": 22,
     "Pirates": 13,
-    "Rudolph The Red-Nosed Reindeer": 11,
+    "Rudolph The Red-Nosed Reindeer": 12,
     "Sleigh Ride": 9,
     "Shake The Snow Globe": 10,
     "Taylor Swift Compilation": 7,
@@ -88,7 +88,7 @@
     "John William Mashup": 5,
     "Best of Wicked Part 1 Medley - Final": 6,
     "Queen Mashup": 7,
-    "Danger Zone": 8,
+    "Danger Zone": 9,
     "Lets Groove": 5,
     "Believer": 4,
     "Christmas Eve Sarajevo": 9,
@@ -104,7 +104,7 @@
     "in_summer": 1,
     "show_yourself": 1
    },
-   "totalRequests": 109,
+   "totalRequests": 110,
    "nights": {
     "2026-11-28": {
      "requests": {
@@ -623,19 +623,20 @@
       "Dance Mode": 1,
       "You're Welcome": 1,
       "some_things_never_change": 1,
-      "Kid On Christmas (Innovative Version)": 1
+      "Kid On Christmas (Innovative Version)": 1,
+      "Danger Zone": 1
      },
      "plays": {
       "Santa Shark": 1,
       "The Polar Express": 1,
-      "PSA_Santa": 5,
+      "PSA_Santa": 6,
       "How Far I'll Go from Moana": 1,
       "Dance Mode": 2,
       "disney mashup": 1,
       "KPOP Demon Hunters": 1,
       "Encanto Compilation": 1,
       "You're Welcome": 2,
-      "Hot Chocolate": 1,
+      "Hot Chocolate": 2,
       "Best of Frozen v2": 2,
       "Pirates": 1,
       "December": 1,
@@ -643,9 +644,11 @@
       "You Make It Feel Like Christmas": 1,
       "Merry Christmas": 1,
       "some_things_never_change": 1,
-      "Kid On Christmas (Innovative Version)": 1
+      "Kid On Christmas (Innovative Version)": 1,
+      "Danger Zone": 1,
+      "Rudolph The Red-Nosed Reindeer": 1
      },
-     "totalRequests": 5
+     "totalRequests": 6
     }
    }
   }
