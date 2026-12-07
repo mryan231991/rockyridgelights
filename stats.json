@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T23:37:29Z",
+ "updated": "2026-12-07T23:47:40Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -73,10 +73,10 @@
     "Merry Christmas": 11,
     "December": 10,
     "Candy Cane Lane": 11,
-    "Step Into Christmas": 11,
+    "Step Into Christmas": 12,
     "Sounding Joy": 8,
-    "Kid On Christmas (Innovative Version)": 12,
-    "The Christmas Song": 11,
+    "Kid On Christmas (Innovative Version)": 13,
+    "The Christmas Song": 12,
     "It's Beginning To Look a Lot Like Christmas": 8,
     "Light Of Christmas": 9,
     "Noel (He Is Born)": 7,
@@ -644,9 +644,11 @@
       "You Make It Feel Like Christmas": 1,
       "Merry Christmas": 1,
       "some_things_never_change": 1,
-      "Kid On Christmas (Innovative Version)": 1,
+      "Kid On Christmas (Innovative Version)": 2,
       "Danger Zone": 1,
-      "Rudolph The Red-Nosed Reindeer": 1
+      "Rudolph The Red-Nosed Reindeer": 1,
+      "The Christmas Song": 1,
+      "Step Into Christmas": 1
      },
      "totalRequests": 6
     }
