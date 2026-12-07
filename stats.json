@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-07T23:47:40Z",
+ "updated": "2026-12-07T23:57:51Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
     "Feliz Navidad": 5,
     "All I Want for Christmas Is You": 8,
     "Taylor Swift Compilation": 1,
-    "Dance Mode": 13,
+    "Dance Mode": 14,
     "disney mashup": 3,
     "The Greatest Show": 6,
     "You're Welcome": 2,
-    "Best of Frozen v2": 2,
+    "Best of Frozen v2": 3,
     "9 to 5": 5,
     "Santa Shark": 6,
     "Little Drummer Boy": 3,
@@ -53,13 +53,13 @@
     "PSA_Santa": 108,
     "Little Drummer Boy": 11,
     "Santa Shark": 15,
-    "Best of Frozen v2": 14,
+    "Best of Frozen v2": 15,
     "disney mashup": 12,
     "You're Welcome": 14,
     "The Polar Express": 20,
     "Hot Chocolate": 26,
     "Encanto Compilation": 11,
-    "Dance Mode": 22,
+    "Dance Mode": 23,
     "Pirates": 13,
     "Rudolph The Red-Nosed Reindeer": 12,
     "Sleigh Ride": 9,
@@ -67,7 +67,7 @@
     "Taylor Swift Compilation": 7,
     "The Greatest Show": 12,
     "9 to 5": 9,
-    "Magic": 11,
+    "Magic": 12,
     "Dont stop the santa man": 16,
     "What Christmas Means to Me": 9,
     "Merry Christmas": 11,
@@ -104,7 +104,7 @@
     "in_summer": 1,
     "show_yourself": 1
    },
-   "totalRequests": 110,
+   "totalRequests": 112,
    "nights": {
     "2026-11-28": {
      "requests": {
@@ -620,24 +620,25 @@
     "2026-12-07": {
      "requests": {
       "Dont stop the santa man": 1,
-      "Dance Mode": 1,
+      "Dance Mode": 2,
       "You're Welcome": 1,
       "some_things_never_change": 1,
       "Kid On Christmas (Innovative Version)": 1,
-      "Danger Zone": 1
+      "Danger Zone": 1,
+      "Best of Frozen v2": 1
      },
      "plays": {
       "Santa Shark": 1,
       "The Polar Express": 1,
       "PSA_Santa": 6,
       "How Far I'll Go from Moana": 1,
-      "Dance Mode": 2,
+      "Dance Mode": 3,
       "disney mashup": 1,
       "KPOP Demon Hunters": 1,
       "Encanto Compilation": 1,
       "You're Welcome": 2,
       "Hot Chocolate": 2,
-      "Best of Frozen v2": 2,
+      "Best of Frozen v2": 3,
       "Pirates": 1,
       "December": 1,
       "Dont stop the santa man": 2,
@@ -648,9 +649,10 @@
       "Danger Zone": 1,
       "Rudolph The Red-Nosed Reindeer": 1,
       "The Christmas Song": 1,
-      "Step Into Christmas": 1
+      "Step Into Christmas": 1,
+      "Magic": 1
      },
-     "totalRequests": 6
+     "totalRequests": 8
     }
    }
   }
