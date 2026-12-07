@@ -1,15 +1,15 @@
 {
- "updated": "2026-12-07T23:17:06Z",
+ "updated": "2026-12-07T23:27:17Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
     "Feliz Navidad": 5,
     "All I Want for Christmas Is You": 8,
     "Taylor Swift Compilation": 1,
-    "Dance Mode": 12,
+    "Dance Mode": 13,
     "disney mashup": 3,
     "The Greatest Show": 6,
-    "You're Welcome": 1,
+    "You're Welcome": 2,
     "Best of Frozen v2": 2,
     "9 to 5": 5,
     "Santa Shark": 6,
@@ -22,7 +22,7 @@
     "Best of Star Wars Medley": 1,
     "Danger Zone": 2,
     "do_you_want_to_build_a_snowman": 3,
-    "some_things_never_change": 2,
+    "some_things_never_change": 3,
     "Gangnam Style": 3,
     "John William Mashup": 1,
     "Pirates": 2,
@@ -42,23 +42,24 @@
     "Rudolph The Red-Nosed Reindeer": 1,
     "Cold Heart (PNAU Remix)": 2,
     "Best of Wicked Part 1 Medley - Final": 1,
-    "Fireflies": 1
+    "Fireflies": 1,
+    "Kid On Christmas (Innovative Version)": 1
    },
    "plays": {
     "How Far I'll Go from Moana": 12,
     "KPOP Demon Hunters": 23,
     "Feliz Navidad": 13,
     "All I Want for Christmas Is You": 17,
-    "PSA_Santa": 106,
+    "PSA_Santa": 107,
     "Little Drummer Boy": 11,
     "Santa Shark": 15,
     "Best of Frozen v2": 14,
     "disney mashup": 12,
-    "You're Welcome": 13,
+    "You're Welcome": 14,
     "The Polar Express": 20,
     "Hot Chocolate": 25,
     "Encanto Compilation": 11,
-    "Dance Mode": 21,
+    "Dance Mode": 22,
     "Pirates": 13,
     "Rudolph The Red-Nosed Reindeer": 11,
     "Sleigh Ride": 9,
@@ -74,7 +75,7 @@
     "Candy Cane Lane": 11,
     "Step Into Christmas": 11,
     "Sounding Joy": 8,
-    "Kid On Christmas (Innovative Version)": 11,
+    "Kid On Christmas (Innovative Version)": 12,
     "The Christmas Song": 11,
     "It's Beginning To Look a Lot Like Christmas": 8,
     "Light Of Christmas": 9,
@@ -98,12 +99,12 @@
     "Best of Star Wars Medley": 6,
     "Cold Heart (PNAU Remix)": 7,
     "do_you_want_to_build_a_snowman": 2,
-    "some_things_never_change": 2,
+    "some_things_never_change": 3,
     "when_i_am_older": 1,
     "in_summer": 1,
     "show_yourself": 1
    },
-   "totalRequests": 105,
+   "totalRequests": 109,
    "nights": {
     "2026-11-28": {
      "requests": {
@@ -618,27 +619,33 @@
     },
     "2026-12-07": {
      "requests": {
-      "Dont stop the santa man": 1
+      "Dont stop the santa man": 1,
+      "Dance Mode": 1,
+      "You're Welcome": 1,
+      "some_things_never_change": 1,
+      "Kid On Christmas (Innovative Version)": 1
      },
      "plays": {
       "Santa Shark": 1,
       "The Polar Express": 1,
-      "PSA_Santa": 4,
+      "PSA_Santa": 5,
       "How Far I'll Go from Moana": 1,
-      "Dance Mode": 1,
+      "Dance Mode": 2,
       "disney mashup": 1,
       "KPOP Demon Hunters": 1,
       "Encanto Compilation": 1,
-      "You're Welcome": 1,
+      "You're Welcome": 2,
       "Hot Chocolate": 1,
       "Best of Frozen v2": 2,
       "Pirates": 1,
       "December": 1,
       "Dont stop the santa man": 2,
       "You Make It Feel Like Christmas": 1,
-      "Merry Christmas": 1
+      "Merry Christmas": 1,
+      "some_things_never_change": 1,
+      "Kid On Christmas (Innovative Version)": 1
      },
-     "totalRequests": 1
+     "totalRequests": 5
     }
    }
   }
