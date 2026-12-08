@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-08T00:48:44Z",
+ "updated": "2026-12-08T00:58:54Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
     "Feliz Navidad": 6,
     "All I Want for Christmas Is You": 9,
     "Taylor Swift Compilation": 1,
-    "Dance Mode": 14,
+    "Dance Mode": 15,
     "disney mashup": 4,
     "The Greatest Show": 6,
     "You're Welcome": 2,
@@ -16,7 +16,7 @@
     "Little Drummer Boy": 3,
     "Best of Michael Jackson": 2,
     "The Polar Express": 2,
-    "let_it_go": 2,
+    "let_it_go": 3,
     "Hot Chocolate": 3,
     "Dont stop the santa man": 4,
     "Best of Star Wars Medley": 1,
@@ -50,7 +50,7 @@
     "KPOP Demon Hunters": 24,
     "Feliz Navidad": 14,
     "All I Want for Christmas Is You": 18,
-    "PSA_Santa": 110,
+    "PSA_Santa": 111,
     "Little Drummer Boy": 12,
     "Santa Shark": 15,
     "Best of Frozen v2": 15,
@@ -59,11 +59,11 @@
     "The Polar Express": 21,
     "Hot Chocolate": 26,
     "Encanto Compilation": 11,
-    "Dance Mode": 23,
+    "Dance Mode": 24,
     "Pirates": 13,
     "Rudolph The Red-Nosed Reindeer": 12,
     "Sleigh Ride": 9,
-    "Shake The Snow Globe": 10,
+    "Shake The Snow Globe": 11,
     "Taylor Swift Compilation": 7,
     "The Greatest Show": 12,
     "9 to 5": 10,
@@ -74,7 +74,7 @@
     "December": 10,
     "Candy Cane Lane": 12,
     "Step Into Christmas": 12,
-    "Sounding Joy": 8,
+    "Sounding Joy": 9,
     "Kid On Christmas (Innovative Version)": 13,
     "The Christmas Song": 12,
     "It's Beginning To Look a Lot Like Christmas": 8,
@@ -95,7 +95,7 @@
     "Best of Michael Jackson": 7,
     "Gangnam Style": 9,
     "Fireflies": 8,
-    "let_it_go": 2,
+    "let_it_go": 3,
     "Best of Star Wars Medley": 6,
     "Cold Heart (PNAU Remix)": 7,
     "do_you_want_to_build_a_snowman": 2,
@@ -104,7 +104,7 @@
     "in_summer": 1,
     "show_yourself": 1
    },
-   "totalRequests": 117,
+   "totalRequests": 119,
    "nights": {
     "2026-11-28": {
      "requests": {
@@ -620,7 +620,7 @@
     "2026-12-07": {
      "requests": {
       "Dont stop the santa man": 1,
-      "Dance Mode": 2,
+      "Dance Mode": 3,
       "You're Welcome": 1,
       "some_things_never_change": 1,
       "Kid On Christmas (Innovative Version)": 1,
@@ -630,14 +630,15 @@
       "9 to 5": 1,
       "All I Want for Christmas Is You": 1,
       "disney mashup": 1,
-      "Feliz Navidad": 1
+      "Feliz Navidad": 1,
+      "let_it_go": 1
      },
      "plays": {
       "Santa Shark": 1,
       "The Polar Express": 2,
-      "PSA_Santa": 8,
+      "PSA_Santa": 9,
       "How Far I'll Go from Moana": 1,
-      "Dance Mode": 3,
+      "Dance Mode": 4,
       "disney mashup": 2,
       "KPOP Demon Hunters": 2,
       "Encanto Compilation": 1,
@@ -663,9 +664,12 @@
       "Light Of Christmas": 1,
       "9 to 5": 1,
       "All I Want for Christmas Is You": 1,
-      "Feliz Navidad": 1
+      "Feliz Navidad": 1,
+      "let_it_go": 1,
+      "Sounding Joy": 1,
+      "Shake The Snow Globe": 1
      },
-     "totalRequests": 13
+     "totalRequests": 15
     }
    }
   }
