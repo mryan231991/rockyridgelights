@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T01:59:58Z",
+ "updated": "2026-12-08T22:05:22Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -46,7 +46,7 @@
     "Kid On Christmas (Innovative Version)": 1
    },
    "plays": {
-    "How Far I'll Go from Moana": 12,
+    "How Far I'll Go from Moana": 13,
     "KPOP Demon Hunters": 24,
     "Feliz Navidad": 14,
     "All I Want for Christmas Is You": 18,
@@ -57,9 +57,9 @@
     "disney mashup": 13,
     "You're Welcome": 14,
     "The Polar Express": 21,
-    "Hot Chocolate": 26,
+    "Hot Chocolate": 27,
     "Encanto Compilation": 11,
-    "Dance Mode": 24,
+    "Dance Mode": 25,
     "Pirates": 13,
     "Rudolph The Red-Nosed Reindeer": 12,
     "Sleigh Ride": 9,
@@ -682,6 +682,15 @@
       "Taylor Swift Compilation": 1
      },
      "totalRequests": 15
+    },
+    "2026-12-08": {
+     "requests": {},
+     "plays": {
+      "How Far I'll Go from Moana": 1,
+      "Dance Mode": 1,
+      "Hot Chocolate": 1
+     },
+     "totalRequests": 0
     }
    }
   }
