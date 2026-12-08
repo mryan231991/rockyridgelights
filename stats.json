@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T01:09:07Z",
+ "updated": "2026-12-08T01:19:18Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -82,15 +82,15 @@
     "Noel (He Is Born)": 8,
     "You Make It Feel Like Christmas": 10,
     "Christmas Can can": 8,
-    "Uptown Funk": 8,
-    "Don't Start Now": 7,
+    "Uptown Funk": 9,
+    "Don't Start Now": 8,
     "Shut Up and Dance": 10,
     "John William Mashup": 5,
     "Best of Wicked Part 1 Medley - Final": 6,
     "Queen Mashup": 7,
     "Danger Zone": 9,
     "Lets Groove": 5,
-    "Believer": 4,
+    "Believer": 5,
     "Christmas Eve Sarajevo": 9,
     "Best of Michael Jackson": 7,
     "Gangnam Style": 9,
@@ -670,7 +670,10 @@
       "Shake The Snow Globe": 1,
       "It's Beginning To Look a Lot Like Christmas": 1,
       "Best of Star Wars Medley": 1,
-      "Shut Up and Dance": 1
+      "Shut Up and Dance": 1,
+      "Don't Start Now": 1,
+      "Believer": 1,
+      "Uptown Funk": 1
      },
      "totalRequests": 15
     }
