@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T23:26:54Z",
+ "updated": "2026-12-08T23:37:04Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -48,10 +48,10 @@
    "plays": {
     "How Far I'll Go from Moana": 14,
     "KPOP Demon Hunters": 26,
-    "Feliz Navidad": 14,
+    "Feliz Navidad": 15,
     "All I Want for Christmas Is You": 18,
-    "PSA_Santa": 121,
-    "Little Drummer Boy": 12,
+    "PSA_Santa": 122,
+    "Little Drummer Boy": 13,
     "Santa Shark": 16,
     "Best of Frozen v2": 16,
     "disney mashup": 14,
@@ -693,7 +693,7 @@
       "How Far I'll Go from Moana": 2,
       "Dance Mode": 2,
       "Hot Chocolate": 2,
-      "PSA_Santa": 6,
+      "PSA_Santa": 7,
       "Pirates": 1,
       "Best of Frozen v2": 1,
       "You're Welcome": 2,
@@ -709,7 +709,9 @@
       "You Make It Feel Like Christmas": 1,
       "Christmas Can can": 1,
       "Light Of Christmas": 1,
-      "Sleigh Ride": 1
+      "Sleigh Ride": 1,
+      "Little Drummer Boy": 1,
+      "Feliz Navidad": 1
      },
      "totalRequests": 3
     }
