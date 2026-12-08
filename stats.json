@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T01:39:39Z",
+ "updated": "2026-12-08T01:49:49Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -50,7 +50,7 @@
     "KPOP Demon Hunters": 24,
     "Feliz Navidad": 14,
     "All I Want for Christmas Is You": 18,
-    "PSA_Santa": 113,
+    "PSA_Santa": 114,
     "Little Drummer Boy": 12,
     "Santa Shark": 15,
     "Best of Frozen v2": 15,
@@ -87,8 +87,8 @@
     "Shut Up and Dance": 10,
     "John William Mashup": 5,
     "Best of Wicked Part 1 Medley - Final": 7,
-    "Queen Mashup": 7,
-    "Danger Zone": 9,
+    "Queen Mashup": 8,
+    "Danger Zone": 10,
     "Lets Groove": 6,
     "Believer": 5,
     "Christmas Eve Sarajevo": 9,
@@ -636,7 +636,7 @@
      "plays": {
       "Santa Shark": 1,
       "The Polar Express": 2,
-      "PSA_Santa": 11,
+      "PSA_Santa": 12,
       "How Far I'll Go from Moana": 1,
       "Dance Mode": 4,
       "disney mashup": 2,
@@ -652,7 +652,7 @@
       "Merry Christmas": 1,
       "some_things_never_change": 1,
       "Kid On Christmas (Innovative Version)": 2,
-      "Danger Zone": 1,
+      "Danger Zone": 2,
       "Rudolph The Red-Nosed Reindeer": 1,
       "The Christmas Song": 1,
       "Step Into Christmas": 1,
@@ -677,7 +677,8 @@
       "Lets Groove": 1,
       "The Greatest Show": 1,
       "Fireflies": 1,
-      "Best of Wicked Part 1 Medley - Final": 1
+      "Best of Wicked Part 1 Medley - Final": 1,
+      "Queen Mashup": 1
      },
      "totalRequests": 15
     }
