@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T01:49:49Z",
+ "updated": "2026-12-08T01:59:58Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -50,7 +50,7 @@
     "KPOP Demon Hunters": 24,
     "Feliz Navidad": 14,
     "All I Want for Christmas Is You": 18,
-    "PSA_Santa": 114,
+    "PSA_Santa": 115,
     "Little Drummer Boy": 12,
     "Santa Shark": 15,
     "Best of Frozen v2": 15,
@@ -64,9 +64,9 @@
     "Rudolph The Red-Nosed Reindeer": 12,
     "Sleigh Ride": 9,
     "Shake The Snow Globe": 11,
-    "Taylor Swift Compilation": 7,
+    "Taylor Swift Compilation": 8,
     "The Greatest Show": 13,
-    "9 to 5": 10,
+    "9 to 5": 11,
     "Magic": 12,
     "Dont stop the santa man": 16,
     "What Christmas Means to Me": 10,
@@ -636,7 +636,7 @@
      "plays": {
       "Santa Shark": 1,
       "The Polar Express": 2,
-      "PSA_Santa": 12,
+      "PSA_Santa": 13,
       "How Far I'll Go from Moana": 1,
       "Dance Mode": 4,
       "disney mashup": 2,
@@ -662,7 +662,7 @@
       "Noel (He Is Born)": 1,
       "Little Drummer Boy": 1,
       "Light Of Christmas": 1,
-      "9 to 5": 1,
+      "9 to 5": 2,
       "All I Want for Christmas Is You": 1,
       "Feliz Navidad": 1,
       "let_it_go": 1,
@@ -678,7 +678,8 @@
       "The Greatest Show": 1,
       "Fireflies": 1,
       "Best of Wicked Part 1 Medley - Final": 1,
-      "Queen Mashup": 1
+      "Queen Mashup": 1,
+      "Taylor Swift Compilation": 1
      },
      "totalRequests": 15
     }
