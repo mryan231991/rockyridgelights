@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T23:57:51Z",
+ "updated": "2026-12-08T00:08:03Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -27,7 +27,7 @@
     "John William Mashup": 1,
     "Pirates": 2,
     "Believer": 1,
-    "KPOP Demon Hunters": 5,
+    "KPOP Demon Hunters": 6,
     "Uptown Funk": 2,
     "How Far I'll Go from Moana": 2,
     "when_i_am_older": 1,
@@ -47,7 +47,7 @@
    },
    "plays": {
     "How Far I'll Go from Moana": 12,
-    "KPOP Demon Hunters": 23,
+    "KPOP Demon Hunters": 24,
     "Feliz Navidad": 13,
     "All I Want for Christmas Is You": 17,
     "PSA_Santa": 108,
@@ -104,7 +104,7 @@
     "in_summer": 1,
     "show_yourself": 1
    },
-   "totalRequests": 112,
+   "totalRequests": 113,
    "nights": {
     "2026-11-28": {
      "requests": {
@@ -625,7 +625,8 @@
       "some_things_never_change": 1,
       "Kid On Christmas (Innovative Version)": 1,
       "Danger Zone": 1,
-      "Best of Frozen v2": 1
+      "Best of Frozen v2": 1,
+      "KPOP Demon Hunters": 1
      },
      "plays": {
       "Santa Shark": 1,
@@ -634,7 +635,7 @@
       "How Far I'll Go from Moana": 1,
       "Dance Mode": 3,
       "disney mashup": 1,
-      "KPOP Demon Hunters": 1,
+      "KPOP Demon Hunters": 2,
       "Encanto Compilation": 1,
       "You're Welcome": 2,
       "Hot Chocolate": 2,
@@ -652,7 +653,7 @@
       "Step Into Christmas": 1,
       "Magic": 1
      },
-     "totalRequests": 8
+     "totalRequests": 9
     }
    }
   }
