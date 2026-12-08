@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T23:37:04Z",
+ "updated": "2026-12-08T23:47:14Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -7,7 +7,7 @@
     "All I Want for Christmas Is You": 9,
     "Taylor Swift Compilation": 1,
     "Dance Mode": 15,
-    "disney mashup": 4,
+    "disney mashup": 5,
     "The Greatest Show": 6,
     "You're Welcome": 3,
     "Best of Frozen v2": 3,
@@ -54,9 +54,9 @@
     "Little Drummer Boy": 13,
     "Santa Shark": 16,
     "Best of Frozen v2": 16,
-    "disney mashup": 14,
+    "disney mashup": 15,
     "You're Welcome": 16,
-    "The Polar Express": 22,
+    "The Polar Express": 23,
     "Hot Chocolate": 28,
     "Encanto Compilation": 12,
     "Dance Mode": 26,
@@ -72,7 +72,7 @@
     "What Christmas Means to Me": 10,
     "Merry Christmas": 11,
     "December": 10,
-    "Candy Cane Lane": 12,
+    "Candy Cane Lane": 13,
     "Step Into Christmas": 13,
     "Sounding Joy": 10,
     "Kid On Christmas (Innovative Version)": 13,
@@ -104,7 +104,7 @@
     "in_summer": 1,
     "show_yourself": 1
    },
-   "totalRequests": 122,
+   "totalRequests": 123,
    "nights": {
     "2026-11-28": {
      "requests": {
@@ -687,7 +687,8 @@
      "requests": {
       "How Far I'll Go from Moana": 1,
       "You're Welcome": 1,
-      "KPOP Demon Hunters": 1
+      "KPOP Demon Hunters": 1,
+      "disney mashup": 1
      },
      "plays": {
       "How Far I'll Go from Moana": 2,
@@ -698,10 +699,10 @@
       "Best of Frozen v2": 1,
       "You're Welcome": 2,
       "KPOP Demon Hunters": 2,
-      "The Polar Express": 1,
+      "The Polar Express": 2,
       "Encanto Compilation": 1,
       "Santa Shark": 1,
-      "disney mashup": 1,
+      "disney mashup": 2,
       "Christmas Eve Sarajevo": 1,
       "Step Into Christmas": 1,
       "Sounding Joy": 1,
@@ -711,9 +712,10 @@
       "Light Of Christmas": 1,
       "Sleigh Ride": 1,
       "Little Drummer Boy": 1,
-      "Feliz Navidad": 1
+      "Feliz Navidad": 1,
+      "Candy Cane Lane": 1
      },
-     "totalRequests": 3
+     "totalRequests": 4
     }
    }
   }
