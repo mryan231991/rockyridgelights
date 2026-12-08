@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T00:08:03Z",
+ "updated": "2026-12-08T00:18:13Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -69,17 +69,17 @@
     "9 to 5": 9,
     "Magic": 12,
     "Dont stop the santa man": 16,
-    "What Christmas Means to Me": 9,
+    "What Christmas Means to Me": 10,
     "Merry Christmas": 11,
     "December": 10,
-    "Candy Cane Lane": 11,
+    "Candy Cane Lane": 12,
     "Step Into Christmas": 12,
     "Sounding Joy": 8,
     "Kid On Christmas (Innovative Version)": 13,
     "The Christmas Song": 12,
     "It's Beginning To Look a Lot Like Christmas": 8,
     "Light Of Christmas": 9,
-    "Noel (He Is Born)": 7,
+    "Noel (He Is Born)": 8,
     "You Make It Feel Like Christmas": 10,
     "Christmas Can can": 8,
     "Uptown Funk": 8,
@@ -651,7 +651,10 @@
       "Rudolph The Red-Nosed Reindeer": 1,
       "The Christmas Song": 1,
       "Step Into Christmas": 1,
-      "Magic": 1
+      "Magic": 1,
+      "Candy Cane Lane": 1,
+      "What Christmas Means to Me": 1,
+      "Noel (He Is Born)": 1
      },
      "totalRequests": 9
     }
