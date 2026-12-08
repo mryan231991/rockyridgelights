@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T23:06:31Z",
+ "updated": "2026-12-08T23:16:43Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -50,7 +50,7 @@
     "KPOP Demon Hunters": 26,
     "Feliz Navidad": 14,
     "All I Want for Christmas Is You": 18,
-    "PSA_Santa": 119,
+    "PSA_Santa": 120,
     "Little Drummer Boy": 12,
     "Santa Shark": 16,
     "Best of Frozen v2": 16,
@@ -61,7 +61,7 @@
     "Encanto Compilation": 12,
     "Dance Mode": 26,
     "Pirates": 14,
-    "Rudolph The Red-Nosed Reindeer": 12,
+    "Rudolph The Red-Nosed Reindeer": 13,
     "Sleigh Ride": 9,
     "Shake The Snow Globe": 11,
     "Taylor Swift Compilation": 8,
@@ -74,13 +74,13 @@
     "December": 10,
     "Candy Cane Lane": 12,
     "Step Into Christmas": 13,
-    "Sounding Joy": 9,
+    "Sounding Joy": 10,
     "Kid On Christmas (Innovative Version)": 13,
     "The Christmas Song": 12,
     "It's Beginning To Look a Lot Like Christmas": 9,
     "Light Of Christmas": 10,
     "Noel (He Is Born)": 8,
-    "You Make It Feel Like Christmas": 10,
+    "You Make It Feel Like Christmas": 11,
     "Christmas Can can": 8,
     "Uptown Funk": 9,
     "Don't Start Now": 8,
@@ -693,7 +693,7 @@
       "How Far I'll Go from Moana": 2,
       "Dance Mode": 2,
       "Hot Chocolate": 1,
-      "PSA_Santa": 4,
+      "PSA_Santa": 5,
       "Pirates": 1,
       "Best of Frozen v2": 1,
       "You're Welcome": 2,
@@ -703,7 +703,10 @@
       "Santa Shark": 1,
       "disney mashup": 1,
       "Christmas Eve Sarajevo": 1,
-      "Step Into Christmas": 1
+      "Step Into Christmas": 1,
+      "Sounding Joy": 1,
+      "Rudolph The Red-Nosed Reindeer": 1,
+      "You Make It Feel Like Christmas": 1
      },
      "totalRequests": 3
     }
