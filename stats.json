@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T22:15:34Z",
+ "updated": "2026-12-08T22:25:44Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -9,7 +9,7 @@
     "Dance Mode": 15,
     "disney mashup": 4,
     "The Greatest Show": 6,
-    "You're Welcome": 2,
+    "You're Welcome": 3,
     "Best of Frozen v2": 3,
     "9 to 5": 6,
     "Santa Shark": 6,
@@ -29,7 +29,7 @@
     "Believer": 1,
     "KPOP Demon Hunters": 6,
     "Uptown Funk": 2,
-    "How Far I'll Go from Moana": 2,
+    "How Far I'll Go from Moana": 3,
     "when_i_am_older": 1,
     "Shake The Snow Globe": 1,
     "Christmas Eve Sarajevo": 2,
@@ -46,7 +46,7 @@
     "Kid On Christmas (Innovative Version)": 1
    },
    "plays": {
-    "How Far I'll Go from Moana": 13,
+    "How Far I'll Go from Moana": 14,
     "KPOP Demon Hunters": 24,
     "Feliz Navidad": 14,
     "All I Want for Christmas Is You": 18,
@@ -55,7 +55,7 @@
     "Santa Shark": 15,
     "Best of Frozen v2": 16,
     "disney mashup": 13,
-    "You're Welcome": 14,
+    "You're Welcome": 15,
     "The Polar Express": 21,
     "Hot Chocolate": 27,
     "Encanto Compilation": 11,
@@ -104,7 +104,7 @@
     "in_summer": 1,
     "show_yourself": 1
    },
-   "totalRequests": 119,
+   "totalRequests": 121,
    "nights": {
     "2026-11-28": {
      "requests": {
@@ -684,16 +684,20 @@
      "totalRequests": 15
     },
     "2026-12-08": {
-     "requests": {},
-     "plays": {
+     "requests": {
       "How Far I'll Go from Moana": 1,
+      "You're Welcome": 1
+     },
+     "plays": {
+      "How Far I'll Go from Moana": 2,
       "Dance Mode": 1,
       "Hot Chocolate": 1,
       "PSA_Santa": 1,
       "Pirates": 1,
-      "Best of Frozen v2": 1
+      "Best of Frozen v2": 1,
+      "You're Welcome": 1
      },
-     "totalRequests": 0
+     "totalRequests": 2
     }
    }
   }
