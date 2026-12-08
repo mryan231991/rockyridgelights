@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T00:18:13Z",
+ "updated": "2026-12-08T00:28:23Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -50,8 +50,8 @@
     "KPOP Demon Hunters": 24,
     "Feliz Navidad": 13,
     "All I Want for Christmas Is You": 17,
-    "PSA_Santa": 108,
-    "Little Drummer Boy": 11,
+    "PSA_Santa": 109,
+    "Little Drummer Boy": 12,
     "Santa Shark": 15,
     "Best of Frozen v2": 15,
     "disney mashup": 12,
@@ -78,7 +78,7 @@
     "Kid On Christmas (Innovative Version)": 13,
     "The Christmas Song": 12,
     "It's Beginning To Look a Lot Like Christmas": 8,
-    "Light Of Christmas": 9,
+    "Light Of Christmas": 10,
     "Noel (He Is Born)": 8,
     "You Make It Feel Like Christmas": 10,
     "Christmas Can can": 8,
@@ -631,7 +631,7 @@
      "plays": {
       "Santa Shark": 1,
       "The Polar Express": 1,
-      "PSA_Santa": 6,
+      "PSA_Santa": 7,
       "How Far I'll Go from Moana": 1,
       "Dance Mode": 3,
       "disney mashup": 1,
@@ -654,7 +654,9 @@
       "Magic": 1,
       "Candy Cane Lane": 1,
       "What Christmas Means to Me": 1,
-      "Noel (He Is Born)": 1
+      "Noel (He Is Born)": 1,
+      "Little Drummer Boy": 1,
+      "Light Of Christmas": 1
      },
      "totalRequests": 9
     }
