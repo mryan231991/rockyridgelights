@@ -1,17 +1,17 @@
 {
- "updated": "2026-12-08T00:28:23Z",
+ "updated": "2026-12-08T00:38:34Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
     "Feliz Navidad": 5,
-    "All I Want for Christmas Is You": 8,
+    "All I Want for Christmas Is You": 9,
     "Taylor Swift Compilation": 1,
     "Dance Mode": 14,
     "disney mashup": 3,
     "The Greatest Show": 6,
     "You're Welcome": 2,
     "Best of Frozen v2": 3,
-    "9 to 5": 5,
+    "9 to 5": 6,
     "Santa Shark": 6,
     "Little Drummer Boy": 3,
     "Best of Michael Jackson": 2,
@@ -49,14 +49,14 @@
     "How Far I'll Go from Moana": 12,
     "KPOP Demon Hunters": 24,
     "Feliz Navidad": 13,
-    "All I Want for Christmas Is You": 17,
+    "All I Want for Christmas Is You": 18,
     "PSA_Santa": 109,
     "Little Drummer Boy": 12,
     "Santa Shark": 15,
     "Best of Frozen v2": 15,
     "disney mashup": 12,
     "You're Welcome": 14,
-    "The Polar Express": 20,
+    "The Polar Express": 21,
     "Hot Chocolate": 26,
     "Encanto Compilation": 11,
     "Dance Mode": 23,
@@ -66,7 +66,7 @@
     "Shake The Snow Globe": 10,
     "Taylor Swift Compilation": 7,
     "The Greatest Show": 12,
-    "9 to 5": 9,
+    "9 to 5": 10,
     "Magic": 12,
     "Dont stop the santa man": 16,
     "What Christmas Means to Me": 10,
@@ -104,7 +104,7 @@
     "in_summer": 1,
     "show_yourself": 1
    },
-   "totalRequests": 113,
+   "totalRequests": 115,
    "nights": {
     "2026-11-28": {
      "requests": {
@@ -626,11 +626,13 @@
       "Kid On Christmas (Innovative Version)": 1,
       "Danger Zone": 1,
       "Best of Frozen v2": 1,
-      "KPOP Demon Hunters": 1
+      "KPOP Demon Hunters": 1,
+      "9 to 5": 1,
+      "All I Want for Christmas Is You": 1
      },
      "plays": {
       "Santa Shark": 1,
-      "The Polar Express": 1,
+      "The Polar Express": 2,
       "PSA_Santa": 7,
       "How Far I'll Go from Moana": 1,
       "Dance Mode": 3,
@@ -656,9 +658,11 @@
       "What Christmas Means to Me": 1,
       "Noel (He Is Born)": 1,
       "Little Drummer Boy": 1,
-      "Light Of Christmas": 1
+      "Light Of Christmas": 1,
+      "9 to 5": 1,
+      "All I Want for Christmas Is You": 1
      },
-     "totalRequests": 9
+     "totalRequests": 11
     }
    }
   }
