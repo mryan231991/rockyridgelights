@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T22:56:19Z",
+ "updated": "2026-12-08T23:06:31Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -59,7 +59,7 @@
     "The Polar Express": 22,
     "Hot Chocolate": 27,
     "Encanto Compilation": 12,
-    "Dance Mode": 25,
+    "Dance Mode": 26,
     "Pirates": 14,
     "Rudolph The Red-Nosed Reindeer": 12,
     "Sleigh Ride": 9,
@@ -73,7 +73,7 @@
     "Merry Christmas": 11,
     "December": 10,
     "Candy Cane Lane": 12,
-    "Step Into Christmas": 12,
+    "Step Into Christmas": 13,
     "Sounding Joy": 9,
     "Kid On Christmas (Innovative Version)": 13,
     "The Christmas Song": 12,
@@ -91,7 +91,7 @@
     "Danger Zone": 10,
     "Lets Groove": 6,
     "Believer": 5,
-    "Christmas Eve Sarajevo": 9,
+    "Christmas Eve Sarajevo": 10,
     "Best of Michael Jackson": 7,
     "Gangnam Style": 9,
     "Fireflies": 9,
@@ -691,7 +691,7 @@
      },
      "plays": {
       "How Far I'll Go from Moana": 2,
-      "Dance Mode": 1,
+      "Dance Mode": 2,
       "Hot Chocolate": 1,
       "PSA_Santa": 4,
       "Pirates": 1,
@@ -701,7 +701,9 @@
       "The Polar Express": 1,
       "Encanto Compilation": 1,
       "Santa Shark": 1,
-      "disney mashup": 1
+      "disney mashup": 1,
+      "Christmas Eve Sarajevo": 1,
+      "Step Into Christmas": 1
      },
      "totalRequests": 3
     }
