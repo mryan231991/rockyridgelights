@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T23:48:14Z",
+ "updated": "2026-12-09T23:58:24Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -49,8 +49,8 @@
     "How Far I'll Go from Moana": 17,
     "KPOP Demon Hunters": 30,
     "Feliz Navidad": 18,
-    "All I Want for Christmas Is You": 20,
-    "PSA_Santa": 138,
+    "All I Want for Christmas Is You": 21,
+    "PSA_Santa": 139,
     "Little Drummer Boy": 13,
     "Santa Shark": 18,
     "Best of Frozen v2": 17,
@@ -70,11 +70,11 @@
     "Magic": 14,
     "Dont stop the santa man": 18,
     "What Christmas Means to Me": 11,
-    "Merry Christmas": 12,
+    "Merry Christmas": 13,
     "December": 11,
     "Candy Cane Lane": 13,
     "Step Into Christmas": 14,
-    "Sounding Joy": 10,
+    "Sounding Joy": 11,
     "Kid On Christmas (Innovative Version)": 15,
     "The Christmas Song": 13,
     "It's Beginning To Look a Lot Like Christmas": 10,
@@ -761,8 +761,8 @@
      "plays": {
       "disney mashup": 1,
       "Best of Frozen v2": 1,
-      "All I Want for Christmas Is You": 1,
-      "PSA_Santa": 6,
+      "All I Want for Christmas Is You": 2,
+      "PSA_Santa": 7,
       "How Far I'll Go from Moana": 2,
       "You're Welcome": 2,
       "KPOP Demon Hunters": 1,
@@ -782,7 +782,9 @@
       "Magic": 1,
       "Kid On Christmas (Innovative Version)": 1,
       "Christmas Eve Sarajevo": 1,
-      "Feliz Navidad": 1
+      "Feliz Navidad": 1,
+      "Merry Christmas": 1,
+      "Sounding Joy": 1
      },
      "totalRequests": 8
     }
