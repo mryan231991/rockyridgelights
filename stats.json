@@ -1,22 +1,22 @@
 {
- "updated": "2026-12-09T00:28:00Z",
+ "updated": "2026-12-09T00:38:12Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
-    "Feliz Navidad": 7,
+    "Feliz Navidad": 8,
     "All I Want for Christmas Is You": 9,
-    "Taylor Swift Compilation": 1,
+    "Taylor Swift Compilation": 2,
     "Dance Mode": 16,
     "disney mashup": 5,
     "The Greatest Show": 6,
     "You're Welcome": 4,
     "Best of Frozen v2": 3,
     "9 to 5": 6,
-    "Santa Shark": 6,
+    "Santa Shark": 7,
     "Little Drummer Boy": 3,
     "Best of Michael Jackson": 2,
     "The Polar Express": 2,
-    "let_it_go": 3,
+    "let_it_go": 4,
     "Hot Chocolate": 3,
     "Dont stop the santa man": 4,
     "Best of Star Wars Medley": 1,
@@ -48,11 +48,11 @@
    "plays": {
     "How Far I'll Go from Moana": 15,
     "KPOP Demon Hunters": 27,
-    "Feliz Navidad": 16,
+    "Feliz Navidad": 17,
     "All I Want for Christmas Is You": 18,
-    "PSA_Santa": 125,
+    "PSA_Santa": 126,
     "Little Drummer Boy": 13,
-    "Santa Shark": 16,
+    "Santa Shark": 17,
     "Best of Frozen v2": 16,
     "disney mashup": 15,
     "You're Welcome": 17,
@@ -64,7 +64,7 @@
     "Rudolph The Red-Nosed Reindeer": 13,
     "Sleigh Ride": 10,
     "Shake The Snow Globe": 12,
-    "Taylor Swift Compilation": 8,
+    "Taylor Swift Compilation": 9,
     "The Greatest Show": 13,
     "9 to 5": 11,
     "Magic": 13,
@@ -95,7 +95,7 @@
     "Best of Michael Jackson": 7,
     "Gangnam Style": 9,
     "Fireflies": 9,
-    "let_it_go": 3,
+    "let_it_go": 4,
     "Best of Star Wars Medley": 7,
     "Cold Heart (PNAU Remix)": 7,
     "do_you_want_to_build_a_snowman": 2,
@@ -104,7 +104,7 @@
     "in_summer": 1,
     "show_yourself": 1
    },
-   "totalRequests": 128,
+   "totalRequests": 132,
    "nights": {
     "2026-11-28": {
      "requests": {
@@ -690,20 +690,23 @@
       "KPOP Demon Hunters": 2,
       "disney mashup": 1,
       "Dance Mode": 1,
-      "Feliz Navidad": 1
+      "Feliz Navidad": 2,
+      "let_it_go": 1,
+      "Santa Shark": 1,
+      "Taylor Swift Compilation": 1
      },
      "plays": {
       "How Far I'll Go from Moana": 3,
       "Dance Mode": 3,
       "Hot Chocolate": 2,
-      "PSA_Santa": 10,
+      "PSA_Santa": 11,
       "Pirates": 1,
       "Best of Frozen v2": 1,
       "You're Welcome": 3,
       "KPOP Demon Hunters": 3,
       "The Polar Express": 2,
       "Encanto Compilation": 1,
-      "Santa Shark": 1,
+      "Santa Shark": 2,
       "disney mashup": 2,
       "Christmas Eve Sarajevo": 1,
       "Step Into Christmas": 1,
@@ -714,7 +717,7 @@
       "Light Of Christmas": 1,
       "Sleigh Ride": 1,
       "Little Drummer Boy": 1,
-      "Feliz Navidad": 2,
+      "Feliz Navidad": 3,
       "Candy Cane Lane": 1,
       "The Christmas Song": 1,
       "Dont stop the santa man": 1,
@@ -722,9 +725,11 @@
       "Merry Christmas": 1,
       "Shake The Snow Globe": 1,
       "Kid On Christmas (Innovative Version)": 1,
-      "Magic": 1
+      "Magic": 1,
+      "let_it_go": 1,
+      "Taylor Swift Compilation": 1
      },
-     "totalRequests": 9
+     "totalRequests": 13
     }
    }
   }
