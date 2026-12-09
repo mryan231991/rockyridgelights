@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T01:29:09Z",
+ "updated": "2026-12-09T01:39:20Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -64,7 +64,7 @@
     "Rudolph The Red-Nosed Reindeer": 13,
     "Sleigh Ride": 10,
     "Shake The Snow Globe": 12,
-    "Taylor Swift Compilation": 9,
+    "Taylor Swift Compilation": 10,
     "The Greatest Show": 13,
     "9 to 5": 11,
     "Magic": 13,
@@ -94,7 +94,7 @@
     "Christmas Eve Sarajevo": 10,
     "Best of Michael Jackson": 7,
     "Gangnam Style": 9,
-    "Fireflies": 9,
+    "Fireflies": 10,
     "let_it_go": 4,
     "Best of Star Wars Medley": 7,
     "Cold Heart (PNAU Remix)": 8,
@@ -727,7 +727,7 @@
       "Kid On Christmas (Innovative Version)": 1,
       "Magic": 1,
       "let_it_go": 1,
-      "Taylor Swift Compilation": 1,
+      "Taylor Swift Compilation": 2,
       "All I Want for Christmas Is You": 1,
       "December": 1,
       "Noel (He Is Born)": 1,
@@ -737,7 +737,8 @@
       "Shut Up and Dance": 1,
       "Lets Groove": 1,
       "Danger Zone": 1,
-      "Cold Heart (PNAU Remix)": 1
+      "Cold Heart (PNAU Remix)": 1,
+      "Fireflies": 1
      },
      "totalRequests": 14
     }
