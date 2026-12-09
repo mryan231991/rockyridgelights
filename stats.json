@@ -1,15 +1,15 @@
 {
- "updated": "2026-12-09T00:17:50Z",
+ "updated": "2026-12-09T00:28:00Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
-    "Feliz Navidad": 6,
+    "Feliz Navidad": 7,
     "All I Want for Christmas Is You": 9,
     "Taylor Swift Compilation": 1,
-    "Dance Mode": 15,
+    "Dance Mode": 16,
     "disney mashup": 5,
     "The Greatest Show": 6,
-    "You're Welcome": 3,
+    "You're Welcome": 4,
     "Best of Frozen v2": 3,
     "9 to 5": 6,
     "Santa Shark": 6,
@@ -48,18 +48,18 @@
    "plays": {
     "How Far I'll Go from Moana": 15,
     "KPOP Demon Hunters": 27,
-    "Feliz Navidad": 15,
+    "Feliz Navidad": 16,
     "All I Want for Christmas Is You": 18,
-    "PSA_Santa": 124,
+    "PSA_Santa": 125,
     "Little Drummer Boy": 13,
     "Santa Shark": 16,
     "Best of Frozen v2": 16,
     "disney mashup": 15,
-    "You're Welcome": 16,
+    "You're Welcome": 17,
     "The Polar Express": 23,
     "Hot Chocolate": 28,
     "Encanto Compilation": 12,
-    "Dance Mode": 26,
+    "Dance Mode": 27,
     "Pirates": 14,
     "Rudolph The Red-Nosed Reindeer": 13,
     "Sleigh Ride": 10,
@@ -104,7 +104,7 @@
     "in_summer": 1,
     "show_yourself": 1
    },
-   "totalRequests": 125,
+   "totalRequests": 128,
    "nights": {
     "2026-11-28": {
      "requests": {
@@ -686,18 +686,20 @@
     "2026-12-08": {
      "requests": {
       "How Far I'll Go from Moana": 2,
-      "You're Welcome": 1,
+      "You're Welcome": 2,
       "KPOP Demon Hunters": 2,
-      "disney mashup": 1
+      "disney mashup": 1,
+      "Dance Mode": 1,
+      "Feliz Navidad": 1
      },
      "plays": {
       "How Far I'll Go from Moana": 3,
-      "Dance Mode": 2,
+      "Dance Mode": 3,
       "Hot Chocolate": 2,
-      "PSA_Santa": 9,
+      "PSA_Santa": 10,
       "Pirates": 1,
       "Best of Frozen v2": 1,
-      "You're Welcome": 2,
+      "You're Welcome": 3,
       "KPOP Demon Hunters": 3,
       "The Polar Express": 2,
       "Encanto Compilation": 1,
@@ -712,7 +714,7 @@
       "Light Of Christmas": 1,
       "Sleigh Ride": 1,
       "Little Drummer Boy": 1,
-      "Feliz Navidad": 1,
+      "Feliz Navidad": 2,
       "Candy Cane Lane": 1,
       "The Christmas Song": 1,
       "Dont stop the santa man": 1,
@@ -722,7 +724,7 @@
       "Kid On Christmas (Innovative Version)": 1,
       "Magic": 1
      },
-     "totalRequests": 6
+     "totalRequests": 9
     }
    }
   }
