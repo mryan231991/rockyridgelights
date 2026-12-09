@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T00:07:38Z",
+ "updated": "2026-12-09T00:17:50Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -27,7 +27,7 @@
     "John William Mashup": 1,
     "Pirates": 2,
     "Believer": 1,
-    "KPOP Demon Hunters": 7,
+    "KPOP Demon Hunters": 8,
     "Uptown Funk": 2,
     "How Far I'll Go from Moana": 4,
     "when_i_am_older": 1,
@@ -47,7 +47,7 @@
    },
    "plays": {
     "How Far I'll Go from Moana": 15,
-    "KPOP Demon Hunters": 26,
+    "KPOP Demon Hunters": 27,
     "Feliz Navidad": 15,
     "All I Want for Christmas Is You": 18,
     "PSA_Santa": 124,
@@ -67,7 +67,7 @@
     "Taylor Swift Compilation": 8,
     "The Greatest Show": 13,
     "9 to 5": 11,
-    "Magic": 12,
+    "Magic": 13,
     "Dont stop the santa man": 17,
     "What Christmas Means to Me": 11,
     "Merry Christmas": 12,
@@ -75,7 +75,7 @@
     "Candy Cane Lane": 13,
     "Step Into Christmas": 13,
     "Sounding Joy": 10,
-    "Kid On Christmas (Innovative Version)": 13,
+    "Kid On Christmas (Innovative Version)": 14,
     "The Christmas Song": 13,
     "It's Beginning To Look a Lot Like Christmas": 9,
     "Light Of Christmas": 11,
@@ -104,7 +104,7 @@
     "in_summer": 1,
     "show_yourself": 1
    },
-   "totalRequests": 124,
+   "totalRequests": 125,
    "nights": {
     "2026-11-28": {
      "requests": {
@@ -687,7 +687,7 @@
      "requests": {
       "How Far I'll Go from Moana": 2,
       "You're Welcome": 1,
-      "KPOP Demon Hunters": 1,
+      "KPOP Demon Hunters": 2,
       "disney mashup": 1
      },
      "plays": {
@@ -698,7 +698,7 @@
       "Pirates": 1,
       "Best of Frozen v2": 1,
       "You're Welcome": 2,
-      "KPOP Demon Hunters": 2,
+      "KPOP Demon Hunters": 3,
       "The Polar Express": 2,
       "Encanto Compilation": 1,
       "Santa Shark": 1,
@@ -718,9 +718,11 @@
       "Dont stop the santa man": 1,
       "What Christmas Means to Me": 1,
       "Merry Christmas": 1,
-      "Shake The Snow Globe": 1
+      "Shake The Snow Globe": 1,
+      "Kid On Christmas (Innovative Version)": 1,
+      "Magic": 1
      },
-     "totalRequests": 5
+     "totalRequests": 6
     }
    }
   }
