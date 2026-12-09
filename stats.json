@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T22:16:24Z",
+ "updated": "2026-12-09T22:26:39Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -46,16 +46,16 @@
     "Kid On Christmas (Innovative Version)": 1
    },
    "plays": {
-    "How Far I'll Go from Moana": 15,
-    "KPOP Demon Hunters": 29,
+    "How Far I'll Go from Moana": 16,
+    "KPOP Demon Hunters": 30,
     "Feliz Navidad": 17,
     "All I Want for Christmas Is You": 20,
-    "PSA_Santa": 132,
+    "PSA_Santa": 133,
     "Little Drummer Boy": 13,
     "Santa Shark": 17,
     "Best of Frozen v2": 17,
     "disney mashup": 16,
-    "You're Welcome": 17,
+    "You're Welcome": 18,
     "The Polar Express": 23,
     "Hot Chocolate": 28,
     "Encanto Compilation": 12,
@@ -754,7 +754,11 @@
      "plays": {
       "disney mashup": 1,
       "Best of Frozen v2": 1,
-      "All I Want for Christmas Is You": 1
+      "All I Want for Christmas Is You": 1,
+      "PSA_Santa": 1,
+      "How Far I'll Go from Moana": 1,
+      "You're Welcome": 1,
+      "KPOP Demon Hunters": 1
      },
      "totalRequests": 1
     }
