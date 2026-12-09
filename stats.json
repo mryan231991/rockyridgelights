@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-09T23:17:43Z",
+ "updated": "2026-12-09T23:27:54Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
     "Feliz Navidad": 8,
     "All I Want for Christmas Is You": 10,
     "Taylor Swift Compilation": 2,
-    "Dance Mode": 16,
+    "Dance Mode": 17,
     "disney mashup": 5,
     "The Greatest Show": 6,
     "You're Welcome": 4,
@@ -31,7 +31,7 @@
     "Uptown Funk": 2,
     "How Far I'll Go from Moana": 4,
     "when_i_am_older": 1,
-    "Shake The Snow Globe": 1,
+    "Shake The Snow Globe": 2,
     "Christmas Eve Sarajevo": 2,
     "Shut Up and Dance": 1,
     "Magic": 1,
@@ -59,11 +59,11 @@
     "The Polar Express": 25,
     "Hot Chocolate": 29,
     "Encanto Compilation": 13,
-    "Dance Mode": 28,
+    "Dance Mode": 29,
     "Pirates": 16,
     "Rudolph The Red-Nosed Reindeer": 13,
     "Sleigh Ride": 10,
-    "Shake The Snow Globe": 12,
+    "Shake The Snow Globe": 13,
     "Taylor Swift Compilation": 10,
     "The Greatest Show": 14,
     "9 to 5": 11,
@@ -78,7 +78,7 @@
     "Kid On Christmas (Innovative Version)": 14,
     "The Christmas Song": 13,
     "It's Beginning To Look a Lot Like Christmas": 10,
-    "Light Of Christmas": 11,
+    "Light Of Christmas": 12,
     "Noel (He Is Born)": 10,
     "You Make It Feel Like Christmas": 12,
     "Christmas Can can": 9,
@@ -104,7 +104,7 @@
     "in_summer": 1,
     "show_yourself": 1
    },
-   "totalRequests": 134,
+   "totalRequests": 136,
    "nights": {
     "2026-11-28": {
      "requests": {
@@ -749,7 +749,9 @@
     },
     "2026-12-09": {
      "requests": {
-      "All I Want for Christmas Is You": 1
+      "All I Want for Christmas Is You": 1,
+      "Dance Mode": 1,
+      "Shake The Snow Globe": 1
      },
      "plays": {
       "disney mashup": 1,
@@ -761,16 +763,18 @@
       "KPOP Demon Hunters": 1,
       "Pirates": 2,
       "Hot Chocolate": 1,
-      "Dance Mode": 1,
+      "Dance Mode": 2,
       "The Polar Express": 2,
       "Santa Shark": 1,
       "Encanto Compilation": 1,
       "Noel (He Is Born)": 1,
       "Step Into Christmas": 1,
       "You Make It Feel Like Christmas": 1,
-      "Dont stop the santa man": 1
+      "Dont stop the santa man": 1,
+      "Light Of Christmas": 1,
+      "Shake The Snow Globe": 1
      },
-     "totalRequests": 1
+     "totalRequests": 3
     }
    }
   }
