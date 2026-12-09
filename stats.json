@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T22:57:20Z",
+ "updated": "2026-12-09T23:07:32Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -50,13 +50,13 @@
     "KPOP Demon Hunters": 30,
     "Feliz Navidad": 17,
     "All I Want for Christmas Is You": 20,
-    "PSA_Santa": 135,
+    "PSA_Santa": 136,
     "Little Drummer Boy": 13,
     "Santa Shark": 18,
     "Best of Frozen v2": 17,
     "disney mashup": 16,
     "You're Welcome": 19,
-    "The Polar Express": 24,
+    "The Polar Express": 25,
     "Hot Chocolate": 29,
     "Encanto Compilation": 13,
     "Dance Mode": 28,
@@ -79,7 +79,7 @@
     "The Christmas Song": 13,
     "It's Beginning To Look a Lot Like Christmas": 10,
     "Light Of Christmas": 11,
-    "Noel (He Is Born)": 9,
+    "Noel (He Is Born)": 10,
     "You Make It Feel Like Christmas": 11,
     "Christmas Can can": 9,
     "Uptown Funk": 10,
@@ -755,16 +755,17 @@
       "disney mashup": 1,
       "Best of Frozen v2": 1,
       "All I Want for Christmas Is You": 1,
-      "PSA_Santa": 3,
+      "PSA_Santa": 4,
       "How Far I'll Go from Moana": 2,
       "You're Welcome": 2,
       "KPOP Demon Hunters": 1,
       "Pirates": 2,
       "Hot Chocolate": 1,
       "Dance Mode": 1,
-      "The Polar Express": 1,
+      "The Polar Express": 2,
       "Santa Shark": 1,
-      "Encanto Compilation": 1
+      "Encanto Compilation": 1,
+      "Noel (He Is Born)": 1
      },
      "totalRequests": 1
     }
