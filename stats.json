@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T23:57:25Z",
+ "updated": "2026-12-09T00:07:38Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -50,7 +50,7 @@
     "KPOP Demon Hunters": 26,
     "Feliz Navidad": 15,
     "All I Want for Christmas Is You": 18,
-    "PSA_Santa": 123,
+    "PSA_Santa": 124,
     "Little Drummer Boy": 13,
     "Santa Shark": 16,
     "Best of Frozen v2": 16,
@@ -63,14 +63,14 @@
     "Pirates": 14,
     "Rudolph The Red-Nosed Reindeer": 13,
     "Sleigh Ride": 10,
-    "Shake The Snow Globe": 11,
+    "Shake The Snow Globe": 12,
     "Taylor Swift Compilation": 8,
     "The Greatest Show": 13,
     "9 to 5": 11,
     "Magic": 12,
     "Dont stop the santa man": 17,
-    "What Christmas Means to Me": 10,
-    "Merry Christmas": 11,
+    "What Christmas Means to Me": 11,
+    "Merry Christmas": 12,
     "December": 10,
     "Candy Cane Lane": 13,
     "Step Into Christmas": 13,
@@ -694,7 +694,7 @@
       "How Far I'll Go from Moana": 3,
       "Dance Mode": 2,
       "Hot Chocolate": 2,
-      "PSA_Santa": 8,
+      "PSA_Santa": 9,
       "Pirates": 1,
       "Best of Frozen v2": 1,
       "You're Welcome": 2,
@@ -715,7 +715,10 @@
       "Feliz Navidad": 1,
       "Candy Cane Lane": 1,
       "The Christmas Song": 1,
-      "Dont stop the santa man": 1
+      "Dont stop the santa man": 1,
+      "What Christmas Means to Me": 1,
+      "Merry Christmas": 1,
+      "Shake The Snow Globe": 1
      },
      "totalRequests": 5
     }
