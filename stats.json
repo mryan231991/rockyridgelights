@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T01:59:41Z",
+ "updated": "2026-12-09T22:05:24Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -53,8 +53,8 @@
     "PSA_Santa": 132,
     "Little Drummer Boy": 13,
     "Santa Shark": 17,
-    "Best of Frozen v2": 16,
-    "disney mashup": 15,
+    "Best of Frozen v2": 17,
+    "disney mashup": 16,
     "You're Welcome": 17,
     "The Polar Express": 23,
     "Hot Chocolate": 28,
@@ -746,6 +746,14 @@
       "Best of Wicked Part 1 Medley - Final": 1
      },
      "totalRequests": 14
+    },
+    "2026-12-09": {
+     "requests": {},
+     "plays": {
+      "disney mashup": 1,
+      "Best of Frozen v2": 1
+     },
+     "totalRequests": 0
     }
    }
   }
