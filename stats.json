@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-09T23:38:04Z",
+ "updated": "2026-12-09T23:48:14Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
-    "Feliz Navidad": 8,
+    "Feliz Navidad": 9,
     "All I Want for Christmas Is You": 10,
     "Taylor Swift Compilation": 2,
     "Dance Mode": 17,
@@ -32,7 +32,7 @@
     "How Far I'll Go from Moana": 4,
     "when_i_am_older": 1,
     "Shake The Snow Globe": 2,
-    "Christmas Eve Sarajevo": 2,
+    "Christmas Eve Sarajevo": 3,
     "Shut Up and Dance": 1,
     "Magic": 2,
     "Candy Cane Lane": 2,
@@ -48,15 +48,15 @@
    "plays": {
     "How Far I'll Go from Moana": 17,
     "KPOP Demon Hunters": 30,
-    "Feliz Navidad": 17,
+    "Feliz Navidad": 18,
     "All I Want for Christmas Is You": 20,
-    "PSA_Santa": 137,
+    "PSA_Santa": 138,
     "Little Drummer Boy": 13,
     "Santa Shark": 18,
     "Best of Frozen v2": 17,
     "disney mashup": 16,
     "You're Welcome": 19,
-    "The Polar Express": 25,
+    "The Polar Express": 26,
     "Hot Chocolate": 29,
     "Encanto Compilation": 13,
     "Dance Mode": 29,
@@ -91,7 +91,7 @@
     "Danger Zone": 11,
     "Lets Groove": 7,
     "Believer": 6,
-    "Christmas Eve Sarajevo": 10,
+    "Christmas Eve Sarajevo": 11,
     "Best of Michael Jackson": 8,
     "Gangnam Style": 9,
     "Fireflies": 10,
@@ -104,7 +104,7 @@
     "in_summer": 1,
     "show_yourself": 1
    },
-   "totalRequests": 139,
+   "totalRequests": 141,
    "nights": {
     "2026-11-28": {
      "requests": {
@@ -754,20 +754,22 @@
       "Shake The Snow Globe": 1,
       "The Greatest Show": 1,
       "Magic": 1,
-      "Kid On Christmas (Innovative Version)": 1
+      "Kid On Christmas (Innovative Version)": 1,
+      "Christmas Eve Sarajevo": 1,
+      "Feliz Navidad": 1
      },
      "plays": {
       "disney mashup": 1,
       "Best of Frozen v2": 1,
       "All I Want for Christmas Is You": 1,
-      "PSA_Santa": 5,
+      "PSA_Santa": 6,
       "How Far I'll Go from Moana": 2,
       "You're Welcome": 2,
       "KPOP Demon Hunters": 1,
       "Pirates": 2,
       "Hot Chocolate": 1,
       "Dance Mode": 2,
-      "The Polar Express": 2,
+      "The Polar Express": 3,
       "Santa Shark": 1,
       "Encanto Compilation": 1,
       "Noel (He Is Born)": 1,
@@ -778,9 +780,11 @@
       "Shake The Snow Globe": 1,
       "The Greatest Show": 1,
       "Magic": 1,
-      "Kid On Christmas (Innovative Version)": 1
+      "Kid On Christmas (Innovative Version)": 1,
+      "Christmas Eve Sarajevo": 1,
+      "Feliz Navidad": 1
      },
-     "totalRequests": 6
+     "totalRequests": 8
     }
    }
   }
