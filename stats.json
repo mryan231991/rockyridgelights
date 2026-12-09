@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T22:36:53Z",
+ "updated": "2026-12-09T22:47:08Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -52,13 +52,13 @@
     "All I Want for Christmas Is You": 20,
     "PSA_Santa": 134,
     "Little Drummer Boy": 13,
-    "Santa Shark": 17,
+    "Santa Shark": 18,
     "Best of Frozen v2": 17,
     "disney mashup": 16,
     "You're Welcome": 18,
-    "The Polar Express": 23,
+    "The Polar Express": 24,
     "Hot Chocolate": 29,
-    "Encanto Compilation": 12,
+    "Encanto Compilation": 13,
     "Dance Mode": 28,
     "Pirates": 15,
     "Rudolph The Red-Nosed Reindeer": 13,
@@ -761,7 +761,10 @@
       "KPOP Demon Hunters": 1,
       "Pirates": 1,
       "Hot Chocolate": 1,
-      "Dance Mode": 1
+      "Dance Mode": 1,
+      "The Polar Express": 1,
+      "Santa Shark": 1,
+      "Encanto Compilation": 1
      },
      "totalRequests": 1
     }
