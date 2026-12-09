@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T23:07:32Z",
+ "updated": "2026-12-09T23:17:43Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -68,19 +68,19 @@
     "The Greatest Show": 14,
     "9 to 5": 11,
     "Magic": 13,
-    "Dont stop the santa man": 17,
+    "Dont stop the santa man": 18,
     "What Christmas Means to Me": 11,
     "Merry Christmas": 12,
     "December": 11,
     "Candy Cane Lane": 13,
-    "Step Into Christmas": 13,
+    "Step Into Christmas": 14,
     "Sounding Joy": 10,
     "Kid On Christmas (Innovative Version)": 14,
     "The Christmas Song": 13,
     "It's Beginning To Look a Lot Like Christmas": 10,
     "Light Of Christmas": 11,
     "Noel (He Is Born)": 10,
-    "You Make It Feel Like Christmas": 11,
+    "You Make It Feel Like Christmas": 12,
     "Christmas Can can": 9,
     "Uptown Funk": 10,
     "Don't Start Now": 9,
@@ -765,7 +765,10 @@
       "The Polar Express": 2,
       "Santa Shark": 1,
       "Encanto Compilation": 1,
-      "Noel (He Is Born)": 1
+      "Noel (He Is Born)": 1,
+      "Step Into Christmas": 1,
+      "You Make It Feel Like Christmas": 1,
+      "Dont stop the santa man": 1
      },
      "totalRequests": 1
     }
