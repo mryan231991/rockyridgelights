@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T22:15:47Z",
+ "updated": "2026-12-10T22:26:03Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -43,7 +43,8 @@
     "Cold Heart (PNAU Remix)": 2,
     "Best of Wicked Part 1 Medley - Final": 1,
     "Fireflies": 1,
-    "Kid On Christmas (Innovative Version)": 2
+    "Kid On Christmas (Innovative Version)": 2,
+    "Step Into Christmas": 1
    },
    "plays": {
     "How Far I'll Go from Moana": 17,
@@ -57,7 +58,7 @@
     "disney mashup": 17,
     "You're Welcome": 19,
     "The Polar Express": 27,
-    "Hot Chocolate": 29,
+    "Hot Chocolate": 30,
     "Encanto Compilation": 14,
     "Dance Mode": 31,
     "Pirates": 16,
@@ -73,7 +74,7 @@
     "Merry Christmas": 13,
     "December": 12,
     "Candy Cane Lane": 14,
-    "Step Into Christmas": 14,
+    "Step Into Christmas": 15,
     "Sounding Joy": 11,
     "Kid On Christmas (Innovative Version)": 16,
     "The Christmas Song": 14,
@@ -106,7 +107,7 @@
     "frozen_heart": 1,
     "into_the_unknown": 1
    },
-   "totalRequests": 150,
+   "totalRequests": 151,
    "nights": {
     "2026-11-28": {
      "requests": {
@@ -817,7 +818,9 @@
      "totalRequests": 17
     },
     "2026-12-10": {
-     "requests": {},
+     "requests": {
+      "Step Into Christmas": 1
+     },
      "plays": {
       "frozen_heart": 1,
       "do_you_want_to_build_a_snowman": 1,
@@ -828,9 +831,11 @@
       "into_the_unknown": 1,
       "show_yourself": 1,
       "Dance Mode": 1,
-      "Encanto Compilation": 1
+      "Encanto Compilation": 1,
+      "Step Into Christmas": 1,
+      "Hot Chocolate": 1
      },
-     "totalRequests": 0
+     "totalRequests": 1
     }
    }
   }
