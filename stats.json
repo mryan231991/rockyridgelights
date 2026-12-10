@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T23:37:32Z",
+ "updated": "2026-12-10T23:47:42Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -62,14 +62,14 @@
     "Encanto Compilation": 14,
     "Dance Mode": 31,
     "Pirates": 16,
-    "Rudolph The Red-Nosed Reindeer": 15,
+    "Rudolph The Red-Nosed Reindeer": 16,
     "Sleigh Ride": 10,
-    "Shake The Snow Globe": 13,
+    "Shake The Snow Globe": 14,
     "Taylor Swift Compilation": 11,
     "The Greatest Show": 17,
     "9 to 5": 12,
     "Magic": 15,
-    "Dont stop the santa man": 18,
+    "Dont stop the santa man": 19,
     "What Christmas Means to Me": 11,
     "Merry Christmas": 14,
     "December": 13,
@@ -92,7 +92,7 @@
     "Danger Zone": 12,
     "Lets Groove": 8,
     "Believer": 6,
-    "Christmas Eve Sarajevo": 11,
+    "Christmas Eve Sarajevo": 12,
     "Best of Michael Jackson": 9,
     "Gangnam Style": 10,
     "Fireflies": 11,
@@ -852,7 +852,11 @@
       "December": 1,
       "Feliz Navidad": 1,
       "Merry Christmas": 1,
-      "All I Want for Christmas Is You": 1
+      "All I Want for Christmas Is You": 1,
+      "Rudolph The Red-Nosed Reindeer": 1,
+      "Christmas Eve Sarajevo": 1,
+      "Shake The Snow Globe": 1,
+      "Dont stop the santa man": 1
      },
      "totalRequests": 5
     }
