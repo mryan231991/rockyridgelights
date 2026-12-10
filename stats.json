@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T01:30:12Z",
+ "updated": "2026-12-10T01:40:22Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -50,7 +50,7 @@
     "KPOP Demon Hunters": 31,
     "Feliz Navidad": 19,
     "All I Want for Christmas Is You": 22,
-    "PSA_Santa": 146,
+    "PSA_Santa": 147,
     "Little Drummer Boy": 14,
     "Santa Shark": 19,
     "Best of Frozen v2": 17,
@@ -64,7 +64,7 @@
     "Rudolph The Red-Nosed Reindeer": 15,
     "Sleigh Ride": 10,
     "Shake The Snow Globe": 13,
-    "Taylor Swift Compilation": 10,
+    "Taylor Swift Compilation": 11,
     "The Greatest Show": 16,
     "9 to 5": 12,
     "Magic": 15,
@@ -88,7 +88,7 @@
     "John William Mashup": 7,
     "Best of Wicked Part 1 Medley - Final": 8,
     "Queen Mashup": 10,
-    "Danger Zone": 11,
+    "Danger Zone": 12,
     "Lets Groove": 8,
     "Believer": 6,
     "Christmas Eve Sarajevo": 11,
@@ -768,7 +768,7 @@
       "disney mashup": 2,
       "Best of Frozen v2": 1,
       "All I Want for Christmas Is You": 3,
-      "PSA_Santa": 14,
+      "PSA_Santa": 15,
       "How Far I'll Go from Moana": 2,
       "You're Welcome": 2,
       "KPOP Demon Hunters": 2,
@@ -804,7 +804,9 @@
       "Cold Heart (PNAU Remix)": 1,
       "Don't Start Now": 1,
       "Lets Groove": 1,
-      "Queen Mashup": 1
+      "Queen Mashup": 1,
+      "Danger Zone": 1,
+      "Taylor Swift Compilation": 1
      },
      "totalRequests": 17
     }
