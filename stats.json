@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T00:59:39Z",
+ "updated": "2026-12-10T01:09:51Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -50,7 +50,7 @@
     "KPOP Demon Hunters": 31,
     "Feliz Navidad": 19,
     "All I Want for Christmas Is You": 22,
-    "PSA_Santa": 144,
+    "PSA_Santa": 145,
     "Little Drummer Boy": 14,
     "Santa Shark": 19,
     "Best of Frozen v2": 17,
@@ -66,7 +66,7 @@
     "Shake The Snow Globe": 13,
     "Taylor Swift Compilation": 10,
     "The Greatest Show": 15,
-    "9 to 5": 11,
+    "9 to 5": 12,
     "Magic": 15,
     "Dont stop the santa man": 18,
     "What Christmas Means to Me": 11,
@@ -84,7 +84,7 @@
     "Christmas Can can": 9,
     "Uptown Funk": 10,
     "Don't Start Now": 9,
-    "Shut Up and Dance": 11,
+    "Shut Up and Dance": 12,
     "John William Mashup": 6,
     "Best of Wicked Part 1 Medley - Final": 8,
     "Queen Mashup": 9,
@@ -94,7 +94,7 @@
     "Christmas Eve Sarajevo": 11,
     "Best of Michael Jackson": 8,
     "Gangnam Style": 9,
-    "Fireflies": 10,
+    "Fireflies": 11,
     "let_it_go": 4,
     "Best of Star Wars Medley": 7,
     "Cold Heart (PNAU Remix)": 8,
@@ -768,7 +768,7 @@
       "disney mashup": 2,
       "Best of Frozen v2": 1,
       "All I Want for Christmas Is You": 3,
-      "PSA_Santa": 12,
+      "PSA_Santa": 13,
       "How Far I'll Go from Moana": 2,
       "You're Welcome": 2,
       "KPOP Demon Hunters": 2,
@@ -797,7 +797,10 @@
       "Rudolph The Red-Nosed Reindeer": 2,
       "John William Mashup": 1,
       "The Christmas Song": 1,
-      "Little Drummer Boy": 1
+      "Little Drummer Boy": 1,
+      "9 to 5": 1,
+      "Shut Up and Dance": 1,
+      "Fireflies": 1
      },
      "totalRequests": 17
     }
