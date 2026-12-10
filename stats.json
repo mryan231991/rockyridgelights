@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-10T00:29:02Z",
+ "updated": "2026-12-10T00:39:13Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
     "Feliz Navidad": 10,
-    "All I Want for Christmas Is You": 10,
+    "All I Want for Christmas Is You": 11,
     "Taylor Swift Compilation": 2,
-    "Dance Mode": 17,
+    "Dance Mode": 18,
     "disney mashup": 6,
     "The Greatest Show": 7,
     "You're Welcome": 4,
@@ -49,8 +49,8 @@
     "How Far I'll Go from Moana": 17,
     "KPOP Demon Hunters": 31,
     "Feliz Navidad": 19,
-    "All I Want for Christmas Is You": 21,
-    "PSA_Santa": 141,
+    "All I Want for Christmas Is You": 22,
+    "PSA_Santa": 142,
     "Little Drummer Boy": 13,
     "Santa Shark": 19,
     "Best of Frozen v2": 17,
@@ -59,7 +59,7 @@
     "The Polar Express": 27,
     "Hot Chocolate": 29,
     "Encanto Compilation": 13,
-    "Dance Mode": 29,
+    "Dance Mode": 30,
     "Pirates": 16,
     "Rudolph The Red-Nosed Reindeer": 14,
     "Sleigh Ride": 10,
@@ -104,7 +104,7 @@
     "in_summer": 1,
     "show_yourself": 1
    },
-   "totalRequests": 147,
+   "totalRequests": 149,
    "nights": {
     "2026-11-28": {
      "requests": {
@@ -749,8 +749,8 @@
     },
     "2026-12-09": {
      "requests": {
-      "All I Want for Christmas Is You": 1,
-      "Dance Mode": 1,
+      "All I Want for Christmas Is You": 2,
+      "Dance Mode": 2,
       "Shake The Snow Globe": 1,
       "The Greatest Show": 1,
       "Magic": 1,
@@ -766,14 +766,14 @@
      "plays": {
       "disney mashup": 2,
       "Best of Frozen v2": 1,
-      "All I Want for Christmas Is You": 2,
-      "PSA_Santa": 9,
+      "All I Want for Christmas Is You": 3,
+      "PSA_Santa": 10,
       "How Far I'll Go from Moana": 2,
       "You're Welcome": 2,
       "KPOP Demon Hunters": 2,
       "Pirates": 2,
       "Hot Chocolate": 1,
-      "Dance Mode": 2,
+      "Dance Mode": 3,
       "The Polar Express": 4,
       "Santa Shark": 2,
       "Encanto Compilation": 1,
@@ -795,7 +795,7 @@
       "It's Beginning To Look a Lot Like Christmas": 1,
       "Rudolph The Red-Nosed Reindeer": 1
      },
-     "totalRequests": 14
+     "totalRequests": 16
     }
    }
   }
