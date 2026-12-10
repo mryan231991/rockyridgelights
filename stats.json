@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T23:47:42Z",
+ "updated": "2026-12-10T23:57:53Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -9,19 +9,19 @@
     "Dance Mode": 18,
     "disney mashup": 6,
     "The Greatest Show": 8,
-    "You're Welcome": 4,
+    "You're Welcome": 5,
     "Best of Frozen v2": 3,
     "9 to 5": 6,
     "Santa Shark": 8,
     "Little Drummer Boy": 3,
     "Best of Michael Jackson": 2,
     "The Polar Express": 3,
-    "let_it_go": 4,
+    "let_it_go": 5,
     "Hot Chocolate": 3,
     "Dont stop the santa man": 4,
     "Best of Star Wars Medley": 1,
     "Danger Zone": 3,
-    "do_you_want_to_build_a_snowman": 3,
+    "do_you_want_to_build_a_snowman": 4,
     "some_things_never_change": 3,
     "Gangnam Style": 3,
     "John William Mashup": 2,
@@ -39,7 +39,7 @@
     "Don't Start Now": 1,
     "in_summer": 1,
     "show_yourself": 1,
-    "Rudolph The Red-Nosed Reindeer": 2,
+    "Rudolph The Red-Nosed Reindeer": 3,
     "Cold Heart (PNAU Remix)": 2,
     "Best of Wicked Part 1 Medley - Final": 1,
     "Fireflies": 1,
@@ -51,19 +51,19 @@
     "KPOP Demon Hunters": 33,
     "Feliz Navidad": 20,
     "All I Want for Christmas Is You": 23,
-    "PSA_Santa": 154,
+    "PSA_Santa": 156,
     "Little Drummer Boy": 15,
     "Santa Shark": 20,
     "Best of Frozen v2": 17,
     "disney mashup": 18,
-    "You're Welcome": 20,
+    "You're Welcome": 21,
     "The Polar Express": 28,
     "Hot Chocolate": 30,
     "Encanto Compilation": 14,
     "Dance Mode": 31,
     "Pirates": 16,
-    "Rudolph The Red-Nosed Reindeer": 16,
-    "Sleigh Ride": 10,
+    "Rudolph The Red-Nosed Reindeer": 17,
+    "Sleigh Ride": 11,
     "Shake The Snow Globe": 14,
     "Taylor Swift Compilation": 11,
     "The Greatest Show": 17,
@@ -96,10 +96,10 @@
     "Best of Michael Jackson": 9,
     "Gangnam Style": 10,
     "Fireflies": 11,
-    "let_it_go": 5,
+    "let_it_go": 6,
     "Best of Star Wars Medley": 8,
     "Cold Heart (PNAU Remix)": 9,
-    "do_you_want_to_build_a_snowman": 3,
+    "do_you_want_to_build_a_snowman": 4,
     "some_things_never_change": 4,
     "when_i_am_older": 1,
     "in_summer": 2,
@@ -107,7 +107,7 @@
     "frozen_heart": 1,
     "into_the_unknown": 1
    },
-   "totalRequests": 155,
+   "totalRequests": 159,
    "nights": {
     "2026-11-28": {
      "requests": {
@@ -823,14 +823,18 @@
       "KPOP Demon Hunters": 1,
       "How Far I'll Go from Moana": 1,
       "The Greatest Show": 1,
-      "Candy Cane Lane": 1
+      "Candy Cane Lane": 1,
+      "let_it_go": 1,
+      "Rudolph The Red-Nosed Reindeer": 1,
+      "You're Welcome": 1,
+      "do_you_want_to_build_a_snowman": 1
      },
      "plays": {
       "frozen_heart": 1,
-      "do_you_want_to_build_a_snowman": 1,
+      "do_you_want_to_build_a_snowman": 2,
       "in_summer": 1,
-      "let_it_go": 1,
-      "PSA_Santa": 6,
+      "let_it_go": 2,
+      "PSA_Santa": 8,
       "some_things_never_change": 1,
       "into_the_unknown": 1,
       "show_yourself": 1,
@@ -844,7 +848,7 @@
       "The Greatest Show": 1,
       "Candy Cane Lane": 2,
       "The Polar Express": 1,
-      "You're Welcome": 1,
+      "You're Welcome": 2,
       "disney mashup": 1,
       "Kid On Christmas (Innovative Version)": 1,
       "Little Drummer Boy": 1,
@@ -853,12 +857,13 @@
       "Feliz Navidad": 1,
       "Merry Christmas": 1,
       "All I Want for Christmas Is You": 1,
-      "Rudolph The Red-Nosed Reindeer": 1,
+      "Rudolph The Red-Nosed Reindeer": 2,
       "Christmas Eve Sarajevo": 1,
       "Shake The Snow Globe": 1,
-      "Dont stop the santa man": 1
+      "Dont stop the santa man": 1,
+      "Sleigh Ride": 1
      },
-     "totalRequests": 5
+     "totalRequests": 9
     }
    }
   }
