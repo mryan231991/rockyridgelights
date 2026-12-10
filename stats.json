@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T00:18:50Z",
+ "updated": "2026-12-10T00:29:02Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -7,7 +7,7 @@
     "All I Want for Christmas Is You": 10,
     "Taylor Swift Compilation": 2,
     "Dance Mode": 17,
-    "disney mashup": 5,
+    "disney mashup": 6,
     "The Greatest Show": 7,
     "You're Welcome": 4,
     "Best of Frozen v2": 3,
@@ -15,7 +15,7 @@
     "Santa Shark": 8,
     "Little Drummer Boy": 3,
     "Best of Michael Jackson": 2,
-    "The Polar Express": 2,
+    "The Polar Express": 3,
     "let_it_go": 4,
     "Hot Chocolate": 3,
     "Dont stop the santa man": 4,
@@ -27,7 +27,7 @@
     "John William Mashup": 1,
     "Pirates": 2,
     "Believer": 1,
-    "KPOP Demon Hunters": 9,
+    "KPOP Demon Hunters": 10,
     "Uptown Funk": 2,
     "How Far I'll Go from Moana": 4,
     "when_i_am_older": 1,
@@ -47,16 +47,16 @@
    },
    "plays": {
     "How Far I'll Go from Moana": 17,
-    "KPOP Demon Hunters": 30,
+    "KPOP Demon Hunters": 31,
     "Feliz Navidad": 19,
     "All I Want for Christmas Is You": 21,
-    "PSA_Santa": 140,
+    "PSA_Santa": 141,
     "Little Drummer Boy": 13,
     "Santa Shark": 19,
     "Best of Frozen v2": 17,
-    "disney mashup": 16,
+    "disney mashup": 17,
     "You're Welcome": 19,
-    "The Polar Express": 26,
+    "The Polar Express": 27,
     "Hot Chocolate": 29,
     "Encanto Compilation": 13,
     "Dance Mode": 29,
@@ -104,7 +104,7 @@
     "in_summer": 1,
     "show_yourself": 1
    },
-   "totalRequests": 144,
+   "totalRequests": 147,
    "nights": {
     "2026-11-28": {
      "requests": {
@@ -758,20 +758,23 @@
       "Christmas Eve Sarajevo": 1,
       "Feliz Navidad": 2,
       "Rudolph The Red-Nosed Reindeer": 1,
-      "Santa Shark": 1
+      "Santa Shark": 1,
+      "KPOP Demon Hunters": 1,
+      "The Polar Express": 1,
+      "disney mashup": 1
      },
      "plays": {
-      "disney mashup": 1,
+      "disney mashup": 2,
       "Best of Frozen v2": 1,
       "All I Want for Christmas Is You": 2,
-      "PSA_Santa": 8,
+      "PSA_Santa": 9,
       "How Far I'll Go from Moana": 2,
       "You're Welcome": 2,
-      "KPOP Demon Hunters": 1,
+      "KPOP Demon Hunters": 2,
       "Pirates": 2,
       "Hot Chocolate": 1,
       "Dance Mode": 2,
-      "The Polar Express": 3,
+      "The Polar Express": 4,
       "Santa Shark": 2,
       "Encanto Compilation": 1,
       "Noel (He Is Born)": 1,
@@ -792,7 +795,7 @@
       "It's Beginning To Look a Lot Like Christmas": 1,
       "Rudolph The Red-Nosed Reindeer": 1
      },
-     "totalRequests": 11
+     "totalRequests": 14
     }
    }
   }
