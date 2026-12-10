@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T00:39:13Z",
+ "updated": "2026-12-10T00:49:24Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -24,7 +24,7 @@
     "do_you_want_to_build_a_snowman": 3,
     "some_things_never_change": 3,
     "Gangnam Style": 3,
-    "John William Mashup": 1,
+    "John William Mashup": 2,
     "Pirates": 2,
     "Believer": 1,
     "KPOP Demon Hunters": 10,
@@ -50,7 +50,7 @@
     "KPOP Demon Hunters": 31,
     "Feliz Navidad": 19,
     "All I Want for Christmas Is You": 22,
-    "PSA_Santa": 142,
+    "PSA_Santa": 143,
     "Little Drummer Boy": 13,
     "Santa Shark": 19,
     "Best of Frozen v2": 17,
@@ -67,7 +67,7 @@
     "Taylor Swift Compilation": 10,
     "The Greatest Show": 15,
     "9 to 5": 11,
-    "Magic": 14,
+    "Magic": 15,
     "Dont stop the santa man": 18,
     "What Christmas Means to Me": 11,
     "Merry Christmas": 13,
@@ -75,7 +75,7 @@
     "Candy Cane Lane": 14,
     "Step Into Christmas": 14,
     "Sounding Joy": 11,
-    "Kid On Christmas (Innovative Version)": 15,
+    "Kid On Christmas (Innovative Version)": 16,
     "The Christmas Song": 13,
     "It's Beginning To Look a Lot Like Christmas": 11,
     "Light Of Christmas": 12,
@@ -85,7 +85,7 @@
     "Uptown Funk": 10,
     "Don't Start Now": 9,
     "Shut Up and Dance": 11,
-    "John William Mashup": 5,
+    "John William Mashup": 6,
     "Best of Wicked Part 1 Medley - Final": 8,
     "Queen Mashup": 9,
     "Danger Zone": 11,
@@ -104,7 +104,7 @@
     "in_summer": 1,
     "show_yourself": 1
    },
-   "totalRequests": 149,
+   "totalRequests": 150,
    "nights": {
     "2026-11-28": {
      "requests": {
@@ -761,13 +761,14 @@
       "Santa Shark": 1,
       "KPOP Demon Hunters": 1,
       "The Polar Express": 1,
-      "disney mashup": 1
+      "disney mashup": 1,
+      "John William Mashup": 1
      },
      "plays": {
       "disney mashup": 2,
       "Best of Frozen v2": 1,
       "All I Want for Christmas Is You": 3,
-      "PSA_Santa": 10,
+      "PSA_Santa": 11,
       "How Far I'll Go from Moana": 2,
       "You're Welcome": 2,
       "KPOP Demon Hunters": 2,
@@ -784,8 +785,8 @@
       "Light Of Christmas": 1,
       "Shake The Snow Globe": 1,
       "The Greatest Show": 1,
-      "Magic": 1,
-      "Kid On Christmas (Innovative Version)": 1,
+      "Magic": 2,
+      "Kid On Christmas (Innovative Version)": 2,
       "Christmas Eve Sarajevo": 1,
       "Feliz Navidad": 2,
       "Merry Christmas": 1,
@@ -793,9 +794,10 @@
       "December": 1,
       "Candy Cane Lane": 1,
       "It's Beginning To Look a Lot Like Christmas": 1,
-      "Rudolph The Red-Nosed Reindeer": 1
+      "Rudolph The Red-Nosed Reindeer": 1,
+      "John William Mashup": 1
      },
-     "totalRequests": 16
+     "totalRequests": 17
     }
    }
   }
