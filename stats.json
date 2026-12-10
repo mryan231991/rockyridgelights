@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T00:49:24Z",
+ "updated": "2026-12-10T00:59:39Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -50,8 +50,8 @@
     "KPOP Demon Hunters": 31,
     "Feliz Navidad": 19,
     "All I Want for Christmas Is You": 22,
-    "PSA_Santa": 143,
-    "Little Drummer Boy": 13,
+    "PSA_Santa": 144,
+    "Little Drummer Boy": 14,
     "Santa Shark": 19,
     "Best of Frozen v2": 17,
     "disney mashup": 17,
@@ -61,7 +61,7 @@
     "Encanto Compilation": 13,
     "Dance Mode": 30,
     "Pirates": 16,
-    "Rudolph The Red-Nosed Reindeer": 14,
+    "Rudolph The Red-Nosed Reindeer": 15,
     "Sleigh Ride": 10,
     "Shake The Snow Globe": 13,
     "Taylor Swift Compilation": 10,
@@ -76,7 +76,7 @@
     "Step Into Christmas": 14,
     "Sounding Joy": 11,
     "Kid On Christmas (Innovative Version)": 16,
-    "The Christmas Song": 13,
+    "The Christmas Song": 14,
     "It's Beginning To Look a Lot Like Christmas": 11,
     "Light Of Christmas": 12,
     "Noel (He Is Born)": 10,
@@ -768,7 +768,7 @@
       "disney mashup": 2,
       "Best of Frozen v2": 1,
       "All I Want for Christmas Is You": 3,
-      "PSA_Santa": 11,
+      "PSA_Santa": 12,
       "How Far I'll Go from Moana": 2,
       "You're Welcome": 2,
       "KPOP Demon Hunters": 2,
@@ -794,8 +794,10 @@
       "December": 1,
       "Candy Cane Lane": 1,
       "It's Beginning To Look a Lot Like Christmas": 1,
-      "Rudolph The Red-Nosed Reindeer": 1,
-      "John William Mashup": 1
+      "Rudolph The Red-Nosed Reindeer": 2,
+      "John William Mashup": 1,
+      "The Christmas Song": 1,
+      "Little Drummer Boy": 1
      },
      "totalRequests": 17
     }
