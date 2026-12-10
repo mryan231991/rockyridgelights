@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-10T00:08:37Z",
+ "updated": "2026-12-10T00:18:50Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
-    "Feliz Navidad": 9,
+    "Feliz Navidad": 10,
     "All I Want for Christmas Is You": 10,
     "Taylor Swift Compilation": 2,
     "Dance Mode": 17,
@@ -12,7 +12,7 @@
     "You're Welcome": 4,
     "Best of Frozen v2": 3,
     "9 to 5": 6,
-    "Santa Shark": 7,
+    "Santa Shark": 8,
     "Little Drummer Boy": 3,
     "Best of Michael Jackson": 2,
     "The Polar Express": 2,
@@ -39,7 +39,7 @@
     "Don't Start Now": 1,
     "in_summer": 1,
     "show_yourself": 1,
-    "Rudolph The Red-Nosed Reindeer": 1,
+    "Rudolph The Red-Nosed Reindeer": 2,
     "Cold Heart (PNAU Remix)": 2,
     "Best of Wicked Part 1 Medley - Final": 1,
     "Fireflies": 1,
@@ -48,11 +48,11 @@
    "plays": {
     "How Far I'll Go from Moana": 17,
     "KPOP Demon Hunters": 30,
-    "Feliz Navidad": 18,
+    "Feliz Navidad": 19,
     "All I Want for Christmas Is You": 21,
     "PSA_Santa": 140,
     "Little Drummer Boy": 13,
-    "Santa Shark": 18,
+    "Santa Shark": 19,
     "Best of Frozen v2": 17,
     "disney mashup": 16,
     "You're Welcome": 19,
@@ -61,7 +61,7 @@
     "Encanto Compilation": 13,
     "Dance Mode": 29,
     "Pirates": 16,
-    "Rudolph The Red-Nosed Reindeer": 13,
+    "Rudolph The Red-Nosed Reindeer": 14,
     "Sleigh Ride": 10,
     "Shake The Snow Globe": 13,
     "Taylor Swift Compilation": 10,
@@ -77,7 +77,7 @@
     "Sounding Joy": 11,
     "Kid On Christmas (Innovative Version)": 15,
     "The Christmas Song": 13,
-    "It's Beginning To Look a Lot Like Christmas": 10,
+    "It's Beginning To Look a Lot Like Christmas": 11,
     "Light Of Christmas": 12,
     "Noel (He Is Born)": 10,
     "You Make It Feel Like Christmas": 12,
@@ -104,7 +104,7 @@
     "in_summer": 1,
     "show_yourself": 1
    },
-   "totalRequests": 141,
+   "totalRequests": 144,
    "nights": {
     "2026-11-28": {
      "requests": {
@@ -756,7 +756,9 @@
       "Magic": 1,
       "Kid On Christmas (Innovative Version)": 1,
       "Christmas Eve Sarajevo": 1,
-      "Feliz Navidad": 1
+      "Feliz Navidad": 2,
+      "Rudolph The Red-Nosed Reindeer": 1,
+      "Santa Shark": 1
      },
      "plays": {
       "disney mashup": 1,
@@ -770,7 +772,7 @@
       "Hot Chocolate": 1,
       "Dance Mode": 2,
       "The Polar Express": 3,
-      "Santa Shark": 1,
+      "Santa Shark": 2,
       "Encanto Compilation": 1,
       "Noel (He Is Born)": 1,
       "Step Into Christmas": 1,
@@ -782,13 +784,15 @@
       "Magic": 1,
       "Kid On Christmas (Innovative Version)": 1,
       "Christmas Eve Sarajevo": 1,
-      "Feliz Navidad": 1,
+      "Feliz Navidad": 2,
       "Merry Christmas": 1,
       "Sounding Joy": 1,
       "December": 1,
-      "Candy Cane Lane": 1
+      "Candy Cane Lane": 1,
+      "It's Beginning To Look a Lot Like Christmas": 1,
+      "Rudolph The Red-Nosed Reindeer": 1
      },
-     "totalRequests": 8
+     "totalRequests": 11
     }
    }
   }
