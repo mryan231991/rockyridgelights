@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T22:56:41Z",
+ "updated": "2026-12-10T23:06:55Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -51,11 +51,11 @@
     "KPOP Demon Hunters": 33,
     "Feliz Navidad": 19,
     "All I Want for Christmas Is You": 22,
-    "PSA_Santa": 151,
+    "PSA_Santa": 152,
     "Little Drummer Boy": 14,
     "Santa Shark": 20,
     "Best of Frozen v2": 17,
-    "disney mashup": 17,
+    "disney mashup": 18,
     "You're Welcome": 20,
     "The Polar Express": 28,
     "Hot Chocolate": 30,
@@ -76,7 +76,7 @@
     "Candy Cane Lane": 15,
     "Step Into Christmas": 15,
     "Sounding Joy": 11,
-    "Kid On Christmas (Innovative Version)": 16,
+    "Kid On Christmas (Innovative Version)": 17,
     "The Christmas Song": 14,
     "It's Beginning To Look a Lot Like Christmas": 11,
     "Light Of Christmas": 12,
@@ -830,7 +830,7 @@
       "do_you_want_to_build_a_snowman": 1,
       "in_summer": 1,
       "let_it_go": 1,
-      "PSA_Santa": 3,
+      "PSA_Santa": 4,
       "some_things_never_change": 1,
       "into_the_unknown": 1,
       "show_yourself": 1,
@@ -844,7 +844,9 @@
       "The Greatest Show": 1,
       "Candy Cane Lane": 1,
       "The Polar Express": 1,
-      "You're Welcome": 1
+      "You're Welcome": 1,
+      "disney mashup": 1,
+      "Kid On Christmas (Innovative Version)": 1
      },
      "totalRequests": 5
     }
