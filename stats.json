@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T23:06:55Z",
+ "updated": "2026-12-10T23:17:06Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -52,7 +52,7 @@
     "Feliz Navidad": 19,
     "All I Want for Christmas Is You": 22,
     "PSA_Santa": 152,
-    "Little Drummer Boy": 14,
+    "Little Drummer Boy": 15,
     "Santa Shark": 20,
     "Best of Frozen v2": 17,
     "disney mashup": 18,
@@ -74,7 +74,7 @@
     "Merry Christmas": 13,
     "December": 12,
     "Candy Cane Lane": 15,
-    "Step Into Christmas": 15,
+    "Step Into Christmas": 16,
     "Sounding Joy": 11,
     "Kid On Christmas (Innovative Version)": 17,
     "The Christmas Song": 14,
@@ -82,7 +82,7 @@
     "Light Of Christmas": 12,
     "Noel (He Is Born)": 10,
     "You Make It Feel Like Christmas": 12,
-    "Christmas Can can": 9,
+    "Christmas Can can": 10,
     "Uptown Funk": 11,
     "Don't Start Now": 10,
     "Shut Up and Dance": 12,
@@ -836,7 +836,7 @@
       "show_yourself": 1,
       "Dance Mode": 1,
       "Encanto Compilation": 1,
-      "Step Into Christmas": 1,
+      "Step Into Christmas": 2,
       "Hot Chocolate": 1,
       "How Far I'll Go from Moana": 2,
       "KPOP Demon Hunters": 2,
@@ -846,7 +846,9 @@
       "The Polar Express": 1,
       "You're Welcome": 1,
       "disney mashup": 1,
-      "Kid On Christmas (Innovative Version)": 1
+      "Kid On Christmas (Innovative Version)": 1,
+      "Little Drummer Boy": 1,
+      "Christmas Can can": 1
      },
      "totalRequests": 5
     }
