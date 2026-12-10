@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T23:17:06Z",
+ "updated": "2026-12-10T23:27:19Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -49,9 +49,9 @@
    "plays": {
     "How Far I'll Go from Moana": 19,
     "KPOP Demon Hunters": 33,
-    "Feliz Navidad": 19,
+    "Feliz Navidad": 20,
     "All I Want for Christmas Is You": 22,
-    "PSA_Santa": 152,
+    "PSA_Santa": 153,
     "Little Drummer Boy": 15,
     "Santa Shark": 20,
     "Best of Frozen v2": 17,
@@ -71,8 +71,8 @@
     "Magic": 15,
     "Dont stop the santa man": 18,
     "What Christmas Means to Me": 11,
-    "Merry Christmas": 13,
-    "December": 12,
+    "Merry Christmas": 14,
+    "December": 13,
     "Candy Cane Lane": 15,
     "Step Into Christmas": 16,
     "Sounding Joy": 11,
@@ -830,7 +830,7 @@
       "do_you_want_to_build_a_snowman": 1,
       "in_summer": 1,
       "let_it_go": 1,
-      "PSA_Santa": 4,
+      "PSA_Santa": 5,
       "some_things_never_change": 1,
       "into_the_unknown": 1,
       "show_yourself": 1,
@@ -848,7 +848,10 @@
       "disney mashup": 1,
       "Kid On Christmas (Innovative Version)": 1,
       "Little Drummer Boy": 1,
-      "Christmas Can can": 1
+      "Christmas Can can": 1,
+      "December": 1,
+      "Feliz Navidad": 1,
+      "Merry Christmas": 1
      },
      "totalRequests": 5
     }
