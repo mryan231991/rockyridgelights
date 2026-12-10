@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T01:20:01Z",
+ "updated": "2026-12-10T01:30:12Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -50,7 +50,7 @@
     "KPOP Demon Hunters": 31,
     "Feliz Navidad": 19,
     "All I Want for Christmas Is You": 22,
-    "PSA_Santa": 145,
+    "PSA_Santa": 146,
     "Little Drummer Boy": 14,
     "Santa Shark": 19,
     "Best of Frozen v2": 17,
@@ -65,7 +65,7 @@
     "Sleigh Ride": 10,
     "Shake The Snow Globe": 13,
     "Taylor Swift Compilation": 10,
-    "The Greatest Show": 15,
+    "The Greatest Show": 16,
     "9 to 5": 12,
     "Magic": 15,
     "Dont stop the santa man": 18,
@@ -85,9 +85,9 @@
     "Uptown Funk": 10,
     "Don't Start Now": 10,
     "Shut Up and Dance": 12,
-    "John William Mashup": 6,
+    "John William Mashup": 7,
     "Best of Wicked Part 1 Medley - Final": 8,
-    "Queen Mashup": 9,
+    "Queen Mashup": 10,
     "Danger Zone": 11,
     "Lets Groove": 8,
     "Believer": 6,
@@ -768,7 +768,7 @@
       "disney mashup": 2,
       "Best of Frozen v2": 1,
       "All I Want for Christmas Is You": 3,
-      "PSA_Santa": 13,
+      "PSA_Santa": 14,
       "How Far I'll Go from Moana": 2,
       "You're Welcome": 2,
       "KPOP Demon Hunters": 2,
@@ -784,7 +784,7 @@
       "Dont stop the santa man": 1,
       "Light Of Christmas": 1,
       "Shake The Snow Globe": 1,
-      "The Greatest Show": 1,
+      "The Greatest Show": 2,
       "Magic": 2,
       "Kid On Christmas (Innovative Version)": 2,
       "Christmas Eve Sarajevo": 1,
@@ -795,7 +795,7 @@
       "Candy Cane Lane": 1,
       "It's Beginning To Look a Lot Like Christmas": 1,
       "Rudolph The Red-Nosed Reindeer": 2,
-      "John William Mashup": 1,
+      "John William Mashup": 2,
       "The Christmas Song": 1,
       "Little Drummer Boy": 1,
       "9 to 5": 1,
@@ -803,7 +803,8 @@
       "Fireflies": 1,
       "Cold Heart (PNAU Remix)": 1,
       "Don't Start Now": 1,
-      "Lets Groove": 1
+      "Lets Groove": 1,
+      "Queen Mashup": 1
      },
      "totalRequests": 17
     }
