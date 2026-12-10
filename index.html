@@ -225,6 +225,17 @@
   .toast.err{background:rgba(200,40,50,.95)}
   .toast.info{background:rgba(40,40,60,.95)}
   .offline{font-size:13px;color:var(--muted)}
+  /* "that's a long one" sheet */
+  .sheet-bg{position:fixed;inset:0;z-index:40;background:rgba(0,0,0,.55);display:flex;align-items:flex-end;justify-content:center;padding:16px}
+  .sheet-bg[hidden]{display:none}
+  .sheet{width:100%;max-width:528px;max-height:85vh;overflow:auto;padding:20px 18px calc(18px + env(safe-area-inset-bottom));border-radius:22px;
+    background:rgba(22,30,48,.97);box-shadow:0 18px 50px rgba(0,0,0,.5)}
+  .sheet h3{margin:0 0 6px;font-family:Fraunces,Georgia,serif;font-size:22px}
+  .sheet p{margin:0 0 12px;color:var(--muted);font-size:15px;line-height:1.4}
+  .sheet .rows{margin-bottom:12px}
+  .sheet .sheet-btns{display:grid;gap:8px}
+  .sheet .sheet-btns button{padding:13px;border-radius:14px;border:1px solid rgba(255,255,255,.18);background:transparent;color:inherit;font:inherit;font-weight:600;font-size:15px}
+  .sheet .sheet-btns .anyway{background:#fff;color:#111;border-color:#fff}
   .demo-pill{position:fixed;top:calc(8px + env(safe-area-inset-top));left:50%;transform:translateX(-50%);z-index:60;padding:6px 12px;border-radius:999px;
     background:#fff;color:#111;font-size:12px;font-weight:700;letter-spacing:.04em;box-shadow:0 6px 20px rgba(0,0,0,.4);white-space:nowrap}
   .footer{font-size:13px;color:var(--muted)}
@@ -334,6 +345,10 @@
 </div>
 
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
+<div class="sheet-bg" id="longBg" hidden><div class="sheet" role="dialog" aria-modal="true" aria-labelledby="longTitle">
+  <h3 id="longTitle"></h3><p id="longText"></p><div class="rows" id="longAlts"></div>
+  <div class="sheet-btns"><button class="anyway" id="longAnyway"></button><button id="longCancel">Never mind</button></div>
+</div></div>
 <div class="demo-pill" id="demoPill" hidden>DEMO · requests aren't really sent</div>
 
 <script>
@@ -356,6 +371,12 @@ const SETTINGS = {
       eyebrow: '{year} Christmas Light Show', tagline: '20,000 individually controllable RGB lights. Pick a song and watch the house light up.',
       restLabel: 'The lights are resting', icon: '🎄', okMsg: '🎁 Added to the queue!', featuredCategories: ['Christmas'] }
   ],
+  // Long medleys: tapping one first asks "that's X min — want just one song instead?" and lists these
+  // shorter songs (Remote Falcon names), in order. The viewer can still request the medley.
+  longPicks: {
+    'Best of Frozen v2': ['frozen_heart', 'do_you_want_to_build_a_snowman', 'in_summer', 'let_it_go',
+      'some_things_never_change', 'into_the_unknown', 'show_yourself']
+  },
   offSeason: { theme: 'christmas', eyebrow: 'Rocky Ridge Lights', tagline: 'Thanks for a great season! See you next year.',
     restLabel: 'See you next year', icon: '🎄', okMsg: 'Added to the queue!' }
 };
@@ -781,7 +802,44 @@ $('groups').addEventListener('click', (e) => {
   const row = e.target.closest('.row'); if (!row || row.classList.contains('off')) return;
   if (row.classList.contains('mine')) { toast('That one’s already in line for you ✓', 'ok'); return; }
   if (row.classList.contains('taken')) { toast(row.querySelector('em.taken')?.textContent.startsWith('Playing') ? 'That song is playing right now 🎶' : 'Someone already picked that one — it’s in line!', 'ok'); return; }
+  if (SETTINGS.longPicks?.[row.dataset.name]) { openLongPick(row.dataset.name, row); return; }
   pick(row.dataset.name, row);
+});
+
+/* ---------- Long medley: offer the single songs first ---------- */
+let longRow = null;
+function openLongPick(name, row) {
+  const s = seqByName(name) || {}, p = show.preferences || {}, voting = p.viewerControlMode === 'VOTING';
+  const sec = Math.round(+s.duration || 0), mins = Math.round(sec / 60);
+  const title = s.displayName || name;
+  const queued = new Set((show.requests || []).map((r) => r.sequence?.name));
+  const nowName = show.playingNowSequence?.name || show.playingNow;
+  const alts = SETTINGS.longPicks[name].map(seqByName).filter((a) => a && listable(show, a));
+  longRow = row;
+  $('longTitle').textContent = `${title} is ${mins} minutes long`;
+  $('longText').textContent = alts.length ? `That’s a long one! Want to pick just one song instead?` : 'That’s a long one! Still want it?';
+  $('longAlts').innerHTML = alts.map((a) => {
+    const off = isUnavailable(a), taken = !voting && (queued.has(a.name) || a.name === nowName);
+    const t = (a.displayName || a.name).replace(/^Frozen\s*-\s*/i, '').replace(/\s*\(snippet\)\s*$/i, '');
+    const hint = off ? '<em>Available again soon</em>' : taken ? `<em class="taken">${a.name === nowName ? 'Playing now ♪' : 'Already in line'}</em>` : '';
+    return `<button class="row${off ? ' off' : ''}${taken ? ' taken' : ''}" data-name="${esc(a.name)}">
+      ${a.imageUrl ? `<img src="${esc(a.imageUrl)}" alt="" loading="lazy">` : '<span class="noimg"></span>'}
+      <span class="t"><b>${esc(t)}</b><small>${esc(a.artist || '')}${lenTag(a.duration)}</small>${hint}</span>
+      <span class="act" aria-hidden="true">+</span></button>`;
+  }).join('');
+  $('longAnyway').textContent = `${voting ? 'Vote for' : 'Request'} the full ${mins}-minute ${title}`;
+  $('longBg').hidden = false;
+}
+function closeLongPick() { $('longBg').hidden = true; longRow = null; }
+$('longCancel').addEventListener('click', closeLongPick);
+$('longBg').addEventListener('click', (e) => { if (e.target === $('longBg')) closeLongPick(); });
+$('longAnyway').addEventListener('click', () => { const r = longRow; closeLongPick(); pick(r.dataset.name, r); });
+$('longAlts').addEventListener('click', (e) => {
+  const b = e.target.closest('.row'); if (!b || b.classList.contains('off')) return;
+  if (b.classList.contains('taken')) { toast('That one’s already in line or playing — pick another!', 'ok'); return; }
+  closeLongPick();
+  const row = document.querySelector(`#groups .row[data-name="${CSS.escape(b.dataset.name)}"]`);
+  pick(b.dataset.name, row);
 });
 $('groups').addEventListener('toggle', (e) => {
   const d = e.target; if (!d.matches?.('details.grp') || query || filterCat !== 'All') return;
