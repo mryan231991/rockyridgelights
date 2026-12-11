@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T23:16:35Z",
+ "updated": "2026-12-11T23:26:47Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -51,8 +51,8 @@
     "KPOP Demon Hunters": 35,
     "Feliz Navidad": 20,
     "All I Want for Christmas Is You": 24,
-    "PSA_Santa": 168,
-    "Little Drummer Boy": 15,
+    "PSA_Santa": 169,
+    "Little Drummer Boy": 16,
     "Santa Shark": 21,
     "Best of Frozen v2": 17,
     "disney mashup": 19,
@@ -82,7 +82,7 @@
     "Light Of Christmas": 13,
     "Noel (He Is Born)": 11,
     "You Make It Feel Like Christmas": 14,
-    "Christmas Can can": 10,
+    "Christmas Can can": 11,
     "Uptown Funk": 12,
     "Don't Start Now": 10,
     "Shut Up and Dance": 12,
@@ -898,7 +898,7 @@
       "do_you_want_to_build_a_snowman": 2,
       "in_summer": 2,
       "let_it_go": 1,
-      "PSA_Santa": 5,
+      "PSA_Santa": 6,
       "some_things_never_change": 1,
       "into_the_unknown": 1,
       "show_yourself": 1,
@@ -917,7 +917,9 @@
       "Dont stop the santa man": 1,
       "Christmas Eve Sarajevo": 1,
       "Step Into Christmas": 1,
-      "December": 1
+      "December": 1,
+      "Little Drummer Boy": 1,
+      "Christmas Can can": 1
      },
      "totalRequests": 3
     }
