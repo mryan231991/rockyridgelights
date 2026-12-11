@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T22:15:26Z",
+ "updated": "2026-12-11T22:25:38Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -47,18 +47,18 @@
     "Step Into Christmas": 1
    },
    "plays": {
-    "How Far I'll Go from Moana": 19,
+    "How Far I'll Go from Moana": 20,
     "KPOP Demon Hunters": 33,
     "Feliz Navidad": 20,
     "All I Want for Christmas Is You": 24,
-    "PSA_Santa": 164,
+    "PSA_Santa": 165,
     "Little Drummer Boy": 15,
     "Santa Shark": 20,
     "Best of Frozen v2": 17,
     "disney mashup": 18,
     "You're Welcome": 21,
     "The Polar Express": 30,
-    "Hot Chocolate": 31,
+    "Hot Chocolate": 32,
     "Encanto Compilation": 15,
     "Dance Mode": 32,
     "Pirates": 16,
@@ -894,12 +894,14 @@
       "do_you_want_to_build_a_snowman": 1,
       "in_summer": 1,
       "let_it_go": 1,
-      "PSA_Santa": 1,
+      "PSA_Santa": 2,
       "some_things_never_change": 1,
       "into_the_unknown": 1,
       "show_yourself": 1,
       "Dance Mode": 1,
-      "Encanto Compilation": 1
+      "Encanto Compilation": 1,
+      "Hot Chocolate": 1,
+      "How Far I'll Go from Moana": 1
      },
      "totalRequests": 0
     }
