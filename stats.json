@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T23:36:58Z",
+ "updated": "2026-12-11T23:47:09Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -45,14 +45,15 @@
     "Fireflies": 1,
     "Kid On Christmas (Innovative Version)": 2,
     "Step Into Christmas": 1,
-    "Sleigh Ride": 1
+    "Sleigh Ride": 1,
+    "Encanto Compilation": 1
    },
    "plays": {
     "How Far I'll Go from Moana": 20,
     "KPOP Demon Hunters": 35,
     "Feliz Navidad": 20,
     "All I Want for Christmas Is You": 24,
-    "PSA_Santa": 170,
+    "PSA_Santa": 171,
     "Little Drummer Boy": 16,
     "Santa Shark": 21,
     "Best of Frozen v2": 17,
@@ -60,7 +61,7 @@
     "You're Welcome": 22,
     "The Polar Express": 31,
     "Hot Chocolate": 32,
-    "Encanto Compilation": 15,
+    "Encanto Compilation": 16,
     "Dance Mode": 34,
     "Pirates": 17,
     "Rudolph The Red-Nosed Reindeer": 17,
@@ -108,7 +109,7 @@
     "frozen_heart": 3,
     "into_the_unknown": 2
    },
-   "totalRequests": 169,
+   "totalRequests": 170,
    "nights": {
     "2026-11-28": {
      "requests": {
@@ -895,19 +896,20 @@
       "Dance Mode": 2,
       "when_i_am_older": 1,
       "Sleigh Ride": 1,
-      "Christmas Eve Sarajevo": 1
+      "Christmas Eve Sarajevo": 1,
+      "Encanto Compilation": 1
      },
      "plays": {
       "frozen_heart": 2,
       "do_you_want_to_build_a_snowman": 2,
       "in_summer": 2,
       "let_it_go": 1,
-      "PSA_Santa": 7,
+      "PSA_Santa": 8,
       "some_things_never_change": 1,
       "into_the_unknown": 1,
       "show_yourself": 1,
       "Dance Mode": 3,
-      "Encanto Compilation": 1,
+      "Encanto Compilation": 2,
       "Hot Chocolate": 1,
       "How Far I'll Go from Moana": 1,
       "KPOP Demon Hunters": 2,
@@ -927,7 +929,7 @@
       "when_i_am_older": 1,
       "Sleigh Ride": 1
      },
-     "totalRequests": 7
+     "totalRequests": 8
     }
    }
   }
