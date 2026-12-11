@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T22:35:50Z",
+ "updated": "2026-12-11T22:46:02Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -26,7 +26,7 @@
     "Gangnam Style": 3,
     "John William Mashup": 2,
     "Pirates": 2,
-    "Believer": 1,
+    "Believer": 2,
     "KPOP Demon Hunters": 11,
     "Uptown Funk": 2,
     "How Far I'll Go from Moana": 5,
@@ -51,17 +51,17 @@
     "KPOP Demon Hunters": 34,
     "Feliz Navidad": 20,
     "All I Want for Christmas Is You": 24,
-    "PSA_Santa": 165,
+    "PSA_Santa": 166,
     "Little Drummer Boy": 15,
     "Santa Shark": 21,
     "Best of Frozen v2": 17,
-    "disney mashup": 18,
-    "You're Welcome": 21,
+    "disney mashup": 19,
+    "You're Welcome": 22,
     "The Polar Express": 31,
     "Hot Chocolate": 32,
     "Encanto Compilation": 15,
     "Dance Mode": 32,
-    "Pirates": 16,
+    "Pirates": 17,
     "Rudolph The Red-Nosed Reindeer": 17,
     "Sleigh Ride": 11,
     "Shake The Snow Globe": 14,
@@ -91,7 +91,7 @@
     "Queen Mashup": 10,
     "Danger Zone": 13,
     "Lets Groove": 9,
-    "Believer": 6,
+    "Believer": 7,
     "Christmas Eve Sarajevo": 12,
     "Best of Michael Jackson": 10,
     "Gangnam Style": 11,
@@ -107,7 +107,7 @@
     "frozen_heart": 2,
     "into_the_unknown": 2
    },
-   "totalRequests": 162,
+   "totalRequests": 163,
    "nights": {
     "2026-11-28": {
      "requests": {
@@ -888,13 +888,15 @@
      "totalRequests": 12
     },
     "2026-12-11": {
-     "requests": {},
+     "requests": {
+      "Believer": 1
+     },
      "plays": {
       "frozen_heart": 1,
       "do_you_want_to_build_a_snowman": 1,
       "in_summer": 1,
       "let_it_go": 1,
-      "PSA_Santa": 2,
+      "PSA_Santa": 3,
       "some_things_never_change": 1,
       "into_the_unknown": 1,
       "show_yourself": 1,
@@ -904,9 +906,13 @@
       "How Far I'll Go from Moana": 1,
       "KPOP Demon Hunters": 1,
       "Santa Shark": 1,
-      "The Polar Express": 1
+      "The Polar Express": 1,
+      "You're Welcome": 1,
+      "disney mashup": 1,
+      "Pirates": 1,
+      "Believer": 1
      },
-     "totalRequests": 0
+     "totalRequests": 1
     }
    }
   }
