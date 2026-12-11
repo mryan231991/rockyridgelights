@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T22:56:12Z",
+ "updated": "2026-12-11T23:06:24Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -69,7 +69,7 @@
     "The Greatest Show": 19,
     "9 to 5": 13,
     "Magic": 16,
-    "Dont stop the santa man": 19,
+    "Dont stop the santa man": 20,
     "What Christmas Means to Me": 12,
     "Merry Christmas": 15,
     "December": 13,
@@ -77,7 +77,7 @@
     "Step Into Christmas": 17,
     "Sounding Joy": 12,
     "Kid On Christmas (Innovative Version)": 17,
-    "The Christmas Song": 15,
+    "The Christmas Song": 16,
     "It's Beginning To Look a Lot Like Christmas": 12,
     "Light Of Christmas": 13,
     "Noel (He Is Born)": 11,
@@ -99,10 +99,10 @@
     "let_it_go": 7,
     "Best of Star Wars Medley": 9,
     "Cold Heart (PNAU Remix)": 10,
-    "do_you_want_to_build_a_snowman": 5,
+    "do_you_want_to_build_a_snowman": 6,
     "some_things_never_change": 5,
     "when_i_am_older": 1,
-    "in_summer": 3,
+    "in_summer": 4,
     "show_yourself": 3,
     "frozen_heart": 3,
     "into_the_unknown": 2
@@ -895,8 +895,8 @@
      },
      "plays": {
       "frozen_heart": 2,
-      "do_you_want_to_build_a_snowman": 1,
-      "in_summer": 1,
+      "do_you_want_to_build_a_snowman": 2,
+      "in_summer": 2,
       "let_it_go": 1,
       "PSA_Santa": 4,
       "some_things_never_change": 1,
@@ -912,7 +912,9 @@
       "You're Welcome": 1,
       "disney mashup": 1,
       "Pirates": 1,
-      "Believer": 1
+      "Believer": 1,
+      "The Christmas Song": 1,
+      "Dont stop the santa man": 1
      },
      "totalRequests": 3
     }
