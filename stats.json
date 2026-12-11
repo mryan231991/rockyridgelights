@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-11T00:08:08Z",
+ "updated": "2026-12-11T00:18:22Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
     "Feliz Navidad": 10,
-    "All I Want for Christmas Is You": 11,
+    "All I Want for Christmas Is You": 12,
     "Taylor Swift Compilation": 2,
     "Dance Mode": 18,
     "disney mashup": 6,
@@ -50,7 +50,7 @@
     "How Far I'll Go from Moana": 19,
     "KPOP Demon Hunters": 33,
     "Feliz Navidad": 20,
-    "All I Want for Christmas Is You": 23,
+    "All I Want for Christmas Is You": 24,
     "PSA_Santa": 156,
     "Little Drummer Boy": 15,
     "Santa Shark": 20,
@@ -68,7 +68,7 @@
     "Taylor Swift Compilation": 11,
     "The Greatest Show": 18,
     "9 to 5": 12,
-    "Magic": 15,
+    "Magic": 16,
     "Dont stop the santa man": 19,
     "What Christmas Means to Me": 11,
     "Merry Christmas": 14,
@@ -77,7 +77,7 @@
     "Step Into Christmas": 16,
     "Sounding Joy": 11,
     "Kid On Christmas (Innovative Version)": 17,
-    "The Christmas Song": 14,
+    "The Christmas Song": 15,
     "It's Beginning To Look a Lot Like Christmas": 11,
     "Light Of Christmas": 12,
     "Noel (He Is Born)": 10,
@@ -107,7 +107,7 @@
     "frozen_heart": 1,
     "into_the_unknown": 1
    },
-   "totalRequests": 161,
+   "totalRequests": 162,
    "nights": {
     "2026-11-28": {
      "requests": {
@@ -828,7 +828,8 @@
       "Rudolph The Red-Nosed Reindeer": 1,
       "You're Welcome": 1,
       "do_you_want_to_build_a_snowman": 1,
-      "The Polar Express": 1
+      "The Polar Express": 1,
+      "All I Want for Christmas Is You": 1
      },
      "plays": {
       "frozen_heart": 1,
@@ -857,14 +858,16 @@
       "December": 1,
       "Feliz Navidad": 1,
       "Merry Christmas": 1,
-      "All I Want for Christmas Is You": 1,
+      "All I Want for Christmas Is You": 2,
       "Rudolph The Red-Nosed Reindeer": 2,
       "Christmas Eve Sarajevo": 1,
       "Shake The Snow Globe": 1,
       "Dont stop the santa man": 1,
-      "Sleigh Ride": 1
+      "Sleigh Ride": 1,
+      "Magic": 1,
+      "The Christmas Song": 1
      },
-     "totalRequests": 11
+     "totalRequests": 12
     }
    }
   }
