@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T22:05:13Z",
+ "updated": "2026-12-11T22:15:26Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -59,8 +59,8 @@
     "You're Welcome": 21,
     "The Polar Express": 30,
     "Hot Chocolate": 31,
-    "Encanto Compilation": 14,
-    "Dance Mode": 31,
+    "Encanto Compilation": 15,
+    "Dance Mode": 32,
     "Pirates": 16,
     "Rudolph The Red-Nosed Reindeer": 17,
     "Sleigh Ride": 11,
@@ -100,12 +100,12 @@
     "Best of Star Wars Medley": 9,
     "Cold Heart (PNAU Remix)": 10,
     "do_you_want_to_build_a_snowman": 5,
-    "some_things_never_change": 4,
+    "some_things_never_change": 5,
     "when_i_am_older": 1,
     "in_summer": 3,
-    "show_yourself": 2,
+    "show_yourself": 3,
     "frozen_heart": 2,
-    "into_the_unknown": 1
+    "into_the_unknown": 2
    },
    "totalRequests": 162,
    "nights": {
@@ -894,7 +894,12 @@
       "do_you_want_to_build_a_snowman": 1,
       "in_summer": 1,
       "let_it_go": 1,
-      "PSA_Santa": 1
+      "PSA_Santa": 1,
+      "some_things_never_change": 1,
+      "into_the_unknown": 1,
+      "show_yourself": 1,
+      "Dance Mode": 1,
+      "Encanto Compilation": 1
      },
      "totalRequests": 0
     }
