@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T00:28:35Z",
+ "updated": "2026-12-11T00:38:50Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -51,13 +51,13 @@
     "KPOP Demon Hunters": 33,
     "Feliz Navidad": 20,
     "All I Want for Christmas Is You": 24,
-    "PSA_Santa": 157,
+    "PSA_Santa": 158,
     "Little Drummer Boy": 15,
     "Santa Shark": 20,
     "Best of Frozen v2": 17,
     "disney mashup": 18,
     "You're Welcome": 21,
-    "The Polar Express": 29,
+    "The Polar Express": 30,
     "Hot Chocolate": 30,
     "Encanto Compilation": 14,
     "Dance Mode": 31,
@@ -78,8 +78,8 @@
     "Sounding Joy": 12,
     "Kid On Christmas (Innovative Version)": 17,
     "The Christmas Song": 15,
-    "It's Beginning To Look a Lot Like Christmas": 11,
-    "Light Of Christmas": 12,
+    "It's Beginning To Look a Lot Like Christmas": 12,
+    "Light Of Christmas": 13,
     "Noel (He Is Born)": 10,
     "You Make It Feel Like Christmas": 13,
     "Christmas Can can": 10,
@@ -836,7 +836,7 @@
       "do_you_want_to_build_a_snowman": 2,
       "in_summer": 1,
       "let_it_go": 2,
-      "PSA_Santa": 9,
+      "PSA_Santa": 10,
       "some_things_never_change": 1,
       "into_the_unknown": 1,
       "show_yourself": 1,
@@ -849,7 +849,7 @@
       "Santa Shark": 1,
       "The Greatest Show": 2,
       "Candy Cane Lane": 2,
-      "The Polar Express": 2,
+      "The Polar Express": 3,
       "You're Welcome": 2,
       "disney mashup": 1,
       "Kid On Christmas (Innovative Version)": 1,
@@ -868,7 +868,9 @@
       "The Christmas Song": 1,
       "What Christmas Means to Me": 1,
       "Sounding Joy": 1,
-      "You Make It Feel Like Christmas": 1
+      "You Make It Feel Like Christmas": 1,
+      "Light Of Christmas": 1,
+      "It's Beginning To Look a Lot Like Christmas": 1
      },
      "totalRequests": 12
     }
