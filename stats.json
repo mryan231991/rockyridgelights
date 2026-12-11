@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T00:18:22Z",
+ "updated": "2026-12-11T00:28:35Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -51,7 +51,7 @@
     "KPOP Demon Hunters": 33,
     "Feliz Navidad": 20,
     "All I Want for Christmas Is You": 24,
-    "PSA_Santa": 156,
+    "PSA_Santa": 157,
     "Little Drummer Boy": 15,
     "Santa Shark": 20,
     "Best of Frozen v2": 17,
@@ -70,18 +70,18 @@
     "9 to 5": 12,
     "Magic": 16,
     "Dont stop the santa man": 19,
-    "What Christmas Means to Me": 11,
+    "What Christmas Means to Me": 12,
     "Merry Christmas": 14,
     "December": 13,
     "Candy Cane Lane": 16,
     "Step Into Christmas": 16,
-    "Sounding Joy": 11,
+    "Sounding Joy": 12,
     "Kid On Christmas (Innovative Version)": 17,
     "The Christmas Song": 15,
     "It's Beginning To Look a Lot Like Christmas": 11,
     "Light Of Christmas": 12,
     "Noel (He Is Born)": 10,
-    "You Make It Feel Like Christmas": 12,
+    "You Make It Feel Like Christmas": 13,
     "Christmas Can can": 10,
     "Uptown Funk": 11,
     "Don't Start Now": 10,
@@ -836,7 +836,7 @@
       "do_you_want_to_build_a_snowman": 2,
       "in_summer": 1,
       "let_it_go": 2,
-      "PSA_Santa": 8,
+      "PSA_Santa": 9,
       "some_things_never_change": 1,
       "into_the_unknown": 1,
       "show_yourself": 1,
@@ -865,7 +865,10 @@
       "Dont stop the santa man": 1,
       "Sleigh Ride": 1,
       "Magic": 1,
-      "The Christmas Song": 1
+      "The Christmas Song": 1,
+      "What Christmas Means to Me": 1,
+      "Sounding Joy": 1,
+      "You Make It Feel Like Christmas": 1
      },
      "totalRequests": 12
     }
