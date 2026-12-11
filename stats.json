@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T01:09:31Z",
+ "updated": "2026-12-11T01:19:45Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -66,7 +66,7 @@
     "Sleigh Ride": 11,
     "Shake The Snow Globe": 14,
     "Taylor Swift Compilation": 11,
-    "The Greatest Show": 18,
+    "The Greatest Show": 19,
     "9 to 5": 12,
     "Magic": 16,
     "Dont stop the santa man": 19,
@@ -86,7 +86,7 @@
     "Uptown Funk": 11,
     "Don't Start Now": 10,
     "Shut Up and Dance": 12,
-    "John William Mashup": 7,
+    "John William Mashup": 8,
     "Best of Wicked Part 1 Medley - Final": 8,
     "Queen Mashup": 10,
     "Danger Zone": 12,
@@ -97,7 +97,7 @@
     "Gangnam Style": 11,
     "Fireflies": 11,
     "let_it_go": 6,
-    "Best of Star Wars Medley": 8,
+    "Best of Star Wars Medley": 9,
     "Cold Heart (PNAU Remix)": 9,
     "do_you_want_to_build_a_snowman": 4,
     "some_things_never_change": 4,
@@ -847,7 +847,7 @@
       "How Far I'll Go from Moana": 2,
       "KPOP Demon Hunters": 2,
       "Santa Shark": 1,
-      "The Greatest Show": 2,
+      "The Greatest Show": 3,
       "Candy Cane Lane": 3,
       "The Polar Express": 3,
       "You're Welcome": 2,
@@ -873,7 +873,9 @@
       "It's Beginning To Look a Lot Like Christmas": 1,
       "Noel (He Is Born)": 1,
       "Gangnam Style": 1,
-      "Lets Groove": 1
+      "Lets Groove": 1,
+      "John William Mashup": 1,
+      "Best of Star Wars Medley": 1
      },
      "totalRequests": 12
     }
