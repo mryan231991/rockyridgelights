@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T01:19:45Z",
+ "updated": "2026-12-11T01:29:57Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -51,7 +51,7 @@
     "KPOP Demon Hunters": 33,
     "Feliz Navidad": 20,
     "All I Want for Christmas Is You": 24,
-    "PSA_Santa": 160,
+    "PSA_Santa": 161,
     "Little Drummer Boy": 15,
     "Santa Shark": 20,
     "Best of Frozen v2": 17,
@@ -83,7 +83,7 @@
     "Noel (He Is Born)": 11,
     "You Make It Feel Like Christmas": 14,
     "Christmas Can can": 10,
-    "Uptown Funk": 11,
+    "Uptown Funk": 12,
     "Don't Start Now": 10,
     "Shut Up and Dance": 12,
     "John William Mashup": 8,
@@ -93,7 +93,7 @@
     "Lets Groove": 9,
     "Believer": 6,
     "Christmas Eve Sarajevo": 12,
-    "Best of Michael Jackson": 9,
+    "Best of Michael Jackson": 10,
     "Gangnam Style": 11,
     "Fireflies": 11,
     "let_it_go": 6,
@@ -836,7 +836,7 @@
       "do_you_want_to_build_a_snowman": 2,
       "in_summer": 1,
       "let_it_go": 2,
-      "PSA_Santa": 12,
+      "PSA_Santa": 13,
       "some_things_never_change": 1,
       "into_the_unknown": 1,
       "show_yourself": 1,
@@ -875,7 +875,9 @@
       "Gangnam Style": 1,
       "Lets Groove": 1,
       "John William Mashup": 1,
-      "Best of Star Wars Medley": 1
+      "Best of Star Wars Medley": 1,
+      "Uptown Funk": 1,
+      "Best of Michael Jackson": 1
      },
      "totalRequests": 12
     }
