@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-11T22:46:02Z",
+ "updated": "2026-12-11T22:56:12Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
     "Feliz Navidad": 10,
     "All I Want for Christmas Is You": 12,
     "Taylor Swift Compilation": 2,
-    "Dance Mode": 18,
+    "Dance Mode": 19,
     "disney mashup": 6,
     "The Greatest Show": 9,
     "You're Welcome": 5,
@@ -27,7 +27,7 @@
     "John William Mashup": 2,
     "Pirates": 2,
     "Believer": 2,
-    "KPOP Demon Hunters": 11,
+    "KPOP Demon Hunters": 12,
     "Uptown Funk": 2,
     "How Far I'll Go from Moana": 5,
     "when_i_am_older": 1,
@@ -48,10 +48,10 @@
    },
    "plays": {
     "How Far I'll Go from Moana": 20,
-    "KPOP Demon Hunters": 34,
+    "KPOP Demon Hunters": 35,
     "Feliz Navidad": 20,
     "All I Want for Christmas Is You": 24,
-    "PSA_Santa": 166,
+    "PSA_Santa": 167,
     "Little Drummer Boy": 15,
     "Santa Shark": 21,
     "Best of Frozen v2": 17,
@@ -60,7 +60,7 @@
     "The Polar Express": 31,
     "Hot Chocolate": 32,
     "Encanto Compilation": 15,
-    "Dance Mode": 32,
+    "Dance Mode": 33,
     "Pirates": 17,
     "Rudolph The Red-Nosed Reindeer": 17,
     "Sleigh Ride": 11,
@@ -104,10 +104,10 @@
     "when_i_am_older": 1,
     "in_summer": 3,
     "show_yourself": 3,
-    "frozen_heart": 2,
+    "frozen_heart": 3,
     "into_the_unknown": 2
    },
-   "totalRequests": 163,
+   "totalRequests": 165,
    "nights": {
     "2026-11-28": {
      "requests": {
@@ -889,22 +889,24 @@
     },
     "2026-12-11": {
      "requests": {
-      "Believer": 1
+      "Believer": 1,
+      "KPOP Demon Hunters": 1,
+      "Dance Mode": 1
      },
      "plays": {
-      "frozen_heart": 1,
+      "frozen_heart": 2,
       "do_you_want_to_build_a_snowman": 1,
       "in_summer": 1,
       "let_it_go": 1,
-      "PSA_Santa": 3,
+      "PSA_Santa": 4,
       "some_things_never_change": 1,
       "into_the_unknown": 1,
       "show_yourself": 1,
-      "Dance Mode": 1,
+      "Dance Mode": 2,
       "Encanto Compilation": 1,
       "Hot Chocolate": 1,
       "How Far I'll Go from Moana": 1,
-      "KPOP Demon Hunters": 1,
+      "KPOP Demon Hunters": 2,
       "Santa Shark": 1,
       "The Polar Express": 1,
       "You're Welcome": 1,
@@ -912,7 +914,7 @@
       "Pirates": 1,
       "Believer": 1
      },
-     "totalRequests": 1
+     "totalRequests": 3
     }
    }
   }
