@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T23:57:53Z",
+ "updated": "2026-12-11T00:08:08Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -8,14 +8,14 @@
     "Taylor Swift Compilation": 2,
     "Dance Mode": 18,
     "disney mashup": 6,
-    "The Greatest Show": 8,
+    "The Greatest Show": 9,
     "You're Welcome": 5,
     "Best of Frozen v2": 3,
     "9 to 5": 6,
     "Santa Shark": 8,
     "Little Drummer Boy": 3,
     "Best of Michael Jackson": 2,
-    "The Polar Express": 3,
+    "The Polar Express": 4,
     "let_it_go": 5,
     "Hot Chocolate": 3,
     "Dont stop the santa man": 4,
@@ -57,7 +57,7 @@
     "Best of Frozen v2": 17,
     "disney mashup": 18,
     "You're Welcome": 21,
-    "The Polar Express": 28,
+    "The Polar Express": 29,
     "Hot Chocolate": 30,
     "Encanto Compilation": 14,
     "Dance Mode": 31,
@@ -66,7 +66,7 @@
     "Sleigh Ride": 11,
     "Shake The Snow Globe": 14,
     "Taylor Swift Compilation": 11,
-    "The Greatest Show": 17,
+    "The Greatest Show": 18,
     "9 to 5": 12,
     "Magic": 15,
     "Dont stop the santa man": 19,
@@ -107,7 +107,7 @@
     "frozen_heart": 1,
     "into_the_unknown": 1
    },
-   "totalRequests": 159,
+   "totalRequests": 161,
    "nights": {
     "2026-11-28": {
      "requests": {
@@ -822,12 +822,13 @@
       "Step Into Christmas": 1,
       "KPOP Demon Hunters": 1,
       "How Far I'll Go from Moana": 1,
-      "The Greatest Show": 1,
+      "The Greatest Show": 2,
       "Candy Cane Lane": 1,
       "let_it_go": 1,
       "Rudolph The Red-Nosed Reindeer": 1,
       "You're Welcome": 1,
-      "do_you_want_to_build_a_snowman": 1
+      "do_you_want_to_build_a_snowman": 1,
+      "The Polar Express": 1
      },
      "plays": {
       "frozen_heart": 1,
@@ -845,9 +846,9 @@
       "How Far I'll Go from Moana": 2,
       "KPOP Demon Hunters": 2,
       "Santa Shark": 1,
-      "The Greatest Show": 1,
+      "The Greatest Show": 2,
       "Candy Cane Lane": 2,
-      "The Polar Express": 1,
+      "The Polar Express": 2,
       "You're Welcome": 2,
       "disney mashup": 1,
       "Kid On Christmas (Innovative Version)": 1,
@@ -863,7 +864,7 @@
       "Dont stop the santa man": 1,
       "Sleigh Ride": 1
      },
-     "totalRequests": 9
+     "totalRequests": 11
     }
    }
   }
