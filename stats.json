@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-11T23:57:20Z",
+ "updated": "2026-12-12T00:07:31Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
     "Feliz Navidad": 10,
     "All I Want for Christmas Is You": 12,
     "Taylor Swift Compilation": 2,
-    "Dance Mode": 20,
+    "Dance Mode": 21,
     "disney mashup": 6,
     "The Greatest Show": 9,
     "You're Welcome": 5,
@@ -21,7 +21,7 @@
     "Dont stop the santa man": 4,
     "Best of Star Wars Medley": 1,
     "Danger Zone": 3,
-    "do_you_want_to_build_a_snowman": 4,
+    "do_you_want_to_build_a_snowman": 5,
     "some_things_never_change": 3,
     "Gangnam Style": 3,
     "John William Mashup": 2,
@@ -54,7 +54,7 @@
     "KPOP Demon Hunters": 35,
     "Feliz Navidad": 20,
     "All I Want for Christmas Is You": 24,
-    "PSA_Santa": 172,
+    "PSA_Santa": 173,
     "Little Drummer Boy": 16,
     "Santa Shark": 21,
     "Best of Frozen v2": 17,
@@ -63,9 +63,9 @@
     "The Polar Express": 31,
     "Hot Chocolate": 32,
     "Encanto Compilation": 16,
-    "Dance Mode": 34,
+    "Dance Mode": 35,
     "Pirates": 18,
-    "Rudolph The Red-Nosed Reindeer": 17,
+    "Rudolph The Red-Nosed Reindeer": 18,
     "Sleigh Ride": 13,
     "Shake The Snow Globe": 14,
     "Taylor Swift Compilation": 12,
@@ -73,10 +73,10 @@
     "9 to 5": 13,
     "Magic": 16,
     "Dont stop the santa man": 20,
-    "What Christmas Means to Me": 12,
+    "What Christmas Means to Me": 13,
     "Merry Christmas": 15,
     "December": 14,
-    "Candy Cane Lane": 17,
+    "Candy Cane Lane": 18,
     "Step Into Christmas": 18,
     "Sounding Joy": 12,
     "Kid On Christmas (Innovative Version)": 17,
@@ -102,7 +102,7 @@
     "let_it_go": 7,
     "Best of Star Wars Medley": 9,
     "Cold Heart (PNAU Remix)": 10,
-    "do_you_want_to_build_a_snowman": 6,
+    "do_you_want_to_build_a_snowman": 7,
     "some_things_never_change": 5,
     "when_i_am_older": 2,
     "in_summer": 4,
@@ -110,7 +110,7 @@
     "frozen_heart": 3,
     "into_the_unknown": 2
    },
-   "totalRequests": 172,
+   "totalRequests": 174,
    "nights": {
     "2026-11-28": {
      "requests": {
@@ -894,24 +894,25 @@
      "requests": {
       "Believer": 1,
       "KPOP Demon Hunters": 1,
-      "Dance Mode": 2,
+      "Dance Mode": 3,
       "when_i_am_older": 1,
       "Sleigh Ride": 1,
       "Christmas Eve Sarajevo": 1,
       "Encanto Compilation": 1,
       "Pirates": 1,
-      "Queen Mashup": 1
+      "Queen Mashup": 1,
+      "do_you_want_to_build_a_snowman": 1
      },
      "plays": {
       "frozen_heart": 2,
-      "do_you_want_to_build_a_snowman": 2,
+      "do_you_want_to_build_a_snowman": 3,
       "in_summer": 2,
       "let_it_go": 1,
-      "PSA_Santa": 9,
+      "PSA_Santa": 10,
       "some_things_never_change": 1,
       "into_the_unknown": 1,
       "show_yourself": 1,
-      "Dance Mode": 3,
+      "Dance Mode": 4,
       "Encanto Compilation": 2,
       "Hot Chocolate": 1,
       "How Far I'll Go from Moana": 1,
@@ -931,9 +932,12 @@
       "Christmas Can can": 1,
       "when_i_am_older": 1,
       "Sleigh Ride": 2,
-      "Queen Mashup": 1
+      "Queen Mashup": 1,
+      "Rudolph The Red-Nosed Reindeer": 1,
+      "Candy Cane Lane": 1,
+      "What Christmas Means to Me": 1
      },
-     "totalRequests": 10
+     "totalRequests": 12
     }
    }
   }
