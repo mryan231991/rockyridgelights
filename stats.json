@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T22:46:29Z",
+ "updated": "2026-12-12T22:56:40Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -32,7 +32,7 @@
     "How Far I'll Go from Moana": 5,
     "when_i_am_older": 2,
     "Shake The Snow Globe": 2,
-    "Christmas Eve Sarajevo": 4,
+    "Christmas Eve Sarajevo": 5,
     "Shut Up and Dance": 1,
     "Magic": 2,
     "Candy Cane Lane": 3,
@@ -41,7 +41,7 @@
     "show_yourself": 1,
     "Rudolph The Red-Nosed Reindeer": 3,
     "Cold Heart (PNAU Remix)": 2,
-    "Best of Wicked Part 1 Medley - Final": 1,
+    "Best of Wicked Part 1 Medley - Final": 2,
     "Fireflies": 2,
     "Kid On Christmas (Innovative Version)": 2,
     "Step Into Christmas": 2,
@@ -54,7 +54,7 @@
     "KPOP Demon Hunters": 37,
     "Feliz Navidad": 20,
     "All I Want for Christmas Is You": 25,
-    "PSA_Santa": 183,
+    "PSA_Santa": 184,
     "Little Drummer Boy": 16,
     "Santa Shark": 22,
     "Best of Frozen v2": 17,
@@ -90,19 +90,19 @@
     "Don't Start Now": 11,
     "Shut Up and Dance": 12,
     "John William Mashup": 8,
-    "Best of Wicked Part 1 Medley - Final": 10,
+    "Best of Wicked Part 1 Medley - Final": 11,
     "Queen Mashup": 12,
     "Danger Zone": 14,
     "Lets Groove": 10,
     "Believer": 8,
-    "Christmas Eve Sarajevo": 14,
+    "Christmas Eve Sarajevo": 15,
     "Best of Michael Jackson": 11,
     "Gangnam Style": 12,
     "Fireflies": 13,
     "let_it_go": 8,
     "Best of Star Wars Medley": 10,
     "Cold Heart (PNAU Remix)": 11,
-    "do_you_want_to_build_a_snowman": 8,
+    "do_you_want_to_build_a_snowman": 9,
     "some_things_never_change": 6,
     "when_i_am_older": 2,
     "in_summer": 5,
@@ -110,7 +110,7 @@
     "frozen_heart": 5,
     "into_the_unknown": 3
    },
-   "totalRequests": 179,
+   "totalRequests": 181,
    "nights": {
     "2026-11-28": {
      "requests": {
@@ -965,13 +965,16 @@
      "totalRequests": 17
     },
     "2026-12-12": {
-     "requests": {},
+     "requests": {
+      "Christmas Eve Sarajevo": 1,
+      "Best of Wicked Part 1 Medley - Final": 1
+     },
      "plays": {
       "frozen_heart": 2,
-      "do_you_want_to_build_a_snowman": 1,
+      "do_you_want_to_build_a_snowman": 2,
       "in_summer": 1,
       "let_it_go": 1,
-      "PSA_Santa": 3,
+      "PSA_Santa": 4,
       "some_things_never_change": 1,
       "into_the_unknown": 1,
       "show_yourself": 1,
@@ -984,9 +987,11 @@
       "The Polar Express": 1,
       "You're Welcome": 1,
       "disney mashup": 1,
-      "Pirates": 1
+      "Pirates": 1,
+      "Christmas Eve Sarajevo": 1,
+      "Best of Wicked Part 1 Medley - Final": 1
      },
-     "totalRequests": 0
+     "totalRequests": 2
     }
    }
   }
