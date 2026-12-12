@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T01:39:08Z",
+ "updated": "2026-12-12T01:49:19Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -69,7 +69,7 @@
     "Sleigh Ride": 13,
     "Shake The Snow Globe": 14,
     "Taylor Swift Compilation": 12,
-    "The Greatest Show": 19,
+    "The Greatest Show": 20,
     "9 to 5": 14,
     "Magic": 17,
     "Dont stop the santa man": 20,
@@ -957,7 +957,8 @@
       "Cold Heart (PNAU Remix)": 1,
       "Uptown Funk": 1,
       "Fireflies": 1,
-      "Best of Wicked Part 1 Medley - Final": 1
+      "Best of Wicked Part 1 Medley - Final": 1,
+      "The Greatest Show": 1
      },
      "totalRequests": 17
     }
