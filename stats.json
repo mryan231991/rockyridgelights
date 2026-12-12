@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T01:49:19Z",
+ "updated": "2026-12-12T01:59:29Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -54,7 +54,7 @@
     "KPOP Demon Hunters": 36,
     "Feliz Navidad": 20,
     "All I Want for Christmas Is You": 25,
-    "PSA_Santa": 179,
+    "PSA_Santa": 180,
     "Little Drummer Boy": 16,
     "Santa Shark": 21,
     "Best of Frozen v2": 17,
@@ -87,16 +87,16 @@
     "You Make It Feel Like Christmas": 15,
     "Christmas Can can": 11,
     "Uptown Funk": 13,
-    "Don't Start Now": 10,
+    "Don't Start Now": 11,
     "Shut Up and Dance": 12,
     "John William Mashup": 8,
     "Best of Wicked Part 1 Medley - Final": 10,
     "Queen Mashup": 12,
     "Danger Zone": 14,
     "Lets Groove": 10,
-    "Believer": 7,
+    "Believer": 8,
     "Christmas Eve Sarajevo": 14,
-    "Best of Michael Jackson": 10,
+    "Best of Michael Jackson": 11,
     "Gangnam Style": 12,
     "Fireflies": 13,
     "let_it_go": 7,
@@ -912,7 +912,7 @@
       "do_you_want_to_build_a_snowman": 3,
       "in_summer": 2,
       "let_it_go": 1,
-      "PSA_Santa": 16,
+      "PSA_Santa": 17,
       "some_things_never_change": 1,
       "into_the_unknown": 1,
       "show_yourself": 1,
@@ -926,7 +926,7 @@
       "You're Welcome": 1,
       "disney mashup": 1,
       "Pirates": 3,
-      "Believer": 1,
+      "Believer": 2,
       "The Christmas Song": 1,
       "Dont stop the santa man": 1,
       "Christmas Eve Sarajevo": 2,
@@ -958,7 +958,9 @@
       "Uptown Funk": 1,
       "Fireflies": 1,
       "Best of Wicked Part 1 Medley - Final": 1,
-      "The Greatest Show": 1
+      "The Greatest Show": 1,
+      "Don't Start Now": 1,
+      "Best of Michael Jackson": 1
      },
      "totalRequests": 17
     }
