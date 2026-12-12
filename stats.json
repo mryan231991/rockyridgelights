@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T00:27:53Z",
+ "updated": "2026-12-12T00:38:03Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -19,8 +19,8 @@
     "let_it_go": 5,
     "Hot Chocolate": 3,
     "Dont stop the santa man": 4,
-    "Best of Star Wars Medley": 1,
-    "Danger Zone": 3,
+    "Best of Star Wars Medley": 2,
+    "Danger Zone": 4,
     "do_you_want_to_build_a_snowman": 5,
     "some_things_never_change": 3,
     "Gangnam Style": 3,
@@ -54,7 +54,7 @@
     "KPOP Demon Hunters": 35,
     "Feliz Navidad": 20,
     "All I Want for Christmas Is You": 24,
-    "PSA_Santa": 174,
+    "PSA_Santa": 175,
     "Little Drummer Boy": 16,
     "Santa Shark": 21,
     "Best of Frozen v2": 17,
@@ -78,7 +78,7 @@
     "December": 14,
     "Candy Cane Lane": 18,
     "Step Into Christmas": 19,
-    "Sounding Joy": 12,
+    "Sounding Joy": 13,
     "Kid On Christmas (Innovative Version)": 17,
     "The Christmas Song": 16,
     "It's Beginning To Look a Lot Like Christmas": 13,
@@ -92,7 +92,7 @@
     "John William Mashup": 8,
     "Best of Wicked Part 1 Medley - Final": 9,
     "Queen Mashup": 11,
-    "Danger Zone": 13,
+    "Danger Zone": 14,
     "Lets Groove": 9,
     "Believer": 7,
     "Christmas Eve Sarajevo": 14,
@@ -100,7 +100,7 @@
     "Gangnam Style": 11,
     "Fireflies": 12,
     "let_it_go": 7,
-    "Best of Star Wars Medley": 9,
+    "Best of Star Wars Medley": 10,
     "Cold Heart (PNAU Remix)": 10,
     "do_you_want_to_build_a_snowman": 7,
     "some_things_never_change": 5,
@@ -110,7 +110,7 @@
     "frozen_heart": 3,
     "into_the_unknown": 2
    },
-   "totalRequests": 175,
+   "totalRequests": 177,
    "nights": {
     "2026-11-28": {
      "requests": {
@@ -902,14 +902,16 @@
       "Pirates": 1,
       "Queen Mashup": 1,
       "do_you_want_to_build_a_snowman": 1,
-      "Step Into Christmas": 1
+      "Step Into Christmas": 1,
+      "Best of Star Wars Medley": 1,
+      "Danger Zone": 1
      },
      "plays": {
       "frozen_heart": 2,
       "do_you_want_to_build_a_snowman": 3,
       "in_summer": 2,
       "let_it_go": 1,
-      "PSA_Santa": 11,
+      "PSA_Santa": 12,
       "some_things_never_change": 1,
       "into_the_unknown": 1,
       "show_yourself": 1,
@@ -940,9 +942,12 @@
       "Light Of Christmas": 1,
       "Magic": 1,
       "It's Beginning To Look a Lot Like Christmas": 1,
-      "Merry Christmas": 1
+      "Merry Christmas": 1,
+      "Best of Star Wars Medley": 1,
+      "Danger Zone": 1,
+      "Sounding Joy": 1
      },
-     "totalRequests": 13
+     "totalRequests": 15
     }
    }
   }
