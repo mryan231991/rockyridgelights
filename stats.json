@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T00:17:42Z",
+ "updated": "2026-12-12T00:27:53Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -44,7 +44,7 @@
     "Best of Wicked Part 1 Medley - Final": 1,
     "Fireflies": 1,
     "Kid On Christmas (Innovative Version)": 2,
-    "Step Into Christmas": 1,
+    "Step Into Christmas": 2,
     "Sleigh Ride": 1,
     "Encanto Compilation": 1,
     "Queen Mashup": 1
@@ -54,7 +54,7 @@
     "KPOP Demon Hunters": 35,
     "Feliz Navidad": 20,
     "All I Want for Christmas Is You": 24,
-    "PSA_Santa": 173,
+    "PSA_Santa": 174,
     "Little Drummer Boy": 16,
     "Santa Shark": 21,
     "Best of Frozen v2": 17,
@@ -74,10 +74,10 @@
     "Magic": 17,
     "Dont stop the santa man": 20,
     "What Christmas Means to Me": 13,
-    "Merry Christmas": 15,
+    "Merry Christmas": 16,
     "December": 14,
     "Candy Cane Lane": 18,
-    "Step Into Christmas": 18,
+    "Step Into Christmas": 19,
     "Sounding Joy": 12,
     "Kid On Christmas (Innovative Version)": 17,
     "The Christmas Song": 16,
@@ -110,7 +110,7 @@
     "frozen_heart": 3,
     "into_the_unknown": 2
    },
-   "totalRequests": 174,
+   "totalRequests": 175,
    "nights": {
     "2026-11-28": {
      "requests": {
@@ -901,14 +901,15 @@
       "Encanto Compilation": 1,
       "Pirates": 1,
       "Queen Mashup": 1,
-      "do_you_want_to_build_a_snowman": 1
+      "do_you_want_to_build_a_snowman": 1,
+      "Step Into Christmas": 1
      },
      "plays": {
       "frozen_heart": 2,
       "do_you_want_to_build_a_snowman": 3,
       "in_summer": 2,
       "let_it_go": 1,
-      "PSA_Santa": 10,
+      "PSA_Santa": 11,
       "some_things_never_change": 1,
       "into_the_unknown": 1,
       "show_yourself": 1,
@@ -926,7 +927,7 @@
       "The Christmas Song": 1,
       "Dont stop the santa man": 1,
       "Christmas Eve Sarajevo": 2,
-      "Step Into Christmas": 1,
+      "Step Into Christmas": 2,
       "December": 1,
       "Little Drummer Boy": 1,
       "Christmas Can can": 1,
@@ -938,9 +939,10 @@
       "What Christmas Means to Me": 1,
       "Light Of Christmas": 1,
       "Magic": 1,
-      "It's Beginning To Look a Lot Like Christmas": 1
+      "It's Beginning To Look a Lot Like Christmas": 1,
+      "Merry Christmas": 1
      },
-     "totalRequests": 12
+     "totalRequests": 13
     }
    }
   }
