@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-12T23:37:22Z",
+ "updated": "2026-12-12T23:47:32Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
     "Feliz Navidad": 10,
     "All I Want for Christmas Is You": 13,
-    "Taylor Swift Compilation": 2,
+    "Taylor Swift Compilation": 3,
     "Dance Mode": 22,
     "disney mashup": 6,
     "The Greatest Show": 9,
@@ -69,7 +69,7 @@
     "Rudolph The Red-Nosed Reindeer": 19,
     "Sleigh Ride": 14,
     "Shake The Snow Globe": 14,
-    "Taylor Swift Compilation": 12,
+    "Taylor Swift Compilation": 13,
     "The Greatest Show": 20,
     "9 to 5": 14,
     "Magic": 17,
@@ -111,7 +111,7 @@
     "frozen_heart": 5,
     "into_the_unknown": 3
    },
-   "totalRequests": 190,
+   "totalRequests": 191,
    "nights": {
     "2026-11-28": {
      "requests": {
@@ -976,7 +976,8 @@
       "Rudolph The Red-Nosed Reindeer": 1,
       "Uptown Funk": 1,
       "Dance Mode": 1,
-      "Hot Chocolate": 1
+      "Hot Chocolate": 1,
+      "Taylor Swift Compilation": 1
      },
      "plays": {
       "frozen_heart": 2,
@@ -1005,9 +1006,10 @@
       "The Christmas Song": 1,
       "Lets Groove": 1,
       "Rudolph The Red-Nosed Reindeer": 1,
-      "Uptown Funk": 1
+      "Uptown Funk": 1,
+      "Taylor Swift Compilation": 1
      },
-     "totalRequests": 11
+     "totalRequests": 12
     }
    }
   }
