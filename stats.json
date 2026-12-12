@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T00:58:24Z",
+ "updated": "2026-12-12T01:08:35Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -54,7 +54,7 @@
     "KPOP Demon Hunters": 35,
     "Feliz Navidad": 20,
     "All I Want for Christmas Is You": 25,
-    "PSA_Santa": 176,
+    "PSA_Santa": 177,
     "Little Drummer Boy": 16,
     "Santa Shark": 21,
     "Best of Frozen v2": 17,
@@ -93,11 +93,11 @@
     "Best of Wicked Part 1 Medley - Final": 9,
     "Queen Mashup": 11,
     "Danger Zone": 14,
-    "Lets Groove": 9,
+    "Lets Groove": 10,
     "Believer": 7,
     "Christmas Eve Sarajevo": 14,
     "Best of Michael Jackson": 10,
-    "Gangnam Style": 11,
+    "Gangnam Style": 12,
     "Fireflies": 12,
     "let_it_go": 7,
     "Best of Star Wars Medley": 10,
@@ -911,7 +911,7 @@
       "do_you_want_to_build_a_snowman": 3,
       "in_summer": 2,
       "let_it_go": 1,
-      "PSA_Santa": 13,
+      "PSA_Santa": 14,
       "some_things_never_change": 1,
       "into_the_unknown": 1,
       "show_yourself": 1,
@@ -949,7 +949,9 @@
       "Kid On Christmas (Innovative Version)": 1,
       "Noel (He Is Born)": 1,
       "You Make It Feel Like Christmas": 1,
-      "All I Want for Christmas Is You": 1
+      "All I Want for Christmas Is You": 1,
+      "Lets Groove": 1,
+      "Gangnam Style": 1
      },
      "totalRequests": 15
     }
