@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-12T23:27:11Z",
+ "updated": "2026-12-12T23:37:22Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
     "Feliz Navidad": 10,
     "All I Want for Christmas Is You": 13,
     "Taylor Swift Compilation": 2,
-    "Dance Mode": 21,
+    "Dance Mode": 22,
     "disney mashup": 6,
     "The Greatest Show": 9,
     "You're Welcome": 5,
@@ -17,7 +17,7 @@
     "Best of Michael Jackson": 2,
     "The Polar Express": 4,
     "let_it_go": 5,
-    "Hot Chocolate": 3,
+    "Hot Chocolate": 4,
     "Dont stop the santa man": 4,
     "Best of Star Wars Medley": 2,
     "Danger Zone": 4,
@@ -41,7 +41,7 @@
     "show_yourself": 1,
     "Rudolph The Red-Nosed Reindeer": 4,
     "Cold Heart (PNAU Remix)": 2,
-    "Best of Wicked Part 1 Medley - Final": 2,
+    "Best of Wicked Part 1 Medley - Final": 3,
     "Fireflies": 2,
     "Kid On Christmas (Innovative Version)": 2,
     "Step Into Christmas": 2,
@@ -55,16 +55,16 @@
     "KPOP Demon Hunters": 37,
     "Feliz Navidad": 20,
     "All I Want for Christmas Is You": 25,
-    "PSA_Santa": 186,
+    "PSA_Santa": 187,
     "Little Drummer Boy": 16,
     "Santa Shark": 23,
     "Best of Frozen v2": 17,
     "disney mashup": 20,
     "You're Welcome": 23,
     "The Polar Express": 33,
-    "Hot Chocolate": 34,
+    "Hot Chocolate": 35,
     "Encanto Compilation": 17,
-    "Dance Mode": 36,
+    "Dance Mode": 37,
     "Pirates": 20,
     "Rudolph The Red-Nosed Reindeer": 19,
     "Sleigh Ride": 14,
@@ -91,7 +91,7 @@
     "Don't Start Now": 11,
     "Shut Up and Dance": 12,
     "John William Mashup": 8,
-    "Best of Wicked Part 1 Medley - Final": 11,
+    "Best of Wicked Part 1 Medley - Final": 12,
     "Queen Mashup": 12,
     "Danger Zone": 14,
     "Lets Groove": 11,
@@ -111,7 +111,7 @@
     "frozen_heart": 5,
     "into_the_unknown": 3
    },
-   "totalRequests": 187,
+   "totalRequests": 190,
    "nights": {
     "2026-11-28": {
      "requests": {
@@ -968,26 +968,28 @@
     "2026-12-12": {
      "requests": {
       "Christmas Eve Sarajevo": 1,
-      "Best of Wicked Part 1 Medley - Final": 1,
+      "Best of Wicked Part 1 Medley - Final": 2,
       "All I Want for Christmas Is You": 1,
       "Candy Cane Lane": 1,
       "Santa Shark": 1,
       "Lets Groove": 1,
       "Rudolph The Red-Nosed Reindeer": 1,
-      "Uptown Funk": 1
+      "Uptown Funk": 1,
+      "Dance Mode": 1,
+      "Hot Chocolate": 1
      },
      "plays": {
       "frozen_heart": 2,
       "do_you_want_to_build_a_snowman": 2,
       "in_summer": 1,
       "let_it_go": 1,
-      "PSA_Santa": 6,
+      "PSA_Santa": 7,
       "some_things_never_change": 1,
       "into_the_unknown": 1,
       "show_yourself": 1,
-      "Dance Mode": 1,
+      "Dance Mode": 2,
       "Encanto Compilation": 1,
-      "Hot Chocolate": 1,
+      "Hot Chocolate": 2,
       "How Far I'll Go from Moana": 1,
       "KPOP Demon Hunters": 1,
       "Santa Shark": 2,
@@ -996,7 +998,7 @@
       "disney mashup": 1,
       "Pirates": 1,
       "Christmas Eve Sarajevo": 1,
-      "Best of Wicked Part 1 Medley - Final": 1,
+      "Best of Wicked Part 1 Medley - Final": 2,
       "Light Of Christmas": 1,
       "Candy Cane Lane": 1,
       "Sleigh Ride": 1,
@@ -1005,7 +1007,7 @@
       "Rudolph The Red-Nosed Reindeer": 1,
       "Uptown Funk": 1
      },
-     "totalRequests": 8
+     "totalRequests": 11
     }
    }
   }
