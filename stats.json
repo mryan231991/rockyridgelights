@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T01:18:46Z",
+ "updated": "2026-12-12T01:28:57Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -42,7 +42,7 @@
     "Rudolph The Red-Nosed Reindeer": 3,
     "Cold Heart (PNAU Remix)": 2,
     "Best of Wicked Part 1 Medley - Final": 1,
-    "Fireflies": 1,
+    "Fireflies": 2,
     "Kid On Christmas (Innovative Version)": 2,
     "Step Into Christmas": 2,
     "Sleigh Ride": 1,
@@ -54,7 +54,7 @@
     "KPOP Demon Hunters": 35,
     "Feliz Navidad": 20,
     "All I Want for Christmas Is You": 25,
-    "PSA_Santa": 177,
+    "PSA_Santa": 178,
     "Little Drummer Boy": 16,
     "Santa Shark": 21,
     "Best of Frozen v2": 17,
@@ -86,7 +86,7 @@
     "Noel (He Is Born)": 12,
     "You Make It Feel Like Christmas": 15,
     "Christmas Can can": 11,
-    "Uptown Funk": 12,
+    "Uptown Funk": 13,
     "Don't Start Now": 10,
     "Shut Up and Dance": 12,
     "John William Mashup": 8,
@@ -98,7 +98,7 @@
     "Christmas Eve Sarajevo": 14,
     "Best of Michael Jackson": 10,
     "Gangnam Style": 12,
-    "Fireflies": 12,
+    "Fireflies": 13,
     "let_it_go": 7,
     "Best of Star Wars Medley": 10,
     "Cold Heart (PNAU Remix)": 11,
@@ -110,7 +110,7 @@
     "frozen_heart": 3,
     "into_the_unknown": 2
    },
-   "totalRequests": 177,
+   "totalRequests": 178,
    "nights": {
     "2026-11-28": {
      "requests": {
@@ -904,14 +904,15 @@
       "do_you_want_to_build_a_snowman": 1,
       "Step Into Christmas": 1,
       "Best of Star Wars Medley": 1,
-      "Danger Zone": 1
+      "Danger Zone": 1,
+      "Fireflies": 1
      },
      "plays": {
       "frozen_heart": 2,
       "do_you_want_to_build_a_snowman": 3,
       "in_summer": 2,
       "let_it_go": 1,
-      "PSA_Santa": 14,
+      "PSA_Santa": 15,
       "some_things_never_change": 1,
       "into_the_unknown": 1,
       "show_yourself": 1,
@@ -953,9 +954,11 @@
       "Lets Groove": 1,
       "Gangnam Style": 1,
       "9 to 5": 1,
-      "Cold Heart (PNAU Remix)": 1
+      "Cold Heart (PNAU Remix)": 1,
+      "Uptown Funk": 1,
+      "Fireflies": 1
      },
-     "totalRequests": 15
+     "totalRequests": 16
     }
    }
   }
