@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T01:08:35Z",
+ "updated": "2026-12-12T01:18:46Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -70,7 +70,7 @@
     "Shake The Snow Globe": 14,
     "Taylor Swift Compilation": 12,
     "The Greatest Show": 19,
-    "9 to 5": 13,
+    "9 to 5": 14,
     "Magic": 17,
     "Dont stop the santa man": 20,
     "What Christmas Means to Me": 13,
@@ -91,7 +91,7 @@
     "Shut Up and Dance": 12,
     "John William Mashup": 8,
     "Best of Wicked Part 1 Medley - Final": 9,
-    "Queen Mashup": 11,
+    "Queen Mashup": 12,
     "Danger Zone": 14,
     "Lets Groove": 10,
     "Believer": 7,
@@ -101,7 +101,7 @@
     "Fireflies": 12,
     "let_it_go": 7,
     "Best of Star Wars Medley": 10,
-    "Cold Heart (PNAU Remix)": 10,
+    "Cold Heart (PNAU Remix)": 11,
     "do_you_want_to_build_a_snowman": 7,
     "some_things_never_change": 5,
     "when_i_am_older": 2,
@@ -935,7 +935,7 @@
       "Christmas Can can": 1,
       "when_i_am_older": 1,
       "Sleigh Ride": 2,
-      "Queen Mashup": 1,
+      "Queen Mashup": 2,
       "Rudolph The Red-Nosed Reindeer": 1,
       "Candy Cane Lane": 1,
       "What Christmas Means to Me": 1,
@@ -951,7 +951,9 @@
       "You Make It Feel Like Christmas": 1,
       "All I Want for Christmas Is You": 1,
       "Lets Groove": 1,
-      "Gangnam Style": 1
+      "Gangnam Style": 1,
+      "9 to 5": 1,
+      "Cold Heart (PNAU Remix)": 1
      },
      "totalRequests": 15
     }
