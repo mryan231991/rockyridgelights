@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T23:47:32Z",
+ "updated": "2026-12-12T23:57:43Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -12,7 +12,7 @@
     "You're Welcome": 5,
     "Best of Frozen v2": 3,
     "9 to 5": 6,
-    "Santa Shark": 9,
+    "Santa Shark": 10,
     "Little Drummer Boy": 3,
     "Best of Michael Jackson": 2,
     "The Polar Express": 4,
@@ -55,9 +55,9 @@
     "KPOP Demon Hunters": 37,
     "Feliz Navidad": 20,
     "All I Want for Christmas Is You": 25,
-    "PSA_Santa": 187,
+    "PSA_Santa": 188,
     "Little Drummer Boy": 16,
-    "Santa Shark": 23,
+    "Santa Shark": 24,
     "Best of Frozen v2": 17,
     "disney mashup": 20,
     "You're Welcome": 23,
@@ -66,18 +66,18 @@
     "Encanto Compilation": 17,
     "Dance Mode": 37,
     "Pirates": 20,
-    "Rudolph The Red-Nosed Reindeer": 19,
+    "Rudolph The Red-Nosed Reindeer": 20,
     "Sleigh Ride": 14,
     "Shake The Snow Globe": 14,
     "Taylor Swift Compilation": 13,
     "The Greatest Show": 20,
     "9 to 5": 14,
     "Magic": 17,
-    "Dont stop the santa man": 20,
+    "Dont stop the santa man": 21,
     "What Christmas Means to Me": 13,
     "Merry Christmas": 16,
     "December": 14,
-    "Candy Cane Lane": 19,
+    "Candy Cane Lane": 20,
     "Step Into Christmas": 19,
     "Sounding Joy": 13,
     "Kid On Christmas (Innovative Version)": 18,
@@ -111,7 +111,7 @@
     "frozen_heart": 5,
     "into_the_unknown": 3
    },
-   "totalRequests": 191,
+   "totalRequests": 192,
    "nights": {
     "2026-11-28": {
      "requests": {
@@ -971,7 +971,7 @@
       "Best of Wicked Part 1 Medley - Final": 2,
       "All I Want for Christmas Is You": 1,
       "Candy Cane Lane": 1,
-      "Santa Shark": 1,
+      "Santa Shark": 2,
       "Lets Groove": 1,
       "Rudolph The Red-Nosed Reindeer": 1,
       "Uptown Funk": 1,
@@ -984,7 +984,7 @@
       "do_you_want_to_build_a_snowman": 2,
       "in_summer": 1,
       "let_it_go": 1,
-      "PSA_Santa": 7,
+      "PSA_Santa": 8,
       "some_things_never_change": 1,
       "into_the_unknown": 1,
       "show_yourself": 1,
@@ -993,7 +993,7 @@
       "Hot Chocolate": 2,
       "How Far I'll Go from Moana": 1,
       "KPOP Demon Hunters": 1,
-      "Santa Shark": 2,
+      "Santa Shark": 3,
       "The Polar Express": 1,
       "You're Welcome": 1,
       "disney mashup": 1,
@@ -1001,15 +1001,16 @@
       "Christmas Eve Sarajevo": 1,
       "Best of Wicked Part 1 Medley - Final": 2,
       "Light Of Christmas": 1,
-      "Candy Cane Lane": 1,
+      "Candy Cane Lane": 2,
       "Sleigh Ride": 1,
       "The Christmas Song": 1,
       "Lets Groove": 1,
-      "Rudolph The Red-Nosed Reindeer": 1,
+      "Rudolph The Red-Nosed Reindeer": 2,
       "Uptown Funk": 1,
-      "Taylor Swift Compilation": 1
+      "Taylor Swift Compilation": 1,
+      "Dont stop the santa man": 1
      },
-     "totalRequests": 12
+     "totalRequests": 13
     }
    }
   }
