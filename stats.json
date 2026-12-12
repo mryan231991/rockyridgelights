@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T00:38:03Z",
+ "updated": "2026-12-12T00:48:14Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -60,7 +60,7 @@
     "Best of Frozen v2": 17,
     "disney mashup": 19,
     "You're Welcome": 22,
-    "The Polar Express": 31,
+    "The Polar Express": 32,
     "Hot Chocolate": 32,
     "Encanto Compilation": 16,
     "Dance Mode": 35,
@@ -79,7 +79,7 @@
     "Candy Cane Lane": 18,
     "Step Into Christmas": 19,
     "Sounding Joy": 13,
-    "Kid On Christmas (Innovative Version)": 17,
+    "Kid On Christmas (Innovative Version)": 18,
     "The Christmas Song": 16,
     "It's Beginning To Look a Lot Like Christmas": 13,
     "Light Of Christmas": 14,
@@ -921,7 +921,7 @@
       "How Far I'll Go from Moana": 1,
       "KPOP Demon Hunters": 2,
       "Santa Shark": 1,
-      "The Polar Express": 1,
+      "The Polar Express": 2,
       "You're Welcome": 1,
       "disney mashup": 1,
       "Pirates": 2,
@@ -945,7 +945,8 @@
       "Merry Christmas": 1,
       "Best of Star Wars Medley": 1,
       "Danger Zone": 1,
-      "Sounding Joy": 1
+      "Sounding Joy": 1,
+      "Kid On Christmas (Innovative Version)": 1
      },
      "totalRequests": 15
     }
