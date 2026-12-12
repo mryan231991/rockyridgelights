@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T23:06:50Z",
+ "updated": "2026-12-12T23:17:01Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -12,7 +12,7 @@
     "You're Welcome": 5,
     "Best of Frozen v2": 3,
     "9 to 5": 6,
-    "Santa Shark": 8,
+    "Santa Shark": 9,
     "Little Drummer Boy": 3,
     "Best of Michael Jackson": 2,
     "The Polar Express": 4,
@@ -54,9 +54,9 @@
     "KPOP Demon Hunters": 37,
     "Feliz Navidad": 20,
     "All I Want for Christmas Is You": 25,
-    "PSA_Santa": 184,
+    "PSA_Santa": 185,
     "Little Drummer Boy": 16,
-    "Santa Shark": 22,
+    "Santa Shark": 23,
     "Best of Frozen v2": 17,
     "disney mashup": 20,
     "You're Welcome": 23,
@@ -66,7 +66,7 @@
     "Dance Mode": 36,
     "Pirates": 20,
     "Rudolph The Red-Nosed Reindeer": 18,
-    "Sleigh Ride": 13,
+    "Sleigh Ride": 14,
     "Shake The Snow Globe": 14,
     "Taylor Swift Compilation": 12,
     "The Greatest Show": 20,
@@ -80,7 +80,7 @@
     "Step Into Christmas": 19,
     "Sounding Joy": 13,
     "Kid On Christmas (Innovative Version)": 18,
-    "The Christmas Song": 16,
+    "The Christmas Song": 17,
     "It's Beginning To Look a Lot Like Christmas": 13,
     "Light Of Christmas": 15,
     "Noel (He Is Born)": 12,
@@ -110,7 +110,7 @@
     "frozen_heart": 5,
     "into_the_unknown": 3
    },
-   "totalRequests": 183,
+   "totalRequests": 184,
    "nights": {
     "2026-11-28": {
      "requests": {
@@ -969,14 +969,15 @@
       "Christmas Eve Sarajevo": 1,
       "Best of Wicked Part 1 Medley - Final": 1,
       "All I Want for Christmas Is You": 1,
-      "Candy Cane Lane": 1
+      "Candy Cane Lane": 1,
+      "Santa Shark": 1
      },
      "plays": {
       "frozen_heart": 2,
       "do_you_want_to_build_a_snowman": 2,
       "in_summer": 1,
       "let_it_go": 1,
-      "PSA_Santa": 4,
+      "PSA_Santa": 5,
       "some_things_never_change": 1,
       "into_the_unknown": 1,
       "show_yourself": 1,
@@ -985,7 +986,7 @@
       "Hot Chocolate": 1,
       "How Far I'll Go from Moana": 1,
       "KPOP Demon Hunters": 1,
-      "Santa Shark": 1,
+      "Santa Shark": 2,
       "The Polar Express": 1,
       "You're Welcome": 1,
       "disney mashup": 1,
@@ -993,9 +994,11 @@
       "Christmas Eve Sarajevo": 1,
       "Best of Wicked Part 1 Medley - Final": 1,
       "Light Of Christmas": 1,
-      "Candy Cane Lane": 1
+      "Candy Cane Lane": 1,
+      "Sleigh Ride": 1,
+      "The Christmas Song": 1
      },
-     "totalRequests": 4
+     "totalRequests": 5
     }
    }
   }
