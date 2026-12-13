@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T22:36:29Z",
+ "updated": "2026-12-13T22:46:41Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -59,13 +59,13 @@
     "Little Drummer Boy": 16,
     "Santa Shark": 25,
     "Best of Frozen v2": 17,
-    "disney mashup": 21,
-    "You're Welcome": 24,
+    "disney mashup": 22,
+    "You're Welcome": 25,
     "The Polar Express": 35,
     "Hot Chocolate": 36,
     "Encanto Compilation": 18,
     "Dance Mode": 39,
-    "Pirates": 21,
+    "Pirates": 22,
     "Rudolph The Red-Nosed Reindeer": 23,
     "Sleigh Ride": 14,
     "Shake The Snow Globe": 14,
@@ -108,7 +108,7 @@
     "when_i_am_older": 2,
     "in_summer": 7,
     "show_yourself": 5,
-    "frozen_heart": 6,
+    "frozen_heart": 7,
     "into_the_unknown": 4
    },
    "totalRequests": 217,
@@ -1041,7 +1041,7 @@
     "2026-12-13": {
      "requests": {},
      "plays": {
-      "frozen_heart": 1,
+      "frozen_heart": 2,
       "do_you_want_to_build_a_snowman": 1,
       "in_summer": 1,
       "let_it_go": 1,
@@ -1055,7 +1055,10 @@
       "How Far I'll Go from Moana": 1,
       "KPOP Demon Hunters": 1,
       "Santa Shark": 1,
-      "The Polar Express": 1
+      "The Polar Express": 1,
+      "You're Welcome": 1,
+      "disney mashup": 1,
+      "Pirates": 1
      },
      "totalRequests": 0
     }
