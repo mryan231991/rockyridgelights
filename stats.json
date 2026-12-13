@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T23:27:24Z",
+ "updated": "2026-12-13T23:37:34Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -54,7 +54,7 @@
     "How Far I'll Go from Moana": 22,
     "KPOP Demon Hunters": 39,
     "Feliz Navidad": 22,
-    "All I Want for Christmas Is You": 26,
+    "All I Want for Christmas Is You": 27,
     "PSA_Santa": 204,
     "Little Drummer Boy": 17,
     "Santa Shark": 25,
@@ -62,7 +62,7 @@
     "disney mashup": 22,
     "You're Welcome": 25,
     "The Polar Express": 35,
-    "Hot Chocolate": 36,
+    "Hot Chocolate": 37,
     "Encanto Compilation": 19,
     "Dance Mode": 40,
     "Pirates": 22,
@@ -77,7 +77,7 @@
     "What Christmas Means to Me": 13,
     "Merry Christmas": 16,
     "December": 16,
-    "Candy Cane Lane": 20,
+    "Candy Cane Lane": 21,
     "Step Into Christmas": 19,
     "Sounding Joy": 14,
     "Kid On Christmas (Innovative Version)": 19,
@@ -1051,7 +1051,7 @@
       "show_yourself": 2,
       "Dance Mode": 2,
       "Encanto Compilation": 2,
-      "Hot Chocolate": 1,
+      "Hot Chocolate": 2,
       "How Far I'll Go from Moana": 1,
       "KPOP Demon Hunters": 1,
       "Santa Shark": 1,
@@ -1064,7 +1064,9 @@
       "Little Drummer Boy": 1,
       "Sleigh Ride": 1,
       "December": 1,
-      "Christmas Can can": 1
+      "Christmas Can can": 1,
+      "Candy Cane Lane": 1,
+      "All I Want for Christmas Is You": 1
      },
      "totalRequests": 0
     }
