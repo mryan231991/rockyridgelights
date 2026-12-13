@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T23:07:02Z",
+ "updated": "2026-12-13T23:17:13Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -56,7 +56,7 @@
     "Feliz Navidad": 22,
     "All I Want for Christmas Is You": 26,
     "PSA_Santa": 203,
-    "Little Drummer Boy": 16,
+    "Little Drummer Boy": 17,
     "Santa Shark": 25,
     "Best of Frozen v2": 17,
     "disney mashup": 22,
@@ -84,7 +84,7 @@
     "The Christmas Song": 17,
     "It's Beginning To Look a Lot Like Christmas": 13,
     "Light Of Christmas": 15,
-    "Noel (He Is Born)": 12,
+    "Noel (He Is Born)": 13,
     "You Make It Feel Like Christmas": 15,
     "Christmas Can can": 12,
     "Uptown Funk": 16,
@@ -1059,7 +1059,9 @@
       "You're Welcome": 1,
       "disney mashup": 1,
       "Pirates": 1,
-      "Sounding Joy": 1
+      "Sounding Joy": 1,
+      "Noel (He Is Born)": 1,
+      "Little Drummer Boy": 1
      },
      "totalRequests": 0
     }
