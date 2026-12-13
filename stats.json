@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-13T00:38:27Z",
+ "updated": "2026-12-13T00:48:38Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
     "Feliz Navidad": 11,
-    "All I Want for Christmas Is You": 13,
+    "All I Want for Christmas Is You": 14,
     "Taylor Swift Compilation": 3,
     "Dance Mode": 22,
     "disney mashup": 6,
@@ -21,7 +21,7 @@
     "Dont stop the santa man": 4,
     "Best of Star Wars Medley": 2,
     "Danger Zone": 5,
-    "do_you_want_to_build_a_snowman": 5,
+    "do_you_want_to_build_a_snowman": 6,
     "some_things_never_change": 3,
     "Gangnam Style": 3,
     "John William Mashup": 2,
@@ -54,8 +54,8 @@
     "How Far I'll Go from Moana": 21,
     "KPOP Demon Hunters": 37,
     "Feliz Navidad": 21,
-    "All I Want for Christmas Is You": 25,
-    "PSA_Santa": 191,
+    "All I Want for Christmas Is You": 26,
+    "PSA_Santa": 193,
     "Little Drummer Boy": 16,
     "Santa Shark": 24,
     "Best of Frozen v2": 17,
@@ -76,7 +76,7 @@
     "Dont stop the santa man": 21,
     "What Christmas Means to Me": 13,
     "Merry Christmas": 16,
-    "December": 14,
+    "December": 15,
     "Candy Cane Lane": 20,
     "Step Into Christmas": 19,
     "Sounding Joy": 13,
@@ -103,7 +103,7 @@
     "let_it_go": 9,
     "Best of Star Wars Medley": 10,
     "Cold Heart (PNAU Remix)": 11,
-    "do_you_want_to_build_a_snowman": 9,
+    "do_you_want_to_build_a_snowman": 10,
     "some_things_never_change": 6,
     "when_i_am_older": 2,
     "in_summer": 5,
@@ -111,7 +111,7 @@
     "frozen_heart": 5,
     "into_the_unknown": 3
    },
-   "totalRequests": 200,
+   "totalRequests": 202,
    "nights": {
     "2026-11-28": {
      "requests": {
@@ -969,7 +969,7 @@
      "requests": {
       "Christmas Eve Sarajevo": 1,
       "Best of Wicked Part 1 Medley - Final": 2,
-      "All I Want for Christmas Is You": 1,
+      "All I Want for Christmas Is You": 2,
       "Candy Cane Lane": 1,
       "Santa Shark": 2,
       "Lets Groove": 1,
@@ -983,14 +983,15 @@
       "9 to 5": 1,
       "Danger Zone": 1,
       "let_it_go": 1,
-      "Queen Mashup": 1
+      "Queen Mashup": 1,
+      "do_you_want_to_build_a_snowman": 1
      },
      "plays": {
       "frozen_heart": 2,
-      "do_you_want_to_build_a_snowman": 2,
+      "do_you_want_to_build_a_snowman": 3,
       "in_summer": 1,
       "let_it_go": 2,
-      "PSA_Santa": 11,
+      "PSA_Santa": 13,
       "some_things_never_change": 1,
       "into_the_unknown": 1,
       "show_yourself": 1,
@@ -1021,9 +1022,11 @@
       "Best of Michael Jackson": 1,
       "9 to 5": 1,
       "Danger Zone": 1,
-      "Queen Mashup": 1
+      "Queen Mashup": 1,
+      "December": 1,
+      "All I Want for Christmas Is You": 1
      },
-     "totalRequests": 21
+     "totalRequests": 23
     }
    }
   }
