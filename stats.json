@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T00:58:49Z",
+ "updated": "2026-12-13T01:09:00Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -7,11 +7,11 @@
     "All I Want for Christmas Is You": 14,
     "Taylor Swift Compilation": 3,
     "Dance Mode": 23,
-    "disney mashup": 6,
-    "The Greatest Show": 9,
+    "disney mashup": 7,
+    "The Greatest Show": 10,
     "You're Welcome": 6,
     "Best of Frozen v2": 3,
-    "9 to 5": 7,
+    "9 to 5": 8,
     "Santa Shark": 10,
     "Little Drummer Boy": 3,
     "Best of Michael Jackson": 3,
@@ -55,11 +55,11 @@
     "KPOP Demon Hunters": 37,
     "Feliz Navidad": 22,
     "All I Want for Christmas Is You": 26,
-    "PSA_Santa": 194,
+    "PSA_Santa": 195,
     "Little Drummer Boy": 16,
     "Santa Shark": 24,
     "Best of Frozen v2": 17,
-    "disney mashup": 20,
+    "disney mashup": 21,
     "You're Welcome": 24,
     "The Polar Express": 33,
     "Hot Chocolate": 35,
@@ -70,8 +70,8 @@
     "Sleigh Ride": 14,
     "Shake The Snow Globe": 14,
     "Taylor Swift Compilation": 13,
-    "The Greatest Show": 20,
-    "9 to 5": 15,
+    "The Greatest Show": 21,
+    "9 to 5": 16,
     "Magic": 17,
     "Dont stop the santa man": 21,
     "What Christmas Means to Me": 13,
@@ -111,7 +111,7 @@
     "frozen_heart": 5,
     "into_the_unknown": 3
    },
-   "totalRequests": 207,
+   "totalRequests": 210,
    "nights": {
     "2026-11-28": {
      "requests": {
@@ -980,20 +980,22 @@
       "Taylor Swift Compilation": 1,
       "Feliz Navidad": 2,
       "Best of Michael Jackson": 1,
-      "9 to 5": 1,
+      "9 to 5": 2,
       "Danger Zone": 1,
       "let_it_go": 1,
       "Queen Mashup": 1,
       "do_you_want_to_build_a_snowman": 1,
       "in_summer": 1,
-      "You're Welcome": 1
+      "You're Welcome": 1,
+      "The Greatest Show": 1,
+      "disney mashup": 1
      },
      "plays": {
       "frozen_heart": 2,
       "do_you_want_to_build_a_snowman": 3,
       "in_summer": 2,
       "let_it_go": 2,
-      "PSA_Santa": 14,
+      "PSA_Santa": 15,
       "some_things_never_change": 1,
       "into_the_unknown": 1,
       "show_yourself": 1,
@@ -1005,7 +1007,7 @@
       "Santa Shark": 3,
       "The Polar Express": 1,
       "You're Welcome": 2,
-      "disney mashup": 1,
+      "disney mashup": 2,
       "Pirates": 1,
       "Christmas Eve Sarajevo": 2,
       "Best of Wicked Part 1 Medley - Final": 2,
@@ -1022,13 +1024,14 @@
       "Feliz Navidad": 2,
       "Kid On Christmas (Innovative Version)": 1,
       "Best of Michael Jackson": 1,
-      "9 to 5": 1,
+      "9 to 5": 2,
       "Danger Zone": 1,
       "Queen Mashup": 1,
       "December": 1,
-      "All I Want for Christmas Is You": 1
+      "All I Want for Christmas Is You": 1,
+      "The Greatest Show": 1
      },
-     "totalRequests": 28
+     "totalRequests": 31
     }
    }
   }
