@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T00:28:17Z",
+ "updated": "2026-12-13T00:38:27Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -16,11 +16,11 @@
     "Little Drummer Boy": 3,
     "Best of Michael Jackson": 3,
     "The Polar Express": 4,
-    "let_it_go": 5,
+    "let_it_go": 6,
     "Hot Chocolate": 4,
     "Dont stop the santa man": 4,
     "Best of Star Wars Medley": 2,
-    "Danger Zone": 4,
+    "Danger Zone": 5,
     "do_you_want_to_build_a_snowman": 5,
     "some_things_never_change": 3,
     "Gangnam Style": 3,
@@ -47,7 +47,7 @@
     "Step Into Christmas": 2,
     "Sleigh Ride": 1,
     "Encanto Compilation": 1,
-    "Queen Mashup": 1,
+    "Queen Mashup": 2,
     "Lets Groove": 1
    },
    "plays": {
@@ -55,7 +55,7 @@
     "KPOP Demon Hunters": 37,
     "Feliz Navidad": 21,
     "All I Want for Christmas Is You": 25,
-    "PSA_Santa": 190,
+    "PSA_Santa": 191,
     "Little Drummer Boy": 16,
     "Santa Shark": 24,
     "Best of Frozen v2": 17,
@@ -92,15 +92,15 @@
     "Shut Up and Dance": 12,
     "John William Mashup": 8,
     "Best of Wicked Part 1 Medley - Final": 12,
-    "Queen Mashup": 12,
-    "Danger Zone": 14,
+    "Queen Mashup": 13,
+    "Danger Zone": 15,
     "Lets Groove": 11,
     "Believer": 8,
     "Christmas Eve Sarajevo": 16,
     "Best of Michael Jackson": 12,
     "Gangnam Style": 12,
     "Fireflies": 13,
-    "let_it_go": 8,
+    "let_it_go": 9,
     "Best of Star Wars Medley": 10,
     "Cold Heart (PNAU Remix)": 11,
     "do_you_want_to_build_a_snowman": 9,
@@ -111,7 +111,7 @@
     "frozen_heart": 5,
     "into_the_unknown": 3
    },
-   "totalRequests": 197,
+   "totalRequests": 200,
    "nights": {
     "2026-11-28": {
      "requests": {
@@ -980,14 +980,17 @@
       "Taylor Swift Compilation": 1,
       "Feliz Navidad": 1,
       "Best of Michael Jackson": 1,
-      "9 to 5": 1
+      "9 to 5": 1,
+      "Danger Zone": 1,
+      "let_it_go": 1,
+      "Queen Mashup": 1
      },
      "plays": {
       "frozen_heart": 2,
       "do_you_want_to_build_a_snowman": 2,
       "in_summer": 1,
-      "let_it_go": 1,
-      "PSA_Santa": 10,
+      "let_it_go": 2,
+      "PSA_Santa": 11,
       "some_things_never_change": 1,
       "into_the_unknown": 1,
       "show_yourself": 1,
@@ -1016,9 +1019,11 @@
       "Feliz Navidad": 1,
       "Kid On Christmas (Innovative Version)": 1,
       "Best of Michael Jackson": 1,
-      "9 to 5": 1
+      "9 to 5": 1,
+      "Danger Zone": 1,
+      "Queen Mashup": 1
      },
-     "totalRequests": 18
+     "totalRequests": 21
     }
    }
   }
