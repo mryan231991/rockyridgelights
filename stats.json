@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-12T23:57:43Z",
+ "updated": "2026-12-13T00:07:55Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
-    "Feliz Navidad": 10,
+    "Feliz Navidad": 11,
     "All I Want for Christmas Is You": 13,
     "Taylor Swift Compilation": 3,
     "Dance Mode": 22,
@@ -53,9 +53,9 @@
    "plays": {
     "How Far I'll Go from Moana": 21,
     "KPOP Demon Hunters": 37,
-    "Feliz Navidad": 20,
+    "Feliz Navidad": 21,
     "All I Want for Christmas Is You": 25,
-    "PSA_Santa": 188,
+    "PSA_Santa": 189,
     "Little Drummer Boy": 16,
     "Santa Shark": 24,
     "Best of Frozen v2": 17,
@@ -86,7 +86,7 @@
     "Light Of Christmas": 15,
     "Noel (He Is Born)": 12,
     "You Make It Feel Like Christmas": 15,
-    "Christmas Can can": 11,
+    "Christmas Can can": 12,
     "Uptown Funk": 14,
     "Don't Start Now": 11,
     "Shut Up and Dance": 12,
@@ -111,7 +111,7 @@
     "frozen_heart": 5,
     "into_the_unknown": 3
    },
-   "totalRequests": 192,
+   "totalRequests": 193,
    "nights": {
     "2026-11-28": {
      "requests": {
@@ -977,14 +977,15 @@
       "Uptown Funk": 1,
       "Dance Mode": 1,
       "Hot Chocolate": 1,
-      "Taylor Swift Compilation": 1
+      "Taylor Swift Compilation": 1,
+      "Feliz Navidad": 1
      },
      "plays": {
       "frozen_heart": 2,
       "do_you_want_to_build_a_snowman": 2,
       "in_summer": 1,
       "let_it_go": 1,
-      "PSA_Santa": 8,
+      "PSA_Santa": 9,
       "some_things_never_change": 1,
       "into_the_unknown": 1,
       "show_yourself": 1,
@@ -1008,9 +1009,11 @@
       "Rudolph The Red-Nosed Reindeer": 2,
       "Uptown Funk": 1,
       "Taylor Swift Compilation": 1,
-      "Dont stop the santa man": 1
+      "Dont stop the santa man": 1,
+      "Christmas Can can": 1,
+      "Feliz Navidad": 1
      },
-     "totalRequests": 13
+     "totalRequests": 14
     }
    }
   }
