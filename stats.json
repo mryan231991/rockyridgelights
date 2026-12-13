@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T01:19:11Z",
+ "updated": "2026-12-13T01:29:21Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -15,11 +15,11 @@
     "Santa Shark": 10,
     "Little Drummer Boy": 3,
     "Best of Michael Jackson": 3,
-    "The Polar Express": 4,
+    "The Polar Express": 5,
     "let_it_go": 6,
     "Hot Chocolate": 4,
     "Dont stop the santa man": 4,
-    "Best of Star Wars Medley": 2,
+    "Best of Star Wars Medley": 3,
     "Danger Zone": 5,
     "do_you_want_to_build_a_snowman": 6,
     "some_things_never_change": 3,
@@ -55,13 +55,13 @@
     "KPOP Demon Hunters": 37,
     "Feliz Navidad": 22,
     "All I Want for Christmas Is You": 26,
-    "PSA_Santa": 196,
+    "PSA_Santa": 197,
     "Little Drummer Boy": 16,
     "Santa Shark": 24,
     "Best of Frozen v2": 17,
     "disney mashup": 21,
     "You're Welcome": 24,
-    "The Polar Express": 33,
+    "The Polar Express": 34,
     "Hot Chocolate": 35,
     "Encanto Compilation": 17,
     "Dance Mode": 38,
@@ -101,7 +101,7 @@
     "Gangnam Style": 12,
     "Fireflies": 13,
     "let_it_go": 9,
-    "Best of Star Wars Medley": 10,
+    "Best of Star Wars Medley": 11,
     "Cold Heart (PNAU Remix)": 11,
     "do_you_want_to_build_a_snowman": 10,
     "some_things_never_change": 6,
@@ -111,7 +111,7 @@
     "frozen_heart": 5,
     "into_the_unknown": 3
    },
-   "totalRequests": 213,
+   "totalRequests": 215,
    "nights": {
     "2026-11-28": {
      "requests": {
@@ -989,14 +989,16 @@
       "You're Welcome": 1,
       "The Greatest Show": 1,
       "disney mashup": 1,
-      "Pirates": 1
+      "Pirates": 1,
+      "Best of Star Wars Medley": 1,
+      "The Polar Express": 1
      },
      "plays": {
       "frozen_heart": 2,
       "do_you_want_to_build_a_snowman": 3,
       "in_summer": 2,
       "let_it_go": 2,
-      "PSA_Santa": 16,
+      "PSA_Santa": 17,
       "some_things_never_change": 1,
       "into_the_unknown": 1,
       "show_yourself": 1,
@@ -1006,7 +1008,7 @@
       "How Far I'll Go from Moana": 1,
       "KPOP Demon Hunters": 1,
       "Santa Shark": 3,
-      "The Polar Express": 1,
+      "The Polar Express": 2,
       "You're Welcome": 2,
       "disney mashup": 2,
       "Pirates": 2,
@@ -1030,9 +1032,10 @@
       "Queen Mashup": 1,
       "December": 1,
       "All I Want for Christmas Is You": 1,
-      "The Greatest Show": 1
+      "The Greatest Show": 1,
+      "Best of Star Wars Medley": 1
      },
-     "totalRequests": 34
+     "totalRequests": 36
     }
    }
   }
