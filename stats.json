@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T23:37:34Z",
+ "updated": "2026-12-13T23:47:45Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -26,8 +26,8 @@
     "Gangnam Style": 3,
     "John William Mashup": 2,
     "Pirates": 5,
-    "Believer": 2,
-    "KPOP Demon Hunters": 12,
+    "Believer": 3,
+    "KPOP Demon Hunters": 13,
     "Uptown Funk": 4,
     "How Far I'll Go from Moana": 5,
     "when_i_am_older": 2,
@@ -52,10 +52,10 @@
    },
    "plays": {
     "How Far I'll Go from Moana": 22,
-    "KPOP Demon Hunters": 39,
+    "KPOP Demon Hunters": 40,
     "Feliz Navidad": 22,
     "All I Want for Christmas Is You": 27,
-    "PSA_Santa": 204,
+    "PSA_Santa": 205,
     "Little Drummer Boy": 17,
     "Santa Shark": 25,
     "Best of Frozen v2": 17,
@@ -85,7 +85,7 @@
     "It's Beginning To Look a Lot Like Christmas": 13,
     "Light Of Christmas": 15,
     "Noel (He Is Born)": 13,
-    "You Make It Feel Like Christmas": 15,
+    "You Make It Feel Like Christmas": 16,
     "Christmas Can can": 13,
     "Uptown Funk": 16,
     "Don't Start Now": 11,
@@ -95,7 +95,7 @@
     "Queen Mashup": 13,
     "Danger Zone": 15,
     "Lets Groove": 11,
-    "Believer": 8,
+    "Believer": 9,
     "Christmas Eve Sarajevo": 16,
     "Best of Michael Jackson": 12,
     "Gangnam Style": 12,
@@ -111,7 +111,7 @@
     "frozen_heart": 7,
     "into_the_unknown": 5
    },
-   "totalRequests": 217,
+   "totalRequests": 219,
    "nights": {
     "2026-11-28": {
      "requests": {
@@ -1039,13 +1039,16 @@
      "totalRequests": 38
     },
     "2026-12-13": {
-     "requests": {},
+     "requests": {
+      "Believer": 1,
+      "KPOP Demon Hunters": 1
+     },
      "plays": {
       "frozen_heart": 2,
       "do_you_want_to_build_a_snowman": 2,
       "in_summer": 2,
       "let_it_go": 2,
-      "PSA_Santa": 5,
+      "PSA_Santa": 6,
       "some_things_never_change": 2,
       "into_the_unknown": 2,
       "show_yourself": 2,
@@ -1053,7 +1056,7 @@
       "Encanto Compilation": 2,
       "Hot Chocolate": 2,
       "How Far I'll Go from Moana": 1,
-      "KPOP Demon Hunters": 1,
+      "KPOP Demon Hunters": 2,
       "Santa Shark": 1,
       "The Polar Express": 1,
       "You're Welcome": 1,
@@ -1066,9 +1069,11 @@
       "December": 1,
       "Christmas Can can": 1,
       "Candy Cane Lane": 1,
-      "All I Want for Christmas Is You": 1
+      "All I Want for Christmas Is You": 1,
+      "Believer": 1,
+      "You Make It Feel Like Christmas": 1
      },
-     "totalRequests": 0
+     "totalRequests": 2
     }
    }
   }
