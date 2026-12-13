@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-13T01:09:00Z",
+ "updated": "2026-12-13T01:19:11Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
     "Feliz Navidad": 12,
     "All I Want for Christmas Is You": 14,
-    "Taylor Swift Compilation": 3,
+    "Taylor Swift Compilation": 4,
     "Dance Mode": 23,
     "disney mashup": 7,
     "The Greatest Show": 10,
@@ -25,7 +25,7 @@
     "some_things_never_change": 3,
     "Gangnam Style": 3,
     "John William Mashup": 2,
-    "Pirates": 4,
+    "Pirates": 5,
     "Believer": 2,
     "KPOP Demon Hunters": 12,
     "Uptown Funk": 4,
@@ -39,7 +39,7 @@
     "Don't Start Now": 1,
     "in_summer": 2,
     "show_yourself": 1,
-    "Rudolph The Red-Nosed Reindeer": 6,
+    "Rudolph The Red-Nosed Reindeer": 7,
     "Cold Heart (PNAU Remix)": 2,
     "Best of Wicked Part 1 Medley - Final": 3,
     "Fireflies": 2,
@@ -55,7 +55,7 @@
     "KPOP Demon Hunters": 37,
     "Feliz Navidad": 22,
     "All I Want for Christmas Is You": 26,
-    "PSA_Santa": 195,
+    "PSA_Santa": 196,
     "Little Drummer Boy": 16,
     "Santa Shark": 24,
     "Best of Frozen v2": 17,
@@ -65,11 +65,11 @@
     "Hot Chocolate": 35,
     "Encanto Compilation": 17,
     "Dance Mode": 38,
-    "Pirates": 20,
-    "Rudolph The Red-Nosed Reindeer": 22,
+    "Pirates": 21,
+    "Rudolph The Red-Nosed Reindeer": 23,
     "Sleigh Ride": 14,
     "Shake The Snow Globe": 14,
-    "Taylor Swift Compilation": 13,
+    "Taylor Swift Compilation": 14,
     "The Greatest Show": 21,
     "9 to 5": 16,
     "Magic": 17,
@@ -111,7 +111,7 @@
     "frozen_heart": 5,
     "into_the_unknown": 3
    },
-   "totalRequests": 210,
+   "totalRequests": 213,
    "nights": {
     "2026-11-28": {
      "requests": {
@@ -973,11 +973,11 @@
       "Candy Cane Lane": 1,
       "Santa Shark": 2,
       "Lets Groove": 1,
-      "Rudolph The Red-Nosed Reindeer": 3,
+      "Rudolph The Red-Nosed Reindeer": 4,
       "Uptown Funk": 2,
       "Dance Mode": 2,
       "Hot Chocolate": 1,
-      "Taylor Swift Compilation": 1,
+      "Taylor Swift Compilation": 2,
       "Feliz Navidad": 2,
       "Best of Michael Jackson": 1,
       "9 to 5": 2,
@@ -988,14 +988,15 @@
       "in_summer": 1,
       "You're Welcome": 1,
       "The Greatest Show": 1,
-      "disney mashup": 1
+      "disney mashup": 1,
+      "Pirates": 1
      },
      "plays": {
       "frozen_heart": 2,
       "do_you_want_to_build_a_snowman": 3,
       "in_summer": 2,
       "let_it_go": 2,
-      "PSA_Santa": 15,
+      "PSA_Santa": 16,
       "some_things_never_change": 1,
       "into_the_unknown": 1,
       "show_yourself": 1,
@@ -1008,7 +1009,7 @@
       "The Polar Express": 1,
       "You're Welcome": 2,
       "disney mashup": 2,
-      "Pirates": 1,
+      "Pirates": 2,
       "Christmas Eve Sarajevo": 2,
       "Best of Wicked Part 1 Medley - Final": 2,
       "Light Of Christmas": 1,
@@ -1016,9 +1017,9 @@
       "Sleigh Ride": 1,
       "The Christmas Song": 1,
       "Lets Groove": 1,
-      "Rudolph The Red-Nosed Reindeer": 4,
+      "Rudolph The Red-Nosed Reindeer": 5,
       "Uptown Funk": 2,
-      "Taylor Swift Compilation": 1,
+      "Taylor Swift Compilation": 2,
       "Dont stop the santa man": 1,
       "Christmas Can can": 1,
       "Feliz Navidad": 2,
@@ -1031,7 +1032,7 @@
       "All I Want for Christmas Is You": 1,
       "The Greatest Show": 1
      },
-     "totalRequests": 31
+     "totalRequests": 34
     }
    }
   }
