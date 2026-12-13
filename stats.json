@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-13T23:47:45Z",
+ "updated": "2026-12-13T23:57:56Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
-    "Feliz Navidad": 12,
+    "Feliz Navidad": 13,
     "All I Want for Christmas Is You": 14,
     "Taylor Swift Compilation": 4,
     "Dance Mode": 23,
@@ -25,7 +25,7 @@
     "some_things_never_change": 3,
     "Gangnam Style": 3,
     "John William Mashup": 2,
-    "Pirates": 5,
+    "Pirates": 6,
     "Believer": 3,
     "KPOP Demon Hunters": 13,
     "Uptown Funk": 4,
@@ -40,7 +40,7 @@
     "in_summer": 2,
     "show_yourself": 1,
     "Rudolph The Red-Nosed Reindeer": 7,
-    "Cold Heart (PNAU Remix)": 2,
+    "Cold Heart (PNAU Remix)": 3,
     "Best of Wicked Part 1 Medley - Final": 4,
     "Fireflies": 2,
     "Kid On Christmas (Innovative Version)": 2,
@@ -53,7 +53,7 @@
    "plays": {
     "How Far I'll Go from Moana": 22,
     "KPOP Demon Hunters": 40,
-    "Feliz Navidad": 22,
+    "Feliz Navidad": 23,
     "All I Want for Christmas Is You": 27,
     "PSA_Santa": 205,
     "Little Drummer Boy": 17,
@@ -65,7 +65,7 @@
     "Hot Chocolate": 37,
     "Encanto Compilation": 19,
     "Dance Mode": 40,
-    "Pirates": 22,
+    "Pirates": 23,
     "Rudolph The Red-Nosed Reindeer": 23,
     "Sleigh Ride": 15,
     "Shake The Snow Globe": 14,
@@ -102,7 +102,7 @@
     "Fireflies": 13,
     "let_it_go": 11,
     "Best of Star Wars Medley": 12,
-    "Cold Heart (PNAU Remix)": 12,
+    "Cold Heart (PNAU Remix)": 13,
     "do_you_want_to_build_a_snowman": 12,
     "some_things_never_change": 8,
     "when_i_am_older": 2,
@@ -111,7 +111,7 @@
     "frozen_heart": 7,
     "into_the_unknown": 5
    },
-   "totalRequests": 219,
+   "totalRequests": 222,
    "nights": {
     "2026-11-28": {
      "requests": {
@@ -1041,7 +1041,10 @@
     "2026-12-13": {
      "requests": {
       "Believer": 1,
-      "KPOP Demon Hunters": 1
+      "KPOP Demon Hunters": 1,
+      "Feliz Navidad": 1,
+      "Pirates": 1,
+      "Cold Heart (PNAU Remix)": 1
      },
      "plays": {
       "frozen_heart": 2,
@@ -1061,7 +1064,7 @@
       "The Polar Express": 1,
       "You're Welcome": 1,
       "disney mashup": 1,
-      "Pirates": 1,
+      "Pirates": 2,
       "Sounding Joy": 1,
       "Noel (He Is Born)": 1,
       "Little Drummer Boy": 1,
@@ -1071,9 +1074,11 @@
       "Candy Cane Lane": 1,
       "All I Want for Christmas Is You": 1,
       "Believer": 1,
-      "You Make It Feel Like Christmas": 1
+      "You Make It Feel Like Christmas": 1,
+      "Feliz Navidad": 1,
+      "Cold Heart (PNAU Remix)": 1
      },
-     "totalRequests": 2
+     "totalRequests": 5
     }
    }
   }
