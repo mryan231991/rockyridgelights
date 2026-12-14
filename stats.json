@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T00:38:40Z",
+ "updated": "2026-12-14T00:48:51Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -74,7 +74,7 @@
     "The Greatest Show": 22,
     "9 to 5": 17,
     "Magic": 18,
-    "Dont stop the santa man": 21,
+    "Dont stop the santa man": 22,
     "What Christmas Means to Me": 13,
     "Merry Christmas": 16,
     "December": 16,
@@ -83,7 +83,7 @@
     "Sounding Joy": 14,
     "Kid On Christmas (Innovative Version)": 20,
     "The Christmas Song": 18,
-    "It's Beginning To Look a Lot Like Christmas": 14,
+    "It's Beginning To Look a Lot Like Christmas": 15,
     "Light Of Christmas": 15,
     "Noel (He Is Born)": 13,
     "You Make It Feel Like Christmas": 16,
@@ -97,7 +97,7 @@
     "Danger Zone": 15,
     "Lets Groove": 11,
     "Believer": 9,
-    "Christmas Eve Sarajevo": 16,
+    "Christmas Eve Sarajevo": 17,
     "Best of Michael Jackson": 12,
     "Gangnam Style": 12,
     "Fireflies": 13,
@@ -1083,13 +1083,15 @@
       "You Make It Feel Like Christmas": 1,
       "Feliz Navidad": 1,
       "Cold Heart (PNAU Remix)": 1,
-      "It's Beginning To Look a Lot Like Christmas": 1,
+      "It's Beginning To Look a Lot Like Christmas": 2,
       "The Greatest Show": 1,
       "Step Into Christmas": 1,
       "Magic": 1,
       "Shake The Snow Globe": 1,
       "The Christmas Song": 1,
-      "Kid On Christmas (Innovative Version)": 1
+      "Kid On Christmas (Innovative Version)": 1,
+      "Dont stop the santa man": 1,
+      "Christmas Eve Sarajevo": 1
      },
      "totalRequests": 10
     }
