@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-14T01:39:47Z",
+ "updated": "2026-12-14T01:49:58Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
     "Feliz Navidad": 13,
-    "All I Want for Christmas Is You": 14,
+    "All I Want for Christmas Is You": 15,
     "Taylor Swift Compilation": 4,
     "Dance Mode": 23,
     "disney mashup": 7,
@@ -53,9 +53,9 @@
    },
    "plays": {
     "How Far I'll Go from Moana": 23,
-    "KPOP Demon Hunters": 40,
+    "KPOP Demon Hunters": 41,
     "Feliz Navidad": 23,
-    "All I Want for Christmas Is You": 27,
+    "All I Want for Christmas Is You": 28,
     "PSA_Santa": 213,
     "Little Drummer Boy": 17,
     "Santa Shark": 25,
@@ -72,7 +72,7 @@
     "Shake The Snow Globe": 15,
     "Taylor Swift Compilation": 15,
     "The Greatest Show": 23,
-    "9 to 5": 17,
+    "9 to 5": 18,
     "Magic": 18,
     "Dont stop the santa man": 22,
     "What Christmas Means to Me": 14,
@@ -112,7 +112,7 @@
     "frozen_heart": 7,
     "into_the_unknown": 5
    },
-   "totalRequests": 227,
+   "totalRequests": 228,
    "nights": {
     "2026-11-28": {
      "requests": {
@@ -1050,7 +1050,8 @@
       "It's Beginning To Look a Lot Like Christmas": 1,
       "You're Welcome": 1,
       "The Greatest Show": 1,
-      "Encanto Compilation": 1
+      "Encanto Compilation": 1,
+      "All I Want for Christmas Is You": 1
      },
      "plays": {
       "frozen_heart": 2,
@@ -1065,7 +1066,7 @@
       "Encanto Compilation": 3,
       "Hot Chocolate": 2,
       "How Far I'll Go from Moana": 2,
-      "KPOP Demon Hunters": 2,
+      "KPOP Demon Hunters": 3,
       "Santa Shark": 1,
       "The Polar Express": 2,
       "You're Welcome": 2,
@@ -1078,7 +1079,7 @@
       "December": 1,
       "Christmas Can can": 1,
       "Candy Cane Lane": 1,
-      "All I Want for Christmas Is You": 1,
+      "All I Want for Christmas Is You": 2,
       "Believer": 1,
       "You Make It Feel Like Christmas": 1,
       "Feliz Navidad": 1,
@@ -1101,9 +1102,10 @@
       "Best of Michael Jackson": 1,
       "Lets Groove": 1,
       "Danger Zone": 1,
-      "Don't Start Now": 1
+      "Don't Start Now": 1,
+      "9 to 5": 1
      },
-     "totalRequests": 10
+     "totalRequests": 11
     }
    }
   }
