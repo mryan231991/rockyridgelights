@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T00:08:07Z",
+ "updated": "2026-12-14T00:18:19Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -46,7 +46,7 @@
     "Kid On Christmas (Innovative Version)": 2,
     "Step Into Christmas": 2,
     "Sleigh Ride": 1,
-    "Encanto Compilation": 1,
+    "Encanto Compilation": 2,
     "Queen Mashup": 2,
     "Lets Groove": 1,
     "It's Beginning To Look a Lot Like Christmas": 1
@@ -64,7 +64,7 @@
     "You're Welcome": 26,
     "The Polar Express": 35,
     "Hot Chocolate": 37,
-    "Encanto Compilation": 19,
+    "Encanto Compilation": 20,
     "Dance Mode": 40,
     "Pirates": 23,
     "Rudolph The Red-Nosed Reindeer": 23,
@@ -112,7 +112,7 @@
     "frozen_heart": 7,
     "into_the_unknown": 5
    },
-   "totalRequests": 226,
+   "totalRequests": 227,
    "nights": {
     "2026-11-28": {
      "requests": {
@@ -1049,7 +1049,8 @@
       "How Far I'll Go from Moana": 1,
       "It's Beginning To Look a Lot Like Christmas": 1,
       "You're Welcome": 1,
-      "The Greatest Show": 1
+      "The Greatest Show": 1,
+      "Encanto Compilation": 1
      },
      "plays": {
       "frozen_heart": 2,
@@ -1061,7 +1062,7 @@
       "into_the_unknown": 2,
       "show_yourself": 2,
       "Dance Mode": 2,
-      "Encanto Compilation": 2,
+      "Encanto Compilation": 3,
       "Hot Chocolate": 2,
       "How Far I'll Go from Moana": 2,
       "KPOP Demon Hunters": 2,
@@ -1085,7 +1086,7 @@
       "It's Beginning To Look a Lot Like Christmas": 1,
       "The Greatest Show": 1
      },
-     "totalRequests": 9
+     "totalRequests": 10
     }
    }
   }
