@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T23:16:34Z",
+ "updated": "2026-12-14T23:26:45Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -56,7 +56,7 @@
     "KPOP Demon Hunters": 42,
     "Feliz Navidad": 23,
     "All I Want for Christmas Is You": 28,
-    "PSA_Santa": 218,
+    "PSA_Santa": 219,
     "Little Drummer Boy": 17,
     "Santa Shark": 26,
     "Best of Frozen v2": 17,
@@ -68,7 +68,7 @@
     "Dance Mode": 42,
     "Pirates": 24,
     "Rudolph The Red-Nosed Reindeer": 25,
-    "Sleigh Ride": 15,
+    "Sleigh Ride": 16,
     "Shake The Snow Globe": 15,
     "Taylor Swift Compilation": 15,
     "The Greatest Show": 23,
@@ -79,12 +79,12 @@
     "Merry Christmas": 17,
     "December": 16,
     "Candy Cane Lane": 21,
-    "Step Into Christmas": 20,
+    "Step Into Christmas": 21,
     "Sounding Joy": 14,
     "Kid On Christmas (Innovative Version)": 20,
     "The Christmas Song": 18,
     "It's Beginning To Look a Lot Like Christmas": 15,
-    "Light Of Christmas": 16,
+    "Light Of Christmas": 17,
     "Noel (He Is Born)": 13,
     "You Make It Feel Like Christmas": 17,
     "Christmas Can can": 13,
@@ -1115,7 +1115,7 @@
       "do_you_want_to_build_a_snowman": 2,
       "in_summer": 2,
       "let_it_go": 2,
-      "PSA_Santa": 4,
+      "PSA_Santa": 5,
       "some_things_never_change": 2,
       "into_the_unknown": 2,
       "show_yourself": 2,
@@ -1132,7 +1132,10 @@
       "Dont stop the santa man": 1,
       "Rudolph The Red-Nosed Reindeer": 1,
       "Merry Christmas": 1,
-      "You Make It Feel Like Christmas": 1
+      "You Make It Feel Like Christmas": 1,
+      "Light Of Christmas": 1,
+      "Sleigh Ride": 1,
+      "Step Into Christmas": 1
      },
      "totalRequests": 0
     }
