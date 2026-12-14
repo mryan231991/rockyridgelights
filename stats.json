@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T23:06:23Z",
+ "updated": "2026-12-14T23:16:34Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -67,7 +67,7 @@
     "Encanto Compilation": 22,
     "Dance Mode": 42,
     "Pirates": 24,
-    "Rudolph The Red-Nosed Reindeer": 24,
+    "Rudolph The Red-Nosed Reindeer": 25,
     "Sleigh Ride": 15,
     "Shake The Snow Globe": 15,
     "Taylor Swift Compilation": 15,
@@ -76,7 +76,7 @@
     "Magic": 18,
     "Dont stop the santa man": 23,
     "What Christmas Means to Me": 14,
-    "Merry Christmas": 16,
+    "Merry Christmas": 17,
     "December": 16,
     "Candy Cane Lane": 21,
     "Step Into Christmas": 20,
@@ -86,7 +86,7 @@
     "It's Beginning To Look a Lot Like Christmas": 15,
     "Light Of Christmas": 16,
     "Noel (He Is Born)": 13,
-    "You Make It Feel Like Christmas": 16,
+    "You Make It Feel Like Christmas": 17,
     "Christmas Can can": 13,
     "Uptown Funk": 16,
     "Don't Start Now": 12,
@@ -1129,7 +1129,10 @@
       "You're Welcome": 1,
       "disney mashup": 1,
       "Pirates": 1,
-      "Dont stop the santa man": 1
+      "Dont stop the santa man": 1,
+      "Rudolph The Red-Nosed Reindeer": 1,
+      "Merry Christmas": 1,
+      "You Make It Feel Like Christmas": 1
      },
      "totalRequests": 0
     }
