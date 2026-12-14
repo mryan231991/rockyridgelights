@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T00:59:02Z",
+ "updated": "2026-12-14T01:09:13Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -56,7 +56,7 @@
     "KPOP Demon Hunters": 40,
     "Feliz Navidad": 23,
     "All I Want for Christmas Is You": 27,
-    "PSA_Santa": 210,
+    "PSA_Santa": 211,
     "Little Drummer Boy": 17,
     "Santa Shark": 25,
     "Best of Frozen v2": 17,
@@ -84,7 +84,7 @@
     "Kid On Christmas (Innovative Version)": 20,
     "The Christmas Song": 18,
     "It's Beginning To Look a Lot Like Christmas": 15,
-    "Light Of Christmas": 15,
+    "Light Of Christmas": 16,
     "Noel (He Is Born)": 13,
     "You Make It Feel Like Christmas": 16,
     "Christmas Can can": 13,
@@ -99,11 +99,11 @@
     "Believer": 9,
     "Christmas Eve Sarajevo": 17,
     "Best of Michael Jackson": 12,
-    "Gangnam Style": 12,
+    "Gangnam Style": 13,
     "Fireflies": 13,
     "let_it_go": 11,
     "Best of Star Wars Medley": 12,
-    "Cold Heart (PNAU Remix)": 13,
+    "Cold Heart (PNAU Remix)": 14,
     "do_you_want_to_build_a_snowman": 12,
     "some_things_never_change": 8,
     "when_i_am_older": 2,
@@ -1057,7 +1057,7 @@
       "do_you_want_to_build_a_snowman": 2,
       "in_summer": 2,
       "let_it_go": 2,
-      "PSA_Santa": 11,
+      "PSA_Santa": 12,
       "some_things_never_change": 2,
       "into_the_unknown": 2,
       "show_yourself": 2,
@@ -1082,7 +1082,7 @@
       "Believer": 1,
       "You Make It Feel Like Christmas": 1,
       "Feliz Navidad": 1,
-      "Cold Heart (PNAU Remix)": 1,
+      "Cold Heart (PNAU Remix)": 2,
       "It's Beginning To Look a Lot Like Christmas": 2,
       "The Greatest Show": 1,
       "Step Into Christmas": 1,
@@ -1093,7 +1093,9 @@
       "Dont stop the santa man": 1,
       "Christmas Eve Sarajevo": 1,
       "Rudolph The Red-Nosed Reindeer": 1,
-      "What Christmas Means to Me": 1
+      "What Christmas Means to Me": 1,
+      "Light Of Christmas": 1,
+      "Gangnam Style": 1
      },
      "totalRequests": 10
     }
