@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T23:57:56Z",
+ "updated": "2026-12-14T00:08:07Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -8,8 +8,8 @@
     "Taylor Swift Compilation": 4,
     "Dance Mode": 23,
     "disney mashup": 7,
-    "The Greatest Show": 10,
-    "You're Welcome": 6,
+    "The Greatest Show": 11,
+    "You're Welcome": 7,
     "Best of Frozen v2": 3,
     "9 to 5": 9,
     "Santa Shark": 10,
@@ -29,7 +29,7 @@
     "Believer": 3,
     "KPOP Demon Hunters": 13,
     "Uptown Funk": 4,
-    "How Far I'll Go from Moana": 5,
+    "How Far I'll Go from Moana": 6,
     "when_i_am_older": 2,
     "Shake The Snow Globe": 2,
     "Christmas Eve Sarajevo": 5,
@@ -48,19 +48,20 @@
     "Sleigh Ride": 1,
     "Encanto Compilation": 1,
     "Queen Mashup": 2,
-    "Lets Groove": 1
+    "Lets Groove": 1,
+    "It's Beginning To Look a Lot Like Christmas": 1
    },
    "plays": {
-    "How Far I'll Go from Moana": 22,
+    "How Far I'll Go from Moana": 23,
     "KPOP Demon Hunters": 40,
     "Feliz Navidad": 23,
     "All I Want for Christmas Is You": 27,
-    "PSA_Santa": 205,
+    "PSA_Santa": 207,
     "Little Drummer Boy": 17,
     "Santa Shark": 25,
     "Best of Frozen v2": 17,
     "disney mashup": 22,
-    "You're Welcome": 25,
+    "You're Welcome": 26,
     "The Polar Express": 35,
     "Hot Chocolate": 37,
     "Encanto Compilation": 19,
@@ -70,7 +71,7 @@
     "Sleigh Ride": 15,
     "Shake The Snow Globe": 14,
     "Taylor Swift Compilation": 14,
-    "The Greatest Show": 21,
+    "The Greatest Show": 22,
     "9 to 5": 17,
     "Magic": 17,
     "Dont stop the santa man": 21,
@@ -82,7 +83,7 @@
     "Sounding Joy": 14,
     "Kid On Christmas (Innovative Version)": 19,
     "The Christmas Song": 17,
-    "It's Beginning To Look a Lot Like Christmas": 13,
+    "It's Beginning To Look a Lot Like Christmas": 14,
     "Light Of Christmas": 15,
     "Noel (He Is Born)": 13,
     "You Make It Feel Like Christmas": 16,
@@ -111,7 +112,7 @@
     "frozen_heart": 7,
     "into_the_unknown": 5
    },
-   "totalRequests": 222,
+   "totalRequests": 226,
    "nights": {
     "2026-11-28": {
      "requests": {
@@ -1044,25 +1045,29 @@
       "KPOP Demon Hunters": 1,
       "Feliz Navidad": 1,
       "Pirates": 1,
-      "Cold Heart (PNAU Remix)": 1
+      "Cold Heart (PNAU Remix)": 1,
+      "How Far I'll Go from Moana": 1,
+      "It's Beginning To Look a Lot Like Christmas": 1,
+      "You're Welcome": 1,
+      "The Greatest Show": 1
      },
      "plays": {
       "frozen_heart": 2,
       "do_you_want_to_build_a_snowman": 2,
       "in_summer": 2,
       "let_it_go": 2,
-      "PSA_Santa": 6,
+      "PSA_Santa": 8,
       "some_things_never_change": 2,
       "into_the_unknown": 2,
       "show_yourself": 2,
       "Dance Mode": 2,
       "Encanto Compilation": 2,
       "Hot Chocolate": 2,
-      "How Far I'll Go from Moana": 1,
+      "How Far I'll Go from Moana": 2,
       "KPOP Demon Hunters": 2,
       "Santa Shark": 1,
       "The Polar Express": 1,
-      "You're Welcome": 1,
+      "You're Welcome": 2,
       "disney mashup": 1,
       "Pirates": 2,
       "Sounding Joy": 1,
@@ -1076,9 +1081,11 @@
       "Believer": 1,
       "You Make It Feel Like Christmas": 1,
       "Feliz Navidad": 1,
-      "Cold Heart (PNAU Remix)": 1
+      "Cold Heart (PNAU Remix)": 1,
+      "It's Beginning To Look a Lot Like Christmas": 1,
+      "The Greatest Show": 1
      },
-     "totalRequests": 5
+     "totalRequests": 9
     }
    }
   }
