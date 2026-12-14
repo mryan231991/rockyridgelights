@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T23:26:45Z",
+ "updated": "2026-12-14T23:36:57Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -80,12 +80,12 @@
     "December": 16,
     "Candy Cane Lane": 21,
     "Step Into Christmas": 21,
-    "Sounding Joy": 14,
+    "Sounding Joy": 15,
     "Kid On Christmas (Innovative Version)": 20,
     "The Christmas Song": 18,
     "It's Beginning To Look a Lot Like Christmas": 15,
     "Light Of Christmas": 17,
-    "Noel (He Is Born)": 13,
+    "Noel (He Is Born)": 14,
     "You Make It Feel Like Christmas": 17,
     "Christmas Can can": 13,
     "Uptown Funk": 16,
@@ -1135,7 +1135,9 @@
       "You Make It Feel Like Christmas": 1,
       "Light Of Christmas": 1,
       "Sleigh Ride": 1,
-      "Step Into Christmas": 1
+      "Step Into Christmas": 1,
+      "Sounding Joy": 1,
+      "Noel (He Is Born)": 1
      },
      "totalRequests": 0
     }
