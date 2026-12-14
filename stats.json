@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T01:09:13Z",
+ "updated": "2026-12-14T01:19:24Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -70,8 +70,8 @@
     "Rudolph The Red-Nosed Reindeer": 24,
     "Sleigh Ride": 15,
     "Shake The Snow Globe": 15,
-    "Taylor Swift Compilation": 14,
-    "The Greatest Show": 22,
+    "Taylor Swift Compilation": 15,
+    "The Greatest Show": 23,
     "9 to 5": 17,
     "Magic": 18,
     "Dont stop the santa man": 22,
@@ -1084,7 +1084,7 @@
       "Feliz Navidad": 1,
       "Cold Heart (PNAU Remix)": 2,
       "It's Beginning To Look a Lot Like Christmas": 2,
-      "The Greatest Show": 1,
+      "The Greatest Show": 2,
       "Step Into Christmas": 1,
       "Magic": 1,
       "Shake The Snow Globe": 1,
@@ -1095,7 +1095,8 @@
       "Rudolph The Red-Nosed Reindeer": 1,
       "What Christmas Means to Me": 1,
       "Light Of Christmas": 1,
-      "Gangnam Style": 1
+      "Gangnam Style": 1,
+      "Taylor Swift Compilation": 1
      },
      "totalRequests": 10
     }
