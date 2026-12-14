@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T22:15:21Z",
+ "updated": "2026-12-14T22:25:33Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -52,18 +52,18 @@
     "It's Beginning To Look a Lot Like Christmas": 1
    },
    "plays": {
-    "How Far I'll Go from Moana": 23,
+    "How Far I'll Go from Moana": 24,
     "KPOP Demon Hunters": 41,
     "Feliz Navidad": 23,
     "All I Want for Christmas Is You": 28,
-    "PSA_Santa": 215,
+    "PSA_Santa": 216,
     "Little Drummer Boy": 17,
     "Santa Shark": 25,
     "Best of Frozen v2": 17,
     "disney mashup": 22,
     "You're Welcome": 26,
     "The Polar Express": 36,
-    "Hot Chocolate": 37,
+    "Hot Chocolate": 38,
     "Encanto Compilation": 21,
     "Dance Mode": 41,
     "Pirates": 23,
@@ -1115,12 +1115,14 @@
       "do_you_want_to_build_a_snowman": 1,
       "in_summer": 1,
       "let_it_go": 1,
-      "PSA_Santa": 1,
+      "PSA_Santa": 2,
       "some_things_never_change": 1,
       "into_the_unknown": 1,
       "show_yourself": 1,
       "Dance Mode": 1,
-      "Encanto Compilation": 1
+      "Encanto Compilation": 1,
+      "Hot Chocolate": 1,
+      "How Far I'll Go from Moana": 1
      },
      "totalRequests": 0
     }
