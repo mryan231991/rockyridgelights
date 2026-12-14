@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T01:19:24Z",
+ "updated": "2026-12-14T01:29:36Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -56,7 +56,7 @@
     "KPOP Demon Hunters": 40,
     "Feliz Navidad": 23,
     "All I Want for Christmas Is You": 27,
-    "PSA_Santa": 211,
+    "PSA_Santa": 212,
     "Little Drummer Boy": 17,
     "Santa Shark": 25,
     "Best of Frozen v2": 17,
@@ -90,7 +90,7 @@
     "Christmas Can can": 13,
     "Uptown Funk": 16,
     "Don't Start Now": 11,
-    "Shut Up and Dance": 12,
+    "Shut Up and Dance": 13,
     "John William Mashup": 8,
     "Best of Wicked Part 1 Medley - Final": 13,
     "Queen Mashup": 13,
@@ -98,7 +98,7 @@
     "Lets Groove": 11,
     "Believer": 9,
     "Christmas Eve Sarajevo": 17,
-    "Best of Michael Jackson": 12,
+    "Best of Michael Jackson": 13,
     "Gangnam Style": 13,
     "Fireflies": 13,
     "let_it_go": 11,
@@ -1057,7 +1057,7 @@
       "do_you_want_to_build_a_snowman": 2,
       "in_summer": 2,
       "let_it_go": 2,
-      "PSA_Santa": 12,
+      "PSA_Santa": 13,
       "some_things_never_change": 2,
       "into_the_unknown": 2,
       "show_yourself": 2,
@@ -1096,7 +1096,9 @@
       "What Christmas Means to Me": 1,
       "Light Of Christmas": 1,
       "Gangnam Style": 1,
-      "Taylor Swift Compilation": 1
+      "Taylor Swift Compilation": 1,
+      "Shut Up and Dance": 1,
+      "Best of Michael Jackson": 1
      },
      "totalRequests": 10
     }
