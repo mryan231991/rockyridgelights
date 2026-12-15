@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T00:58:35Z",
+ "updated": "2026-12-15T01:08:50Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -72,7 +72,7 @@
     "Shake The Snow Globe": 17,
     "Taylor Swift Compilation": 15,
     "The Greatest Show": 23,
-    "9 to 5": 18,
+    "9 to 5": 19,
     "Magic": 19,
     "Dont stop the santa man": 23,
     "What Christmas Means to Me": 16,
@@ -93,7 +93,7 @@
     "Shut Up and Dance": 13,
     "John William Mashup": 8,
     "Best of Wicked Part 1 Medley - Final": 14,
-    "Queen Mashup": 13,
+    "Queen Mashup": 14,
     "Danger Zone": 16,
     "Lets Groove": 12,
     "Believer": 9,
@@ -1150,7 +1150,9 @@
       "Little Drummer Boy": 1,
       "Magic": 1,
       "Kid On Christmas (Innovative Version)": 1,
-      "Christmas Eve Sarajevo": 1
+      "Christmas Eve Sarajevo": 1,
+      "9 to 5": 1,
+      "Queen Mashup": 1
      },
      "totalRequests": 0
     }
