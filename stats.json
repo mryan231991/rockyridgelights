@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T23:57:19Z",
+ "updated": "2026-12-15T00:07:31Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -54,15 +54,15 @@
    "plays": {
     "How Far I'll Go from Moana": 24,
     "KPOP Demon Hunters": 42,
-    "Feliz Navidad": 23,
+    "Feliz Navidad": 24,
     "All I Want for Christmas Is You": 29,
-    "PSA_Santa": 221,
+    "PSA_Santa": 222,
     "Little Drummer Boy": 17,
     "Santa Shark": 26,
     "Best of Frozen v2": 17,
     "disney mashup": 23,
     "You're Welcome": 27,
-    "The Polar Express": 37,
+    "The Polar Express": 38,
     "Hot Chocolate": 39,
     "Encanto Compilation": 22,
     "Dance Mode": 42,
@@ -87,7 +87,7 @@
     "Light Of Christmas": 17,
     "Noel (He Is Born)": 14,
     "You Make It Feel Like Christmas": 17,
-    "Christmas Can can": 13,
+    "Christmas Can can": 14,
     "Uptown Funk": 16,
     "Don't Start Now": 12,
     "Shut Up and Dance": 13,
@@ -1115,7 +1115,7 @@
       "do_you_want_to_build_a_snowman": 2,
       "in_summer": 2,
       "let_it_go": 2,
-      "PSA_Santa": 7,
+      "PSA_Santa": 8,
       "some_things_never_change": 2,
       "into_the_unknown": 2,
       "show_yourself": 2,
@@ -1125,7 +1125,7 @@
       "How Far I'll Go from Moana": 1,
       "KPOP Demon Hunters": 1,
       "Santa Shark": 1,
-      "The Polar Express": 1,
+      "The Polar Express": 2,
       "You're Welcome": 1,
       "disney mashup": 1,
       "Pirates": 1,
@@ -1142,7 +1142,9 @@
       "Candy Cane Lane": 1,
       "What Christmas Means to Me": 1,
       "December": 1,
-      "The Christmas Song": 1
+      "The Christmas Song": 1,
+      "Christmas Can can": 1,
+      "Feliz Navidad": 1
      },
      "totalRequests": 0
     }
