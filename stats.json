@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T00:17:45Z",
+ "updated": "2026-12-15T00:27:56Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -56,7 +56,7 @@
     "KPOP Demon Hunters": 42,
     "Feliz Navidad": 24,
     "All I Want for Christmas Is You": 29,
-    "PSA_Santa": 222,
+    "PSA_Santa": 223,
     "Little Drummer Boy": 18,
     "Santa Shark": 26,
     "Best of Frozen v2": 17,
@@ -73,7 +73,7 @@
     "Taylor Swift Compilation": 15,
     "The Greatest Show": 23,
     "9 to 5": 18,
-    "Magic": 18,
+    "Magic": 19,
     "Dont stop the santa man": 23,
     "What Christmas Means to Me": 15,
     "Merry Christmas": 17,
@@ -81,7 +81,7 @@
     "Candy Cane Lane": 22,
     "Step Into Christmas": 21,
     "Sounding Joy": 15,
-    "Kid On Christmas (Innovative Version)": 20,
+    "Kid On Christmas (Innovative Version)": 21,
     "The Christmas Song": 19,
     "It's Beginning To Look a Lot Like Christmas": 16,
     "Light Of Christmas": 17,
@@ -97,7 +97,7 @@
     "Danger Zone": 16,
     "Lets Groove": 12,
     "Believer": 9,
-    "Christmas Eve Sarajevo": 17,
+    "Christmas Eve Sarajevo": 18,
     "Best of Michael Jackson": 13,
     "Gangnam Style": 13,
     "Fireflies": 13,
@@ -1115,7 +1115,7 @@
       "do_you_want_to_build_a_snowman": 2,
       "in_summer": 2,
       "let_it_go": 2,
-      "PSA_Santa": 8,
+      "PSA_Santa": 9,
       "some_things_never_change": 2,
       "into_the_unknown": 2,
       "show_yourself": 2,
@@ -1147,7 +1147,10 @@
       "Feliz Navidad": 1,
       "It's Beginning To Look a Lot Like Christmas": 1,
       "Shake The Snow Globe": 1,
-      "Little Drummer Boy": 1
+      "Little Drummer Boy": 1,
+      "Magic": 1,
+      "Kid On Christmas (Innovative Version)": 1,
+      "Christmas Eve Sarajevo": 1
      },
      "totalRequests": 0
     }
