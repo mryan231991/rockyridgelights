@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T00:07:31Z",
+ "updated": "2026-12-15T00:17:45Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -57,7 +57,7 @@
     "Feliz Navidad": 24,
     "All I Want for Christmas Is You": 29,
     "PSA_Santa": 222,
-    "Little Drummer Boy": 17,
+    "Little Drummer Boy": 18,
     "Santa Shark": 26,
     "Best of Frozen v2": 17,
     "disney mashup": 23,
@@ -69,7 +69,7 @@
     "Pirates": 24,
     "Rudolph The Red-Nosed Reindeer": 25,
     "Sleigh Ride": 16,
-    "Shake The Snow Globe": 15,
+    "Shake The Snow Globe": 16,
     "Taylor Swift Compilation": 15,
     "The Greatest Show": 23,
     "9 to 5": 18,
@@ -83,7 +83,7 @@
     "Sounding Joy": 15,
     "Kid On Christmas (Innovative Version)": 20,
     "The Christmas Song": 19,
-    "It's Beginning To Look a Lot Like Christmas": 15,
+    "It's Beginning To Look a Lot Like Christmas": 16,
     "Light Of Christmas": 17,
     "Noel (He Is Born)": 14,
     "You Make It Feel Like Christmas": 17,
@@ -1144,7 +1144,10 @@
       "December": 1,
       "The Christmas Song": 1,
       "Christmas Can can": 1,
-      "Feliz Navidad": 1
+      "Feliz Navidad": 1,
+      "It's Beginning To Look a Lot Like Christmas": 1,
+      "Shake The Snow Globe": 1,
+      "Little Drummer Boy": 1
      },
      "totalRequests": 0
     }
