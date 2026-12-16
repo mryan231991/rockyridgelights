@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T23:26:55Z",
+ "updated": "2026-12-16T23:37:06Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -26,7 +26,7 @@
     "Gangnam Style": 3,
     "John William Mashup": 2,
     "Pirates": 6,
-    "Believer": 3,
+    "Believer": 4,
     "KPOP Demon Hunters": 14,
     "Uptown Funk": 4,
     "How Far I'll Go from Moana": 6,
@@ -56,7 +56,7 @@
     "KPOP Demon Hunters": 45,
     "Feliz Navidad": 26,
     "All I Want for Christmas Is You": 29,
-    "PSA_Santa": 234,
+    "PSA_Santa": 235,
     "Little Drummer Boy": 18,
     "Santa Shark": 27,
     "Best of Frozen v2": 17,
@@ -96,8 +96,8 @@
     "Queen Mashup": 14,
     "Danger Zone": 17,
     "Lets Groove": 13,
-    "Believer": 10,
-    "Christmas Eve Sarajevo": 18,
+    "Believer": 11,
+    "Christmas Eve Sarajevo": 19,
     "Best of Michael Jackson": 14,
     "Gangnam Style": 14,
     "Fireflies": 14,
@@ -112,7 +112,7 @@
     "frozen_heart": 12,
     "into_the_unknown": 10
    },
-   "totalRequests": 231,
+   "totalRequests": 232,
    "nights": {
     "2026-11-28": {
      "requests": {
@@ -1187,14 +1187,15 @@
      "requests": {
       "Dance Mode": 1,
       "Fireflies": 1,
-      "KPOP Demon Hunters": 1
+      "KPOP Demon Hunters": 1,
+      "Believer": 1
      },
      "plays": {
       "frozen_heart": 2,
       "do_you_want_to_build_a_snowman": 2,
       "in_summer": 2,
       "let_it_go": 2,
-      "PSA_Santa": 4,
+      "PSA_Santa": 5,
       "some_things_never_change": 2,
       "into_the_unknown": 2,
       "show_yourself": 2,
@@ -1211,9 +1212,11 @@
       "December": 1,
       "Feliz Navidad": 1,
       "Dont stop the santa man": 1,
-      "Fireflies": 1
+      "Fireflies": 1,
+      "Christmas Eve Sarajevo": 1,
+      "Believer": 1
      },
-     "totalRequests": 3
+     "totalRequests": 4
     }
    }
   }
