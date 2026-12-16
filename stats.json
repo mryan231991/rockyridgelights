@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T23:47:17Z",
+ "updated": "2026-12-16T23:57:28Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -26,7 +26,7 @@
     "Gangnam Style": 3,
     "John William Mashup": 2,
     "Pirates": 6,
-    "Believer": 4,
+    "Believer": 5,
     "KPOP Demon Hunters": 14,
     "Uptown Funk": 4,
     "How Far I'll Go from Moana": 6,
@@ -55,8 +55,8 @@
     "How Far I'll Go from Moana": 25,
     "KPOP Demon Hunters": 45,
     "Feliz Navidad": 26,
-    "All I Want for Christmas Is You": 29,
-    "PSA_Santa": 236,
+    "All I Want for Christmas Is You": 30,
+    "PSA_Santa": 237,
     "Little Drummer Boy": 18,
     "Santa Shark": 27,
     "Best of Frozen v2": 17,
@@ -69,7 +69,7 @@
     "Pirates": 25,
     "Rudolph The Red-Nosed Reindeer": 25,
     "Sleigh Ride": 16,
-    "Shake The Snow Globe": 17,
+    "Shake The Snow Globe": 18,
     "Taylor Swift Compilation": 15,
     "The Greatest Show": 24,
     "9 to 5": 19,
@@ -96,7 +96,7 @@
     "Queen Mashup": 14,
     "Danger Zone": 17,
     "Lets Groove": 13,
-    "Believer": 11,
+    "Believer": 12,
     "Christmas Eve Sarajevo": 19,
     "Best of Michael Jackson": 14,
     "Gangnam Style": 14,
@@ -112,7 +112,7 @@
     "frozen_heart": 12,
     "into_the_unknown": 10
    },
-   "totalRequests": 232,
+   "totalRequests": 233,
    "nights": {
     "2026-11-28": {
      "requests": {
@@ -1188,14 +1188,14 @@
       "Dance Mode": 1,
       "Fireflies": 1,
       "KPOP Demon Hunters": 1,
-      "Believer": 1
+      "Believer": 2
      },
      "plays": {
       "frozen_heart": 2,
       "do_you_want_to_build_a_snowman": 2,
       "in_summer": 2,
       "let_it_go": 2,
-      "PSA_Santa": 6,
+      "PSA_Santa": 7,
       "some_things_never_change": 2,
       "into_the_unknown": 2,
       "show_yourself": 2,
@@ -1214,12 +1214,14 @@
       "Dont stop the santa man": 1,
       "Fireflies": 1,
       "Christmas Eve Sarajevo": 1,
-      "Believer": 1,
+      "Believer": 2,
       "Light Of Christmas": 1,
       "Magic": 1,
-      "Step Into Christmas": 1
+      "Step Into Christmas": 1,
+      "Shake The Snow Globe": 1,
+      "All I Want for Christmas Is You": 1
      },
-     "totalRequests": 4
+     "totalRequests": 5
     }
    }
   }
