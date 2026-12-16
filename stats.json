@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T23:16:43Z",
+ "updated": "2026-12-16T23:26:55Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -27,7 +27,7 @@
     "John William Mashup": 2,
     "Pirates": 6,
     "Believer": 3,
-    "KPOP Demon Hunters": 13,
+    "KPOP Demon Hunters": 14,
     "Uptown Funk": 4,
     "How Far I'll Go from Moana": 6,
     "when_i_am_older": 2,
@@ -42,7 +42,7 @@
     "Rudolph The Red-Nosed Reindeer": 7,
     "Cold Heart (PNAU Remix)": 3,
     "Best of Wicked Part 1 Medley - Final": 4,
-    "Fireflies": 2,
+    "Fireflies": 3,
     "Kid On Christmas (Innovative Version)": 2,
     "Step Into Christmas": 2,
     "Sleigh Ride": 1,
@@ -53,7 +53,7 @@
    },
    "plays": {
     "How Far I'll Go from Moana": 25,
-    "KPOP Demon Hunters": 44,
+    "KPOP Demon Hunters": 45,
     "Feliz Navidad": 26,
     "All I Want for Christmas Is You": 29,
     "PSA_Santa": 234,
@@ -74,7 +74,7 @@
     "The Greatest Show": 24,
     "9 to 5": 19,
     "Magic": 19,
-    "Dont stop the santa man": 23,
+    "Dont stop the santa man": 24,
     "What Christmas Means to Me": 16,
     "Merry Christmas": 18,
     "December": 18,
@@ -100,7 +100,7 @@
     "Christmas Eve Sarajevo": 18,
     "Best of Michael Jackson": 14,
     "Gangnam Style": 14,
-    "Fireflies": 13,
+    "Fireflies": 14,
     "let_it_go": 16,
     "Best of Star Wars Medley": 13,
     "Cold Heart (PNAU Remix)": 15,
@@ -112,7 +112,7 @@
     "frozen_heart": 12,
     "into_the_unknown": 10
    },
-   "totalRequests": 229,
+   "totalRequests": 231,
    "nights": {
     "2026-11-28": {
      "requests": {
@@ -1185,7 +1185,9 @@
     },
     "2026-12-16": {
      "requests": {
-      "Dance Mode": 1
+      "Dance Mode": 1,
+      "Fireflies": 1,
+      "KPOP Demon Hunters": 1
      },
      "plays": {
       "frozen_heart": 2,
@@ -1200,16 +1202,18 @@
       "Encanto Compilation": 2,
       "Hot Chocolate": 2,
       "How Far I'll Go from Moana": 1,
-      "KPOP Demon Hunters": 1,
+      "KPOP Demon Hunters": 2,
       "Santa Shark": 1,
       "The Polar Express": 1,
       "You're Welcome": 1,
       "disney mashup": 1,
       "Pirates": 1,
       "December": 1,
-      "Feliz Navidad": 1
+      "Feliz Navidad": 1,
+      "Dont stop the santa man": 1,
+      "Fireflies": 1
      },
-     "totalRequests": 1
+     "totalRequests": 3
     }
    }
   }
