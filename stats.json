@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T23:37:06Z",
+ "updated": "2026-12-16T23:47:17Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -56,7 +56,7 @@
     "KPOP Demon Hunters": 45,
     "Feliz Navidad": 26,
     "All I Want for Christmas Is You": 29,
-    "PSA_Santa": 235,
+    "PSA_Santa": 236,
     "Little Drummer Boy": 18,
     "Santa Shark": 27,
     "Best of Frozen v2": 17,
@@ -73,18 +73,18 @@
     "Taylor Swift Compilation": 15,
     "The Greatest Show": 24,
     "9 to 5": 19,
-    "Magic": 19,
+    "Magic": 20,
     "Dont stop the santa man": 24,
     "What Christmas Means to Me": 16,
     "Merry Christmas": 18,
     "December": 18,
     "Candy Cane Lane": 22,
-    "Step Into Christmas": 21,
+    "Step Into Christmas": 22,
     "Sounding Joy": 15,
     "Kid On Christmas (Innovative Version)": 21,
     "The Christmas Song": 20,
     "It's Beginning To Look a Lot Like Christmas": 17,
-    "Light Of Christmas": 18,
+    "Light Of Christmas": 19,
     "Noel (He Is Born)": 15,
     "You Make It Feel Like Christmas": 17,
     "Christmas Can can": 15,
@@ -1195,7 +1195,7 @@
       "do_you_want_to_build_a_snowman": 2,
       "in_summer": 2,
       "let_it_go": 2,
-      "PSA_Santa": 5,
+      "PSA_Santa": 6,
       "some_things_never_change": 2,
       "into_the_unknown": 2,
       "show_yourself": 2,
@@ -1214,7 +1214,10 @@
       "Dont stop the santa man": 1,
       "Fireflies": 1,
       "Christmas Eve Sarajevo": 1,
-      "Believer": 1
+      "Believer": 1,
+      "Light Of Christmas": 1,
+      "Magic": 1,
+      "Step Into Christmas": 1
      },
      "totalRequests": 4
     }
