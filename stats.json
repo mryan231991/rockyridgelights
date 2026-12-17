@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T00:58:38Z",
+ "updated": "2026-12-17T01:08:51Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -27,8 +27,8 @@
     "John William Mashup": 2,
     "Pirates": 6,
     "Believer": 5,
-    "KPOP Demon Hunters": 15,
-    "Uptown Funk": 5,
+    "KPOP Demon Hunters": 16,
+    "Uptown Funk": 6,
     "How Far I'll Go from Moana": 6,
     "when_i_am_older": 3,
     "Shake The Snow Globe": 2,
@@ -73,7 +73,7 @@
     "Shake The Snow Globe": 18,
     "Taylor Swift Compilation": 15,
     "The Greatest Show": 24,
-    "9 to 5": 19,
+    "9 to 5": 20,
     "Magic": 20,
     "Dont stop the santa man": 24,
     "What Christmas Means to Me": 16,
@@ -81,7 +81,7 @@
     "December": 18,
     "Candy Cane Lane": 22,
     "Step Into Christmas": 22,
-    "Sounding Joy": 15,
+    "Sounding Joy": 16,
     "Kid On Christmas (Innovative Version)": 22,
     "The Christmas Song": 21,
     "It's Beginning To Look a Lot Like Christmas": 18,
@@ -89,7 +89,7 @@
     "Noel (He Is Born)": 16,
     "You Make It Feel Like Christmas": 18,
     "Christmas Can can": 15,
-    "Uptown Funk": 17,
+    "Uptown Funk": 18,
     "Don't Start Now": 13,
     "Shut Up and Dance": 14,
     "John William Mashup": 8,
@@ -113,7 +113,7 @@
     "frozen_heart": 12,
     "into_the_unknown": 10
    },
-   "totalRequests": 243,
+   "totalRequests": 245,
    "nights": {
     "2026-11-28": {
      "requests": {
@@ -1188,9 +1188,9 @@
      "requests": {
       "Dance Mode": 2,
       "Fireflies": 2,
-      "KPOP Demon Hunters": 2,
+      "KPOP Demon Hunters": 3,
       "Believer": 2,
-      "Uptown Funk": 1,
+      "Uptown Funk": 2,
       "when_i_am_older": 1,
       "All I Want for Christmas Is You": 1,
       "The Polar Express": 1,
@@ -1228,7 +1228,7 @@
       "Step Into Christmas": 1,
       "Shake The Snow Globe": 1,
       "All I Want for Christmas Is You": 2,
-      "Uptown Funk": 1,
+      "Uptown Funk": 2,
       "when_i_am_older": 1,
       "Little Drummer Boy": 1,
       "You Make It Feel Like Christmas": 1,
@@ -1236,9 +1236,11 @@
       "Noel (He Is Born)": 1,
       "The Christmas Song": 1,
       "Kid On Christmas (Innovative Version)": 1,
-      "Merry Christmas": 1
+      "Merry Christmas": 1,
+      "Sounding Joy": 1,
+      "9 to 5": 1
      },
-     "totalRequests": 15
+     "totalRequests": 17
     }
    }
   }
