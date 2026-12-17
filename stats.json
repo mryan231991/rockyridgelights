@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T23:37:09Z",
+ "updated": "2026-12-17T23:47:21Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -15,7 +15,7 @@
     "Santa Shark": 10,
     "Little Drummer Boy": 3,
     "Best of Michael Jackson": 5,
-    "The Polar Express": 7,
+    "The Polar Express": 8,
     "let_it_go": 6,
     "Hot Chocolate": 5,
     "Dont stop the santa man": 5,
@@ -52,25 +52,26 @@
     "It's Beginning To Look a Lot Like Christmas": 2,
     "You Make It Feel Like Christmas": 1,
     "The Christmas Song": 1,
-    "frozen_heart": 1
+    "frozen_heart": 1,
+    "What Christmas Means to Me": 1
    },
    "plays": {
     "How Far I'll Go from Moana": 26,
     "KPOP Demon Hunters": 48,
     "Feliz Navidad": 27,
     "All I Want for Christmas Is You": 31,
-    "PSA_Santa": 254,
+    "PSA_Santa": 255,
     "Little Drummer Boy": 19,
     "Santa Shark": 28,
     "Best of Frozen v2": 17,
     "disney mashup": 25,
     "You're Welcome": 30,
-    "The Polar Express": 43,
+    "The Polar Express": 44,
     "Hot Chocolate": 44,
     "Encanto Compilation": 26,
     "Dance Mode": 51,
     "Pirates": 26,
-    "Rudolph The Red-Nosed Reindeer": 26,
+    "Rudolph The Red-Nosed Reindeer": 27,
     "Sleigh Ride": 16,
     "Shake The Snow Globe": 18,
     "Taylor Swift Compilation": 16,
@@ -78,7 +79,7 @@
     "9 to 5": 21,
     "Magic": 21,
     "Dont stop the santa man": 26,
-    "What Christmas Means to Me": 16,
+    "What Christmas Means to Me": 17,
     "Merry Christmas": 19,
     "December": 18,
     "Candy Cane Lane": 23,
@@ -90,7 +91,7 @@
     "Light Of Christmas": 19,
     "Noel (He Is Born)": 16,
     "You Make It Feel Like Christmas": 18,
-    "Christmas Can can": 15,
+    "Christmas Can can": 16,
     "Uptown Funk": 19,
     "Don't Start Now": 15,
     "Shut Up and Dance": 14,
@@ -115,7 +116,7 @@
     "frozen_heart": 15,
     "into_the_unknown": 11
    },
-   "totalRequests": 265,
+   "totalRequests": 267,
    "nights": {
     "2026-11-28": {
      "requests": {
@@ -1257,7 +1258,7 @@
     "2026-12-17": {
      "requests": {
       "Candy Cane Lane": 1,
-      "The Polar Express": 1,
+      "The Polar Express": 2,
       "Dance Mode": 2,
       "Don't Start Now": 1,
       "Dont stop the santa man": 1,
@@ -1266,19 +1267,20 @@
       "do_you_want_to_build_a_snowman": 1,
       "You're Welcome": 1,
       "Rudolph The Red-Nosed Reindeer": 1,
-      "Hot Chocolate": 1
+      "Hot Chocolate": 1,
+      "What Christmas Means to Me": 1
      },
      "plays": {
       "frozen_heart": 3,
       "do_you_want_to_build_a_snowman": 3,
       "in_summer": 2,
       "let_it_go": 2,
-      "PSA_Santa": 9,
+      "PSA_Santa": 10,
       "some_things_never_change": 3,
       "into_the_unknown": 1,
       "show_yourself": 1,
       "Candy Cane Lane": 1,
-      "The Polar Express": 2,
+      "The Polar Express": 3,
       "Dance Mode": 3,
       "Encanto Compilation": 1,
       "Hot Chocolate": 3,
@@ -1292,9 +1294,11 @@
       "Magic": 1,
       "Don't Start Now": 1,
       "Dont stop the santa man": 2,
-      "Rudolph The Red-Nosed Reindeer": 1
+      "Rudolph The Red-Nosed Reindeer": 2,
+      "What Christmas Means to Me": 1,
+      "Christmas Can can": 1
      },
-     "totalRequests": 12
+     "totalRequests": 14
     }
    }
   }
