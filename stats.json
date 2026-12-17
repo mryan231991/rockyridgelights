@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T23:26:57Z",
+ "updated": "2026-12-17T23:37:09Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -9,7 +9,7 @@
     "Dance Mode": 28,
     "disney mashup": 7,
     "The Greatest Show": 11,
-    "You're Welcome": 7,
+    "You're Welcome": 8,
     "Best of Frozen v2": 3,
     "9 to 5": 10,
     "Santa Shark": 10,
@@ -17,11 +17,11 @@
     "Best of Michael Jackson": 5,
     "The Polar Express": 7,
     "let_it_go": 6,
-    "Hot Chocolate": 4,
+    "Hot Chocolate": 5,
     "Dont stop the santa man": 5,
     "Best of Star Wars Medley": 3,
     "Danger Zone": 5,
-    "do_you_want_to_build_a_snowman": 7,
+    "do_you_want_to_build_a_snowman": 8,
     "some_things_never_change": 4,
     "Gangnam Style": 3,
     "John William Mashup": 2,
@@ -39,7 +39,7 @@
     "Don't Start Now": 3,
     "in_summer": 2,
     "show_yourself": 1,
-    "Rudolph The Red-Nosed Reindeer": 7,
+    "Rudolph The Red-Nosed Reindeer": 8,
     "Cold Heart (PNAU Remix)": 3,
     "Best of Wicked Part 1 Medley - Final": 4,
     "Fireflies": 4,
@@ -51,25 +51,26 @@
     "Lets Groove": 1,
     "It's Beginning To Look a Lot Like Christmas": 2,
     "You Make It Feel Like Christmas": 1,
-    "The Christmas Song": 1
+    "The Christmas Song": 1,
+    "frozen_heart": 1
    },
    "plays": {
     "How Far I'll Go from Moana": 26,
     "KPOP Demon Hunters": 48,
     "Feliz Navidad": 27,
     "All I Want for Christmas Is You": 31,
-    "PSA_Santa": 252,
+    "PSA_Santa": 254,
     "Little Drummer Boy": 19,
     "Santa Shark": 28,
     "Best of Frozen v2": 17,
     "disney mashup": 25,
-    "You're Welcome": 29,
+    "You're Welcome": 30,
     "The Polar Express": 43,
-    "Hot Chocolate": 43,
+    "Hot Chocolate": 44,
     "Encanto Compilation": 26,
     "Dance Mode": 51,
     "Pirates": 26,
-    "Rudolph The Red-Nosed Reindeer": 25,
+    "Rudolph The Red-Nosed Reindeer": 26,
     "Sleigh Ride": 16,
     "Shake The Snow Globe": 18,
     "Taylor Swift Compilation": 16,
@@ -106,15 +107,15 @@
     "let_it_go": 18,
     "Best of Star Wars Medley": 13,
     "Cold Heart (PNAU Remix)": 15,
-    "do_you_want_to_build_a_snowman": 20,
+    "do_you_want_to_build_a_snowman": 21,
     "some_things_never_change": 16,
     "when_i_am_older": 3,
     "in_summer": 15,
     "show_yourself": 12,
-    "frozen_heart": 14,
+    "frozen_heart": 15,
     "into_the_unknown": 11
    },
-   "totalRequests": 260,
+   "totalRequests": 265,
    "nights": {
     "2026-11-28": {
      "requests": {
@@ -1260,14 +1261,19 @@
       "Dance Mode": 2,
       "Don't Start Now": 1,
       "Dont stop the santa man": 1,
-      "some_things_never_change": 1
+      "some_things_never_change": 1,
+      "frozen_heart": 1,
+      "do_you_want_to_build_a_snowman": 1,
+      "You're Welcome": 1,
+      "Rudolph The Red-Nosed Reindeer": 1,
+      "Hot Chocolate": 1
      },
      "plays": {
-      "frozen_heart": 2,
-      "do_you_want_to_build_a_snowman": 2,
+      "frozen_heart": 3,
+      "do_you_want_to_build_a_snowman": 3,
       "in_summer": 2,
       "let_it_go": 2,
-      "PSA_Santa": 7,
+      "PSA_Santa": 9,
       "some_things_never_change": 3,
       "into_the_unknown": 1,
       "show_yourself": 1,
@@ -1275,19 +1281,20 @@
       "The Polar Express": 2,
       "Dance Mode": 3,
       "Encanto Compilation": 1,
-      "Hot Chocolate": 2,
+      "Hot Chocolate": 3,
       "How Far I'll Go from Moana": 1,
       "KPOP Demon Hunters": 1,
       "Santa Shark": 1,
-      "You're Welcome": 1,
+      "You're Welcome": 2,
       "disney mashup": 1,
       "Pirates": 1,
       "The Christmas Song": 1,
       "Magic": 1,
       "Don't Start Now": 1,
-      "Dont stop the santa man": 2
+      "Dont stop the santa man": 2,
+      "Rudolph The Red-Nosed Reindeer": 1
      },
-     "totalRequests": 7
+     "totalRequests": 12
     }
    }
   }
