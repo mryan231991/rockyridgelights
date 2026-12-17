@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T00:38:12Z",
+ "updated": "2026-12-17T00:48:27Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -83,10 +83,10 @@
     "Step Into Christmas": 22,
     "Sounding Joy": 15,
     "Kid On Christmas (Innovative Version)": 21,
-    "The Christmas Song": 20,
+    "The Christmas Song": 21,
     "It's Beginning To Look a Lot Like Christmas": 18,
     "Light Of Christmas": 19,
-    "Noel (He Is Born)": 15,
+    "Noel (He Is Born)": 16,
     "You Make It Feel Like Christmas": 18,
     "Christmas Can can": 15,
     "Uptown Funk": 17,
@@ -1232,7 +1232,9 @@
       "when_i_am_older": 1,
       "Little Drummer Boy": 1,
       "You Make It Feel Like Christmas": 1,
-      "It's Beginning To Look a Lot Like Christmas": 1
+      "It's Beginning To Look a Lot Like Christmas": 1,
+      "Noel (He Is Born)": 1,
+      "The Christmas Song": 1
      },
      "totalRequests": 15
     }
