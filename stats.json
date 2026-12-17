@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-17T00:07:45Z",
+ "updated": "2026-12-17T00:17:57Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
-    "Feliz Navidad": 13,
-    "All I Want for Christmas Is You": 15,
+    "Feliz Navidad": 14,
+    "All I Want for Christmas Is You": 16,
     "Taylor Swift Compilation": 4,
     "Dance Mode": 25,
     "disney mashup": 7,
@@ -15,7 +15,7 @@
     "Santa Shark": 10,
     "Little Drummer Boy": 3,
     "Best of Michael Jackson": 3,
-    "The Polar Express": 5,
+    "The Polar Express": 6,
     "let_it_go": 6,
     "Hot Chocolate": 4,
     "Dont stop the santa man": 4,
@@ -54,15 +54,15 @@
    "plays": {
     "How Far I'll Go from Moana": 25,
     "KPOP Demon Hunters": 45,
-    "Feliz Navidad": 26,
-    "All I Want for Christmas Is You": 30,
-    "PSA_Santa": 238,
+    "Feliz Navidad": 27,
+    "All I Want for Christmas Is You": 31,
+    "PSA_Santa": 239,
     "Little Drummer Boy": 18,
     "Santa Shark": 27,
     "Best of Frozen v2": 17,
     "disney mashup": 24,
     "You're Welcome": 28,
-    "The Polar Express": 39,
+    "The Polar Express": 40,
     "Hot Chocolate": 41,
     "Encanto Compilation": 25,
     "Dance Mode": 47,
@@ -112,7 +112,7 @@
     "frozen_heart": 12,
     "into_the_unknown": 10
    },
-   "totalRequests": 236,
+   "totalRequests": 239,
    "nights": {
     "2026-11-28": {
      "requests": {
@@ -1190,14 +1190,17 @@
       "KPOP Demon Hunters": 1,
       "Believer": 2,
       "Uptown Funk": 1,
-      "when_i_am_older": 1
+      "when_i_am_older": 1,
+      "All I Want for Christmas Is You": 1,
+      "The Polar Express": 1,
+      "Feliz Navidad": 1
      },
      "plays": {
       "frozen_heart": 2,
       "do_you_want_to_build_a_snowman": 2,
       "in_summer": 2,
       "let_it_go": 2,
-      "PSA_Santa": 8,
+      "PSA_Santa": 9,
       "some_things_never_change": 2,
       "into_the_unknown": 2,
       "show_yourself": 2,
@@ -1207,12 +1210,12 @@
       "How Far I'll Go from Moana": 1,
       "KPOP Demon Hunters": 2,
       "Santa Shark": 1,
-      "The Polar Express": 1,
+      "The Polar Express": 2,
       "You're Welcome": 1,
       "disney mashup": 1,
       "Pirates": 1,
       "December": 1,
-      "Feliz Navidad": 1,
+      "Feliz Navidad": 2,
       "Dont stop the santa man": 1,
       "Fireflies": 1,
       "Christmas Eve Sarajevo": 1,
@@ -1221,11 +1224,11 @@
       "Magic": 1,
       "Step Into Christmas": 1,
       "Shake The Snow Globe": 1,
-      "All I Want for Christmas Is You": 1,
+      "All I Want for Christmas Is You": 2,
       "Uptown Funk": 1,
       "when_i_am_older": 1
      },
-     "totalRequests": 8
+     "totalRequests": 11
     }
    }
   }
