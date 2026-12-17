@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-17T23:16:46Z",
+ "updated": "2026-12-17T23:26:57Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
     "Feliz Navidad": 14,
     "All I Want for Christmas Is You": 16,
     "Taylor Swift Compilation": 4,
-    "Dance Mode": 27,
+    "Dance Mode": 28,
     "disney mashup": 7,
     "The Greatest Show": 11,
     "You're Welcome": 7,
@@ -22,7 +22,7 @@
     "Best of Star Wars Medley": 3,
     "Danger Zone": 5,
     "do_you_want_to_build_a_snowman": 7,
-    "some_things_never_change": 3,
+    "some_things_never_change": 4,
     "Gangnam Style": 3,
     "John William Mashup": 2,
     "Pirates": 6,
@@ -58,7 +58,7 @@
     "KPOP Demon Hunters": 48,
     "Feliz Navidad": 27,
     "All I Want for Christmas Is You": 31,
-    "PSA_Santa": 251,
+    "PSA_Santa": 252,
     "Little Drummer Boy": 19,
     "Santa Shark": 28,
     "Best of Frozen v2": 17,
@@ -67,7 +67,7 @@
     "The Polar Express": 43,
     "Hot Chocolate": 43,
     "Encanto Compilation": 26,
-    "Dance Mode": 50,
+    "Dance Mode": 51,
     "Pirates": 26,
     "Rudolph The Red-Nosed Reindeer": 25,
     "Sleigh Ride": 16,
@@ -76,7 +76,7 @@
     "The Greatest Show": 24,
     "9 to 5": 21,
     "Magic": 21,
-    "Dont stop the santa man": 25,
+    "Dont stop the santa man": 26,
     "What Christmas Means to Me": 16,
     "Merry Christmas": 19,
     "December": 18,
@@ -107,14 +107,14 @@
     "Best of Star Wars Medley": 13,
     "Cold Heart (PNAU Remix)": 15,
     "do_you_want_to_build_a_snowman": 20,
-    "some_things_never_change": 15,
+    "some_things_never_change": 16,
     "when_i_am_older": 3,
     "in_summer": 15,
     "show_yourself": 12,
     "frozen_heart": 14,
     "into_the_unknown": 11
    },
-   "totalRequests": 258,
+   "totalRequests": 260,
    "nights": {
     "2026-11-28": {
      "requests": {
@@ -1257,22 +1257,23 @@
      "requests": {
       "Candy Cane Lane": 1,
       "The Polar Express": 1,
-      "Dance Mode": 1,
+      "Dance Mode": 2,
       "Don't Start Now": 1,
-      "Dont stop the santa man": 1
+      "Dont stop the santa man": 1,
+      "some_things_never_change": 1
      },
      "plays": {
       "frozen_heart": 2,
       "do_you_want_to_build_a_snowman": 2,
       "in_summer": 2,
       "let_it_go": 2,
-      "PSA_Santa": 6,
-      "some_things_never_change": 2,
+      "PSA_Santa": 7,
+      "some_things_never_change": 3,
       "into_the_unknown": 1,
       "show_yourself": 1,
       "Candy Cane Lane": 1,
       "The Polar Express": 2,
-      "Dance Mode": 2,
+      "Dance Mode": 3,
       "Encanto Compilation": 1,
       "Hot Chocolate": 2,
       "How Far I'll Go from Moana": 1,
@@ -1284,9 +1285,9 @@
       "The Christmas Song": 1,
       "Magic": 1,
       "Don't Start Now": 1,
-      "Dont stop the santa man": 1
+      "Dont stop the santa man": 2
      },
-     "totalRequests": 5
+     "totalRequests": 7
     }
    }
   }
