@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T01:29:14Z",
+ "updated": "2026-12-17T01:39:25Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -49,15 +49,16 @@
     "Encanto Compilation": 2,
     "Queen Mashup": 2,
     "Lets Groove": 1,
-    "It's Beginning To Look a Lot Like Christmas": 1,
-    "You Make It Feel Like Christmas": 1
+    "It's Beginning To Look a Lot Like Christmas": 2,
+    "You Make It Feel Like Christmas": 1,
+    "The Christmas Song": 1
    },
    "plays": {
     "How Far I'll Go from Moana": 25,
     "KPOP Demon Hunters": 47,
     "Feliz Navidad": 27,
     "All I Want for Christmas Is You": 31,
-    "PSA_Santa": 244,
+    "PSA_Santa": 245,
     "Little Drummer Boy": 19,
     "Santa Shark": 27,
     "Best of Frozen v2": 17,
@@ -83,8 +84,8 @@
     "Step Into Christmas": 22,
     "Sounding Joy": 16,
     "Kid On Christmas (Innovative Version)": 22,
-    "The Christmas Song": 21,
-    "It's Beginning To Look a Lot Like Christmas": 18,
+    "The Christmas Song": 22,
+    "It's Beginning To Look a Lot Like Christmas": 19,
     "Light Of Christmas": 19,
     "Noel (He Is Born)": 16,
     "You Make It Feel Like Christmas": 18,
@@ -95,7 +96,7 @@
     "John William Mashup": 8,
     "Best of Wicked Part 1 Medley - Final": 15,
     "Queen Mashup": 14,
-    "Danger Zone": 17,
+    "Danger Zone": 18,
     "Lets Groove": 13,
     "Believer": 12,
     "Christmas Eve Sarajevo": 19,
@@ -113,7 +114,7 @@
     "frozen_heart": 12,
     "into_the_unknown": 10
    },
-   "totalRequests": 250,
+   "totalRequests": 252,
    "nights": {
     "2026-11-28": {
      "requests": {
@@ -1199,14 +1200,16 @@
       "You Make It Feel Like Christmas": 1,
       "Don't Start Now": 1,
       "Best of Michael Jackson": 2,
-      "9 to 5": 1
+      "9 to 5": 1,
+      "It's Beginning To Look a Lot Like Christmas": 1,
+      "The Christmas Song": 1
      },
      "plays": {
       "frozen_heart": 2,
       "do_you_want_to_build_a_snowman": 3,
       "in_summer": 2,
       "let_it_go": 2,
-      "PSA_Santa": 14,
+      "PSA_Santa": 15,
       "some_things_never_change": 2,
       "into_the_unknown": 2,
       "show_yourself": 2,
@@ -1235,17 +1238,18 @@
       "when_i_am_older": 1,
       "Little Drummer Boy": 1,
       "You Make It Feel Like Christmas": 1,
-      "It's Beginning To Look a Lot Like Christmas": 1,
+      "It's Beginning To Look a Lot Like Christmas": 2,
       "Noel (He Is Born)": 1,
-      "The Christmas Song": 1,
+      "The Christmas Song": 2,
       "Kid On Christmas (Innovative Version)": 1,
       "Merry Christmas": 1,
       "Sounding Joy": 1,
       "9 to 5": 2,
       "Don't Start Now": 1,
-      "Best of Michael Jackson": 2
+      "Best of Michael Jackson": 2,
+      "Danger Zone": 1
      },
-     "totalRequests": 22
+     "totalRequests": 24
     }
    }
   }
