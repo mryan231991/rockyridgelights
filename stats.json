@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T00:17:57Z",
+ "updated": "2026-12-17T00:28:10Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -27,7 +27,7 @@
     "John William Mashup": 2,
     "Pirates": 6,
     "Believer": 5,
-    "KPOP Demon Hunters": 14,
+    "KPOP Demon Hunters": 15,
     "Uptown Funk": 5,
     "How Far I'll Go from Moana": 6,
     "when_i_am_older": 3,
@@ -53,11 +53,11 @@
    },
    "plays": {
     "How Far I'll Go from Moana": 25,
-    "KPOP Demon Hunters": 45,
+    "KPOP Demon Hunters": 46,
     "Feliz Navidad": 27,
     "All I Want for Christmas Is You": 31,
-    "PSA_Santa": 239,
-    "Little Drummer Boy": 18,
+    "PSA_Santa": 240,
+    "Little Drummer Boy": 19,
     "Santa Shark": 27,
     "Best of Frozen v2": 17,
     "disney mashup": 24,
@@ -112,7 +112,7 @@
     "frozen_heart": 12,
     "into_the_unknown": 10
    },
-   "totalRequests": 239,
+   "totalRequests": 240,
    "nights": {
     "2026-11-28": {
      "requests": {
@@ -1187,7 +1187,7 @@
      "requests": {
       "Dance Mode": 2,
       "Fireflies": 1,
-      "KPOP Demon Hunters": 1,
+      "KPOP Demon Hunters": 2,
       "Believer": 2,
       "Uptown Funk": 1,
       "when_i_am_older": 1,
@@ -1200,7 +1200,7 @@
       "do_you_want_to_build_a_snowman": 2,
       "in_summer": 2,
       "let_it_go": 2,
-      "PSA_Santa": 9,
+      "PSA_Santa": 10,
       "some_things_never_change": 2,
       "into_the_unknown": 2,
       "show_yourself": 2,
@@ -1208,7 +1208,7 @@
       "Encanto Compilation": 2,
       "Hot Chocolate": 2,
       "How Far I'll Go from Moana": 1,
-      "KPOP Demon Hunters": 2,
+      "KPOP Demon Hunters": 3,
       "Santa Shark": 1,
       "The Polar Express": 2,
       "You're Welcome": 1,
@@ -1226,9 +1226,10 @@
       "Shake The Snow Globe": 1,
       "All I Want for Christmas Is You": 2,
       "Uptown Funk": 1,
-      "when_i_am_older": 1
+      "when_i_am_older": 1,
+      "Little Drummer Boy": 1
      },
-     "totalRequests": 11
+     "totalRequests": 12
     }
    }
   }
