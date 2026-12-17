@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T22:05:28Z",
+ "updated": "2026-12-17T22:15:40Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -15,7 +15,7 @@
     "Santa Shark": 10,
     "Little Drummer Boy": 3,
     "Best of Michael Jackson": 5,
-    "The Polar Express": 6,
+    "The Polar Express": 7,
     "let_it_go": 6,
     "Hot Chocolate": 4,
     "Dont stop the santa man": 4,
@@ -35,7 +35,7 @@
     "Christmas Eve Sarajevo": 5,
     "Shut Up and Dance": 1,
     "Magic": 2,
-    "Candy Cane Lane": 4,
+    "Candy Cane Lane": 5,
     "Don't Start Now": 2,
     "in_summer": 2,
     "show_yourself": 1,
@@ -64,7 +64,7 @@
     "Best of Frozen v2": 17,
     "disney mashup": 24,
     "You're Welcome": 28,
-    "The Polar Express": 41,
+    "The Polar Express": 42,
     "Hot Chocolate": 41,
     "Encanto Compilation": 25,
     "Dance Mode": 48,
@@ -80,7 +80,7 @@
     "What Christmas Means to Me": 16,
     "Merry Christmas": 19,
     "December": 18,
-    "Candy Cane Lane": 22,
+    "Candy Cane Lane": 23,
     "Step Into Christmas": 22,
     "Sounding Joy": 16,
     "Kid On Christmas (Innovative Version)": 22,
@@ -107,14 +107,14 @@
     "Best of Star Wars Medley": 13,
     "Cold Heart (PNAU Remix)": 15,
     "do_you_want_to_build_a_snowman": 19,
-    "some_things_never_change": 13,
+    "some_things_never_change": 14,
     "when_i_am_older": 3,
     "in_summer": 14,
-    "show_yourself": 11,
+    "show_yourself": 12,
     "frozen_heart": 13,
-    "into_the_unknown": 10
+    "into_the_unknown": 11
    },
-   "totalRequests": 253,
+   "totalRequests": 255,
    "nights": {
     "2026-11-28": {
      "requests": {
@@ -1254,15 +1254,23 @@
      "totalRequests": 25
     },
     "2026-12-17": {
-     "requests": {},
+     "requests": {
+      "Candy Cane Lane": 1,
+      "The Polar Express": 1
+     },
      "plays": {
       "frozen_heart": 1,
       "do_you_want_to_build_a_snowman": 1,
       "in_summer": 1,
       "let_it_go": 1,
-      "PSA_Santa": 1
+      "PSA_Santa": 1,
+      "some_things_never_change": 1,
+      "into_the_unknown": 1,
+      "show_yourself": 1,
+      "Candy Cane Lane": 1,
+      "The Polar Express": 1
      },
-     "totalRequests": 0
+     "totalRequests": 2
     }
    }
   }
