@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-18T00:48:33Z",
+ "updated": "2026-12-18T00:58:45Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
-    "Feliz Navidad": 14,
+    "Feliz Navidad": 15,
     "All I Want for Christmas Is You": 16,
     "Taylor Swift Compilation": 4,
     "Dance Mode": 29,
@@ -21,9 +21,9 @@
     "Dont stop the santa man": 5,
     "Best of Star Wars Medley": 4,
     "Danger Zone": 5,
-    "do_you_want_to_build_a_snowman": 8,
+    "do_you_want_to_build_a_snowman": 9,
     "some_things_never_change": 4,
-    "Gangnam Style": 3,
+    "Gangnam Style": 4,
     "John William Mashup": 2,
     "Pirates": 6,
     "Believer": 6,
@@ -58,9 +58,9 @@
    "plays": {
     "How Far I'll Go from Moana": 26,
     "KPOP Demon Hunters": 48,
-    "Feliz Navidad": 28,
+    "Feliz Navidad": 29,
     "All I Want for Christmas Is You": 32,
-    "PSA_Santa": 259,
+    "PSA_Santa": 260,
     "Little Drummer Boy": 20,
     "Santa Shark": 28,
     "Best of Frozen v2": 17,
@@ -103,12 +103,12 @@
     "Believer": 13,
     "Christmas Eve Sarajevo": 20,
     "Best of Michael Jackson": 17,
-    "Gangnam Style": 14,
+    "Gangnam Style": 15,
     "Fireflies": 15,
     "let_it_go": 18,
     "Best of Star Wars Medley": 14,
     "Cold Heart (PNAU Remix)": 15,
-    "do_you_want_to_build_a_snowman": 21,
+    "do_you_want_to_build_a_snowman": 22,
     "some_things_never_change": 16,
     "when_i_am_older": 3,
     "in_summer": 15,
@@ -116,7 +116,7 @@
     "frozen_heart": 15,
     "into_the_unknown": 11
    },
-   "totalRequests": 271,
+   "totalRequests": 274,
    "nights": {
     "2026-11-28": {
      "requests": {
@@ -1264,21 +1264,23 @@
       "Dont stop the santa man": 1,
       "some_things_never_change": 1,
       "frozen_heart": 1,
-      "do_you_want_to_build_a_snowman": 1,
+      "do_you_want_to_build_a_snowman": 2,
       "You're Welcome": 1,
       "Rudolph The Red-Nosed Reindeer": 1,
       "Hot Chocolate": 1,
       "What Christmas Means to Me": 1,
       "Believer": 1,
       "Best of Michael Jackson": 1,
-      "Best of Star Wars Medley": 1
+      "Best of Star Wars Medley": 1,
+      "Feliz Navidad": 1,
+      "Gangnam Style": 1
      },
      "plays": {
       "frozen_heart": 3,
-      "do_you_want_to_build_a_snowman": 3,
+      "do_you_want_to_build_a_snowman": 4,
       "in_summer": 2,
       "let_it_go": 2,
-      "PSA_Santa": 14,
+      "PSA_Santa": 15,
       "some_things_never_change": 3,
       "into_the_unknown": 1,
       "show_yourself": 1,
@@ -1302,7 +1304,7 @@
       "Christmas Can can": 1,
       "Merry Christmas": 1,
       "It's Beginning To Look a Lot Like Christmas": 1,
-      "Feliz Navidad": 1,
+      "Feliz Navidad": 2,
       "Christmas Eve Sarajevo": 1,
       "Little Drummer Boy": 1,
       "December": 1,
@@ -1311,9 +1313,10 @@
       "All I Want for Christmas Is You": 1,
       "Believer": 1,
       "Best of Michael Jackson": 1,
-      "Best of Star Wars Medley": 1
+      "Best of Star Wars Medley": 1,
+      "Gangnam Style": 1
      },
-     "totalRequests": 18
+     "totalRequests": 21
     }
    }
   }
