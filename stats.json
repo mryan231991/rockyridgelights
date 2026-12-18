@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T01:39:35Z",
+ "updated": "2026-12-18T01:49:46Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -92,14 +92,14 @@
     "Noel (He Is Born)": 16,
     "You Make It Feel Like Christmas": 18,
     "Christmas Can can": 16,
-    "Uptown Funk": 19,
+    "Uptown Funk": 20,
     "Don't Start Now": 15,
     "Shut Up and Dance": 14,
     "John William Mashup": 9,
     "Best of Wicked Part 1 Medley - Final": 16,
     "Queen Mashup": 14,
     "Danger Zone": 18,
-    "Lets Groove": 13,
+    "Lets Groove": 14,
     "Believer": 14,
     "Christmas Eve Sarajevo": 20,
     "Best of Michael Jackson": 18,
@@ -1320,7 +1320,9 @@
       "Best of Star Wars Medley": 2,
       "Gangnam Style": 1,
       "Taylor Swift Compilation": 1,
-      "John William Mashup": 1
+      "John William Mashup": 1,
+      "Uptown Funk": 1,
+      "Lets Groove": 1
      },
      "totalRequests": 26
     }
