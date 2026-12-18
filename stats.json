@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-18T00:38:22Z",
+ "updated": "2026-12-18T00:48:33Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
     "Feliz Navidad": 14,
     "All I Want for Christmas Is You": 16,
     "Taylor Swift Compilation": 4,
-    "Dance Mode": 28,
+    "Dance Mode": 29,
     "disney mashup": 7,
     "The Greatest Show": 11,
     "You're Welcome": 8,
@@ -19,7 +19,7 @@
     "let_it_go": 6,
     "Hot Chocolate": 5,
     "Dont stop the santa man": 5,
-    "Best of Star Wars Medley": 3,
+    "Best of Star Wars Medley": 4,
     "Danger Zone": 5,
     "do_you_want_to_build_a_snowman": 8,
     "some_things_never_change": 4,
@@ -60,7 +60,7 @@
     "KPOP Demon Hunters": 48,
     "Feliz Navidad": 28,
     "All I Want for Christmas Is You": 32,
-    "PSA_Santa": 258,
+    "PSA_Santa": 259,
     "Little Drummer Boy": 20,
     "Santa Shark": 28,
     "Best of Frozen v2": 17,
@@ -69,7 +69,7 @@
     "The Polar Express": 45,
     "Hot Chocolate": 44,
     "Encanto Compilation": 26,
-    "Dance Mode": 51,
+    "Dance Mode": 52,
     "Pirates": 26,
     "Rudolph The Red-Nosed Reindeer": 27,
     "Sleigh Ride": 17,
@@ -106,7 +106,7 @@
     "Gangnam Style": 14,
     "Fireflies": 15,
     "let_it_go": 18,
-    "Best of Star Wars Medley": 13,
+    "Best of Star Wars Medley": 14,
     "Cold Heart (PNAU Remix)": 15,
     "do_you_want_to_build_a_snowman": 21,
     "some_things_never_change": 16,
@@ -116,7 +116,7 @@
     "frozen_heart": 15,
     "into_the_unknown": 11
    },
-   "totalRequests": 269,
+   "totalRequests": 271,
    "nights": {
     "2026-11-28": {
      "requests": {
@@ -1259,7 +1259,7 @@
      "requests": {
       "Candy Cane Lane": 1,
       "The Polar Express": 2,
-      "Dance Mode": 2,
+      "Dance Mode": 3,
       "Don't Start Now": 1,
       "Dont stop the santa man": 1,
       "some_things_never_change": 1,
@@ -1270,20 +1270,21 @@
       "Hot Chocolate": 1,
       "What Christmas Means to Me": 1,
       "Believer": 1,
-      "Best of Michael Jackson": 1
+      "Best of Michael Jackson": 1,
+      "Best of Star Wars Medley": 1
      },
      "plays": {
       "frozen_heart": 3,
       "do_you_want_to_build_a_snowman": 3,
       "in_summer": 2,
       "let_it_go": 2,
-      "PSA_Santa": 13,
+      "PSA_Santa": 14,
       "some_things_never_change": 3,
       "into_the_unknown": 1,
       "show_yourself": 1,
       "Candy Cane Lane": 2,
       "The Polar Express": 4,
-      "Dance Mode": 3,
+      "Dance Mode": 4,
       "Encanto Compilation": 1,
       "Hot Chocolate": 3,
       "How Far I'll Go from Moana": 1,
@@ -1309,9 +1310,10 @@
       "Kid On Christmas (Innovative Version)": 1,
       "All I Want for Christmas Is You": 1,
       "Believer": 1,
-      "Best of Michael Jackson": 1
+      "Best of Michael Jackson": 1,
+      "Best of Star Wars Medley": 1
      },
-     "totalRequests": 16
+     "totalRequests": 18
     }
    }
   }
