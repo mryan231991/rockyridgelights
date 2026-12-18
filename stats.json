@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T01:19:11Z",
+ "updated": "2026-12-18T01:29:23Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -60,7 +60,7 @@
     "KPOP Demon Hunters": 50,
     "Feliz Navidad": 29,
     "All I Want for Christmas Is You": 32,
-    "PSA_Santa": 262,
+    "PSA_Santa": 263,
     "Little Drummer Boy": 20,
     "Santa Shark": 29,
     "Best of Frozen v2": 17,
@@ -100,9 +100,9 @@
     "Queen Mashup": 14,
     "Danger Zone": 18,
     "Lets Groove": 13,
-    "Believer": 13,
+    "Believer": 14,
     "Christmas Eve Sarajevo": 20,
-    "Best of Michael Jackson": 17,
+    "Best of Michael Jackson": 18,
     "Gangnam Style": 15,
     "Fireflies": 15,
     "let_it_go": 18,
@@ -1284,7 +1284,7 @@
       "do_you_want_to_build_a_snowman": 4,
       "in_summer": 2,
       "let_it_go": 2,
-      "PSA_Santa": 17,
+      "PSA_Santa": 18,
       "some_things_never_change": 3,
       "into_the_unknown": 1,
       "show_yourself": 1,
@@ -1315,8 +1315,8 @@
       "Sleigh Ride": 2,
       "Kid On Christmas (Innovative Version)": 1,
       "All I Want for Christmas Is You": 1,
-      "Believer": 1,
-      "Best of Michael Jackson": 1,
+      "Believer": 2,
+      "Best of Michael Jackson": 2,
       "Best of Star Wars Medley": 1,
       "Gangnam Style": 1,
       "Taylor Swift Compilation": 1
