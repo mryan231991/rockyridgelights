@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T01:08:59Z",
+ "updated": "2026-12-18T01:19:11Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -12,7 +12,7 @@
     "You're Welcome": 8,
     "Best of Frozen v2": 3,
     "9 to 5": 10,
-    "Santa Shark": 10,
+    "Santa Shark": 11,
     "Little Drummer Boy": 3,
     "Best of Michael Jackson": 6,
     "The Polar Express": 8,
@@ -27,7 +27,7 @@
     "John William Mashup": 2,
     "Pirates": 6,
     "Believer": 6,
-    "KPOP Demon Hunters": 17,
+    "KPOP Demon Hunters": 18,
     "Uptown Funk": 6,
     "How Far I'll Go from Moana": 6,
     "when_i_am_older": 3,
@@ -57,12 +57,12 @@
    },
    "plays": {
     "How Far I'll Go from Moana": 26,
-    "KPOP Demon Hunters": 48,
+    "KPOP Demon Hunters": 50,
     "Feliz Navidad": 29,
     "All I Want for Christmas Is You": 32,
-    "PSA_Santa": 261,
+    "PSA_Santa": 262,
     "Little Drummer Boy": 20,
-    "Santa Shark": 28,
+    "Santa Shark": 29,
     "Best of Frozen v2": 17,
     "disney mashup": 25,
     "You're Welcome": 30,
@@ -116,7 +116,7 @@
     "frozen_heart": 15,
     "into_the_unknown": 11
    },
-   "totalRequests": 277,
+   "totalRequests": 279,
    "nights": {
     "2026-11-28": {
      "requests": {
@@ -1275,14 +1275,16 @@
       "Feliz Navidad": 1,
       "Gangnam Style": 1,
       "It's Beginning To Look a Lot Like Christmas": 1,
-      "Sleigh Ride": 1
+      "Sleigh Ride": 1,
+      "KPOP Demon Hunters": 1,
+      "Santa Shark": 1
      },
      "plays": {
       "frozen_heart": 3,
       "do_you_want_to_build_a_snowman": 4,
       "in_summer": 2,
       "let_it_go": 2,
-      "PSA_Santa": 16,
+      "PSA_Santa": 17,
       "some_things_never_change": 3,
       "into_the_unknown": 1,
       "show_yourself": 1,
@@ -1292,8 +1294,8 @@
       "Encanto Compilation": 1,
       "Hot Chocolate": 3,
       "How Far I'll Go from Moana": 1,
-      "KPOP Demon Hunters": 1,
-      "Santa Shark": 1,
+      "KPOP Demon Hunters": 3,
+      "Santa Shark": 2,
       "You're Welcome": 2,
       "disney mashup": 1,
       "Pirates": 1,
@@ -1319,7 +1321,7 @@
       "Gangnam Style": 1,
       "Taylor Swift Compilation": 1
      },
-     "totalRequests": 24
+     "totalRequests": 26
     }
    }
   }
