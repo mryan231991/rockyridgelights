@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T23:57:33Z",
+ "updated": "2026-12-18T00:07:46Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -58,15 +58,15 @@
    "plays": {
     "How Far I'll Go from Moana": 26,
     "KPOP Demon Hunters": 48,
-    "Feliz Navidad": 27,
+    "Feliz Navidad": 28,
     "All I Want for Christmas Is You": 31,
-    "PSA_Santa": 256,
+    "PSA_Santa": 257,
     "Little Drummer Boy": 19,
     "Santa Shark": 28,
     "Best of Frozen v2": 17,
     "disney mashup": 25,
     "You're Welcome": 30,
-    "The Polar Express": 44,
+    "The Polar Express": 45,
     "Hot Chocolate": 44,
     "Encanto Compilation": 26,
     "Dance Mode": 51,
@@ -101,7 +101,7 @@
     "Danger Zone": 18,
     "Lets Groove": 13,
     "Believer": 12,
-    "Christmas Eve Sarajevo": 19,
+    "Christmas Eve Sarajevo": 20,
     "Best of Michael Jackson": 16,
     "Gangnam Style": 14,
     "Fireflies": 15,
@@ -1275,12 +1275,12 @@
       "do_you_want_to_build_a_snowman": 3,
       "in_summer": 2,
       "let_it_go": 2,
-      "PSA_Santa": 11,
+      "PSA_Santa": 12,
       "some_things_never_change": 3,
       "into_the_unknown": 1,
       "show_yourself": 1,
       "Candy Cane Lane": 1,
-      "The Polar Express": 3,
+      "The Polar Express": 4,
       "Dance Mode": 3,
       "Encanto Compilation": 1,
       "Hot Chocolate": 3,
@@ -1298,7 +1298,9 @@
       "What Christmas Means to Me": 2,
       "Christmas Can can": 1,
       "Merry Christmas": 1,
-      "It's Beginning To Look a Lot Like Christmas": 1
+      "It's Beginning To Look a Lot Like Christmas": 1,
+      "Feliz Navidad": 1,
+      "Christmas Eve Sarajevo": 1
      },
      "totalRequests": 14
     }
