@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T00:58:45Z",
+ "updated": "2026-12-18T01:08:59Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -39,17 +39,17 @@
     "Don't Start Now": 3,
     "in_summer": 2,
     "show_yourself": 1,
-    "Rudolph The Red-Nosed Reindeer": 8,
+    "Rudolph The Red-Nosed Reindeer": 9,
     "Cold Heart (PNAU Remix)": 3,
     "Best of Wicked Part 1 Medley - Final": 4,
     "Fireflies": 4,
     "Kid On Christmas (Innovative Version)": 2,
     "Step Into Christmas": 2,
-    "Sleigh Ride": 1,
+    "Sleigh Ride": 2,
     "Encanto Compilation": 2,
     "Queen Mashup": 2,
     "Lets Groove": 1,
-    "It's Beginning To Look a Lot Like Christmas": 2,
+    "It's Beginning To Look a Lot Like Christmas": 3,
     "You Make It Feel Like Christmas": 1,
     "The Christmas Song": 1,
     "frozen_heart": 1,
@@ -60,7 +60,7 @@
     "KPOP Demon Hunters": 48,
     "Feliz Navidad": 29,
     "All I Want for Christmas Is You": 32,
-    "PSA_Santa": 260,
+    "PSA_Santa": 261,
     "Little Drummer Boy": 20,
     "Santa Shark": 28,
     "Best of Frozen v2": 17,
@@ -72,9 +72,9 @@
     "Dance Mode": 52,
     "Pirates": 26,
     "Rudolph The Red-Nosed Reindeer": 27,
-    "Sleigh Ride": 17,
+    "Sleigh Ride": 18,
     "Shake The Snow Globe": 18,
-    "Taylor Swift Compilation": 16,
+    "Taylor Swift Compilation": 17,
     "The Greatest Show": 24,
     "9 to 5": 21,
     "Magic": 21,
@@ -87,7 +87,7 @@
     "Sounding Joy": 16,
     "Kid On Christmas (Innovative Version)": 23,
     "The Christmas Song": 23,
-    "It's Beginning To Look a Lot Like Christmas": 20,
+    "It's Beginning To Look a Lot Like Christmas": 21,
     "Light Of Christmas": 19,
     "Noel (He Is Born)": 16,
     "You Make It Feel Like Christmas": 18,
@@ -116,7 +116,7 @@
     "frozen_heart": 15,
     "into_the_unknown": 11
    },
-   "totalRequests": 274,
+   "totalRequests": 277,
    "nights": {
     "2026-11-28": {
      "requests": {
@@ -1266,21 +1266,23 @@
       "frozen_heart": 1,
       "do_you_want_to_build_a_snowman": 2,
       "You're Welcome": 1,
-      "Rudolph The Red-Nosed Reindeer": 1,
+      "Rudolph The Red-Nosed Reindeer": 2,
       "Hot Chocolate": 1,
       "What Christmas Means to Me": 1,
       "Believer": 1,
       "Best of Michael Jackson": 1,
       "Best of Star Wars Medley": 1,
       "Feliz Navidad": 1,
-      "Gangnam Style": 1
+      "Gangnam Style": 1,
+      "It's Beginning To Look a Lot Like Christmas": 1,
+      "Sleigh Ride": 1
      },
      "plays": {
       "frozen_heart": 3,
       "do_you_want_to_build_a_snowman": 4,
       "in_summer": 2,
       "let_it_go": 2,
-      "PSA_Santa": 15,
+      "PSA_Santa": 16,
       "some_things_never_change": 3,
       "into_the_unknown": 1,
       "show_yourself": 1,
@@ -1303,20 +1305,21 @@
       "What Christmas Means to Me": 2,
       "Christmas Can can": 1,
       "Merry Christmas": 1,
-      "It's Beginning To Look a Lot Like Christmas": 1,
+      "It's Beginning To Look a Lot Like Christmas": 2,
       "Feliz Navidad": 2,
       "Christmas Eve Sarajevo": 1,
       "Little Drummer Boy": 1,
       "December": 1,
-      "Sleigh Ride": 1,
+      "Sleigh Ride": 2,
       "Kid On Christmas (Innovative Version)": 1,
       "All I Want for Christmas Is You": 1,
       "Believer": 1,
       "Best of Michael Jackson": 1,
       "Best of Star Wars Medley": 1,
-      "Gangnam Style": 1
+      "Gangnam Style": 1,
+      "Taylor Swift Compilation": 1
      },
-     "totalRequests": 21
+     "totalRequests": 24
     }
    }
   }
