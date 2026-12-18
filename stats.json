@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T00:28:10Z",
+ "updated": "2026-12-18T00:38:22Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -14,7 +14,7 @@
     "9 to 5": 10,
     "Santa Shark": 10,
     "Little Drummer Boy": 3,
-    "Best of Michael Jackson": 5,
+    "Best of Michael Jackson": 6,
     "The Polar Express": 8,
     "let_it_go": 6,
     "Hot Chocolate": 5,
@@ -26,7 +26,7 @@
     "Gangnam Style": 3,
     "John William Mashup": 2,
     "Pirates": 6,
-    "Believer": 5,
+    "Believer": 6,
     "KPOP Demon Hunters": 17,
     "Uptown Funk": 6,
     "How Far I'll Go from Moana": 6,
@@ -59,7 +59,7 @@
     "How Far I'll Go from Moana": 26,
     "KPOP Demon Hunters": 48,
     "Feliz Navidad": 28,
-    "All I Want for Christmas Is You": 31,
+    "All I Want for Christmas Is You": 32,
     "PSA_Santa": 258,
     "Little Drummer Boy": 20,
     "Santa Shark": 28,
@@ -100,9 +100,9 @@
     "Queen Mashup": 14,
     "Danger Zone": 18,
     "Lets Groove": 13,
-    "Believer": 12,
+    "Believer": 13,
     "Christmas Eve Sarajevo": 20,
-    "Best of Michael Jackson": 16,
+    "Best of Michael Jackson": 17,
     "Gangnam Style": 14,
     "Fireflies": 15,
     "let_it_go": 18,
@@ -116,7 +116,7 @@
     "frozen_heart": 15,
     "into_the_unknown": 11
    },
-   "totalRequests": 267,
+   "totalRequests": 269,
    "nights": {
     "2026-11-28": {
      "requests": {
@@ -1268,7 +1268,9 @@
       "You're Welcome": 1,
       "Rudolph The Red-Nosed Reindeer": 1,
       "Hot Chocolate": 1,
-      "What Christmas Means to Me": 1
+      "What Christmas Means to Me": 1,
+      "Believer": 1,
+      "Best of Michael Jackson": 1
      },
      "plays": {
       "frozen_heart": 3,
@@ -1304,9 +1306,12 @@
       "Little Drummer Boy": 1,
       "December": 1,
       "Sleigh Ride": 1,
-      "Kid On Christmas (Innovative Version)": 1
+      "Kid On Christmas (Innovative Version)": 1,
+      "All I Want for Christmas Is You": 1,
+      "Believer": 1,
+      "Best of Michael Jackson": 1
      },
-     "totalRequests": 14
+     "totalRequests": 16
     }
    }
   }
