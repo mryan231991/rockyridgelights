@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T00:07:46Z",
+ "updated": "2026-12-18T00:17:59Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -61,7 +61,7 @@
     "Feliz Navidad": 28,
     "All I Want for Christmas Is You": 31,
     "PSA_Santa": 257,
-    "Little Drummer Boy": 19,
+    "Little Drummer Boy": 20,
     "Santa Shark": 28,
     "Best of Frozen v2": 17,
     "disney mashup": 25,
@@ -81,7 +81,7 @@
     "Dont stop the santa man": 26,
     "What Christmas Means to Me": 18,
     "Merry Christmas": 20,
-    "December": 18,
+    "December": 19,
     "Candy Cane Lane": 23,
     "Step Into Christmas": 22,
     "Sounding Joy": 16,
@@ -1300,7 +1300,9 @@
       "Merry Christmas": 1,
       "It's Beginning To Look a Lot Like Christmas": 1,
       "Feliz Navidad": 1,
-      "Christmas Eve Sarajevo": 1
+      "Christmas Eve Sarajevo": 1,
+      "Little Drummer Boy": 1,
+      "December": 1
      },
      "totalRequests": 14
     }
