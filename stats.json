@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T22:56:55Z",
+ "updated": "2026-12-19T23:07:06Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -69,10 +69,10 @@
     "The Polar Express": 46,
     "Hot Chocolate": 45,
     "Encanto Compilation": 27,
-    "Dance Mode": 53,
+    "Dance Mode": 54,
     "Pirates": 27,
     "Rudolph The Red-Nosed Reindeer": 27,
-    "Sleigh Ride": 18,
+    "Sleigh Ride": 19,
     "Shake The Snow Globe": 18,
     "Taylor Swift Compilation": 17,
     "The Greatest Show": 24,
@@ -80,7 +80,7 @@
     "Magic": 21,
     "Dont stop the santa man": 26,
     "What Christmas Means to Me": 18,
-    "Merry Christmas": 20,
+    "Merry Christmas": 21,
     "December": 19,
     "Candy Cane Lane": 24,
     "Step Into Christmas": 22,
@@ -112,9 +112,9 @@
     "some_things_never_change": 18,
     "when_i_am_older": 3,
     "in_summer": 17,
-    "show_yourself": 13,
+    "show_yourself": 14,
     "frozen_heart": 17,
-    "into_the_unknown": 12
+    "into_the_unknown": 13
    },
    "totalRequests": 280,
    "nights": {
@@ -1339,9 +1339,9 @@
       "let_it_go": 2,
       "PSA_Santa": 4,
       "some_things_never_change": 2,
-      "into_the_unknown": 1,
-      "show_yourself": 1,
-      "Dance Mode": 1,
+      "into_the_unknown": 2,
+      "show_yourself": 2,
+      "Dance Mode": 2,
       "Encanto Compilation": 1,
       "Hot Chocolate": 1,
       "All I Want for Christmas Is You": 1,
@@ -1351,7 +1351,9 @@
       "The Polar Express": 1,
       "You're Welcome": 1,
       "disney mashup": 1,
-      "Pirates": 1
+      "Pirates": 1,
+      "Sleigh Ride": 1,
+      "Merry Christmas": 1
      },
      "totalRequests": 1
     }
