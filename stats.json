@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T22:26:21Z",
+ "updated": "2026-12-19T22:36:32Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -56,13 +56,13 @@
     "What Christmas Means to Me": 1
    },
    "plays": {
-    "How Far I'll Go from Moana": 26,
-    "KPOP Demon Hunters": 50,
+    "How Far I'll Go from Moana": 27,
+    "KPOP Demon Hunters": 51,
     "Feliz Navidad": 29,
     "All I Want for Christmas Is You": 33,
     "PSA_Santa": 267,
     "Little Drummer Boy": 20,
-    "Santa Shark": 29,
+    "Santa Shark": 30,
     "Best of Frozen v2": 17,
     "disney mashup": 25,
     "You're Welcome": 30,
@@ -1344,7 +1344,10 @@
       "Dance Mode": 1,
       "Encanto Compilation": 1,
       "Hot Chocolate": 1,
-      "All I Want for Christmas Is You": 1
+      "All I Want for Christmas Is You": 1,
+      "How Far I'll Go from Moana": 1,
+      "KPOP Demon Hunters": 1,
+      "Santa Shark": 1
      },
      "totalRequests": 1
     }
