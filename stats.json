@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-19T23:47:52Z",
+ "updated": "2026-12-19T23:58:04Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
     "Feliz Navidad": 16,
-    "All I Want for Christmas Is You": 17,
+    "All I Want for Christmas Is You": 18,
     "Taylor Swift Compilation": 4,
     "Dance Mode": 30,
     "disney mashup": 7,
@@ -59,9 +59,9 @@
     "How Far I'll Go from Moana": 27,
     "KPOP Demon Hunters": 52,
     "Feliz Navidad": 30,
-    "All I Want for Christmas Is You": 33,
-    "PSA_Santa": 273,
-    "Little Drummer Boy": 20,
+    "All I Want for Christmas Is You": 34,
+    "PSA_Santa": 274,
+    "Little Drummer Boy": 21,
     "Santa Shark": 30,
     "Best of Frozen v2": 17,
     "disney mashup": 26,
@@ -116,7 +116,7 @@
     "frozen_heart": 17,
     "into_the_unknown": 13
    },
-   "totalRequests": 289,
+   "totalRequests": 290,
    "nights": {
     "2026-11-28": {
      "requests": {
@@ -1330,7 +1330,7 @@
     },
     "2026-12-19": {
      "requests": {
-      "All I Want for Christmas Is You": 1,
+      "All I Want for Christmas Is You": 2,
       "Dance Mode": 1,
       "when_i_am_older": 1,
       "some_things_never_change": 1,
@@ -1346,14 +1346,14 @@
       "do_you_want_to_build_a_snowman": 3,
       "in_summer": 2,
       "let_it_go": 2,
-      "PSA_Santa": 8,
+      "PSA_Santa": 9,
       "some_things_never_change": 3,
       "into_the_unknown": 2,
       "show_yourself": 2,
       "Dance Mode": 3,
       "Encanto Compilation": 1,
       "Hot Chocolate": 1,
-      "All I Want for Christmas Is You": 1,
+      "All I Want for Christmas Is You": 2,
       "How Far I'll Go from Moana": 1,
       "KPOP Demon Hunters": 2,
       "Santa Shark": 1,
@@ -1372,9 +1372,10 @@
       "Kid On Christmas (Innovative Version)": 1,
       "Christmas Can can": 1,
       "Rudolph The Red-Nosed Reindeer": 1,
-      "Dont stop the santa man": 1
+      "Dont stop the santa man": 1,
+      "Little Drummer Boy": 1
      },
-     "totalRequests": 10
+     "totalRequests": 11
     }
    }
   }
