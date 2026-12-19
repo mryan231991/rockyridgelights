@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T22:46:43Z",
+ "updated": "2026-12-19T22:56:55Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -60,7 +60,7 @@
     "KPOP Demon Hunters": 51,
     "Feliz Navidad": 29,
     "All I Want for Christmas Is You": 33,
-    "PSA_Santa": 268,
+    "PSA_Santa": 269,
     "Little Drummer Boy": 20,
     "Santa Shark": 30,
     "Best of Frozen v2": 17,
@@ -70,7 +70,7 @@
     "Hot Chocolate": 45,
     "Encanto Compilation": 27,
     "Dance Mode": 53,
-    "Pirates": 26,
+    "Pirates": 27,
     "Rudolph The Red-Nosed Reindeer": 27,
     "Sleigh Ride": 18,
     "Shake The Snow Globe": 18,
@@ -105,15 +105,15 @@
     "Best of Michael Jackson": 18,
     "Gangnam Style": 15,
     "Fireflies": 16,
-    "let_it_go": 19,
+    "let_it_go": 20,
     "Best of Star Wars Medley": 15,
     "Cold Heart (PNAU Remix)": 16,
-    "do_you_want_to_build_a_snowman": 23,
-    "some_things_never_change": 17,
+    "do_you_want_to_build_a_snowman": 24,
+    "some_things_never_change": 18,
     "when_i_am_older": 3,
-    "in_summer": 16,
+    "in_summer": 17,
     "show_yourself": 13,
-    "frozen_heart": 16,
+    "frozen_heart": 17,
     "into_the_unknown": 12
    },
    "totalRequests": 280,
@@ -1333,12 +1333,12 @@
       "All I Want for Christmas Is You": 1
      },
      "plays": {
-      "frozen_heart": 1,
-      "do_you_want_to_build_a_snowman": 1,
-      "in_summer": 1,
-      "let_it_go": 1,
-      "PSA_Santa": 3,
-      "some_things_never_change": 1,
+      "frozen_heart": 2,
+      "do_you_want_to_build_a_snowman": 2,
+      "in_summer": 2,
+      "let_it_go": 2,
+      "PSA_Santa": 4,
+      "some_things_never_change": 2,
       "into_the_unknown": 1,
       "show_yourself": 1,
       "Dance Mode": 1,
@@ -1350,7 +1350,8 @@
       "Santa Shark": 1,
       "The Polar Express": 1,
       "You're Welcome": 1,
-      "disney mashup": 1
+      "disney mashup": 1,
+      "Pirates": 1
      },
      "totalRequests": 1
     }
