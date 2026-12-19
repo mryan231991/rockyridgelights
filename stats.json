@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T23:17:18Z",
+ "updated": "2026-12-19T23:27:29Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -8,7 +8,7 @@
     "Taylor Swift Compilation": 4,
     "Dance Mode": 30,
     "disney mashup": 7,
-    "The Greatest Show": 11,
+    "The Greatest Show": 12,
     "You're Welcome": 8,
     "Best of Frozen v2": 3,
     "9 to 5": 10,
@@ -22,12 +22,12 @@
     "Best of Star Wars Medley": 4,
     "Danger Zone": 5,
     "do_you_want_to_build_a_snowman": 9,
-    "some_things_never_change": 4,
+    "some_things_never_change": 5,
     "Gangnam Style": 4,
     "John William Mashup": 2,
     "Pirates": 6,
     "Believer": 6,
-    "KPOP Demon Hunters": 18,
+    "KPOP Demon Hunters": 19,
     "Uptown Funk": 6,
     "How Far I'll Go from Moana": 6,
     "when_i_am_older": 4,
@@ -57,10 +57,10 @@
    },
    "plays": {
     "How Far I'll Go from Moana": 27,
-    "KPOP Demon Hunters": 51,
+    "KPOP Demon Hunters": 52,
     "Feliz Navidad": 29,
     "All I Want for Christmas Is You": 33,
-    "PSA_Santa": 270,
+    "PSA_Santa": 271,
     "Little Drummer Boy": 20,
     "Santa Shark": 30,
     "Best of Frozen v2": 17,
@@ -75,7 +75,7 @@
     "Sleigh Ride": 19,
     "Shake The Snow Globe": 19,
     "Taylor Swift Compilation": 17,
-    "The Greatest Show": 24,
+    "The Greatest Show": 25,
     "9 to 5": 21,
     "Magic": 21,
     "Dont stop the santa man": 26,
@@ -109,14 +109,14 @@
     "Best of Star Wars Medley": 15,
     "Cold Heart (PNAU Remix)": 16,
     "do_you_want_to_build_a_snowman": 24,
-    "some_things_never_change": 18,
+    "some_things_never_change": 19,
     "when_i_am_older": 4,
     "in_summer": 17,
     "show_yourself": 14,
     "frozen_heart": 17,
     "into_the_unknown": 13
    },
-   "totalRequests": 282,
+   "totalRequests": 285,
    "nights": {
     "2026-11-28": {
      "requests": {
@@ -1332,15 +1332,18 @@
      "requests": {
       "All I Want for Christmas Is You": 1,
       "Dance Mode": 1,
-      "when_i_am_older": 1
+      "when_i_am_older": 1,
+      "some_things_never_change": 1,
+      "The Greatest Show": 1,
+      "KPOP Demon Hunters": 1
      },
      "plays": {
       "frozen_heart": 2,
       "do_you_want_to_build_a_snowman": 2,
       "in_summer": 2,
       "let_it_go": 2,
-      "PSA_Santa": 5,
-      "some_things_never_change": 2,
+      "PSA_Santa": 6,
+      "some_things_never_change": 3,
       "into_the_unknown": 2,
       "show_yourself": 2,
       "Dance Mode": 3,
@@ -1348,7 +1351,7 @@
       "Hot Chocolate": 1,
       "All I Want for Christmas Is You": 1,
       "How Far I'll Go from Moana": 1,
-      "KPOP Demon Hunters": 1,
+      "KPOP Demon Hunters": 2,
       "Santa Shark": 1,
       "The Polar Express": 1,
       "You're Welcome": 1,
@@ -1358,9 +1361,10 @@
       "Merry Christmas": 1,
       "Sounding Joy": 1,
       "Shake The Snow Globe": 1,
-      "when_i_am_older": 1
+      "when_i_am_older": 1,
+      "The Greatest Show": 1
      },
-     "totalRequests": 3
+     "totalRequests": 6
     }
    }
   }
