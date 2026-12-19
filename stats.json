@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-19T23:27:29Z",
+ "updated": "2026-12-19T23:37:41Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
-    "Feliz Navidad": 15,
+    "Feliz Navidad": 16,
     "All I Want for Christmas Is You": 17,
     "Taylor Swift Compilation": 4,
     "Dance Mode": 30,
@@ -21,9 +21,9 @@
     "Dont stop the santa man": 5,
     "Best of Star Wars Medley": 4,
     "Danger Zone": 5,
-    "do_you_want_to_build_a_snowman": 9,
+    "do_you_want_to_build_a_snowman": 10,
     "some_things_never_change": 5,
-    "Gangnam Style": 4,
+    "Gangnam Style": 5,
     "John William Mashup": 2,
     "Pirates": 6,
     "Believer": 6,
@@ -58,9 +58,9 @@
    "plays": {
     "How Far I'll Go from Moana": 27,
     "KPOP Demon Hunters": 52,
-    "Feliz Navidad": 29,
+    "Feliz Navidad": 30,
     "All I Want for Christmas Is You": 33,
-    "PSA_Santa": 271,
+    "PSA_Santa": 272,
     "Little Drummer Boy": 20,
     "Santa Shark": 30,
     "Best of Frozen v2": 17,
@@ -103,12 +103,12 @@
     "Believer": 14,
     "Christmas Eve Sarajevo": 20,
     "Best of Michael Jackson": 18,
-    "Gangnam Style": 15,
+    "Gangnam Style": 16,
     "Fireflies": 16,
     "let_it_go": 20,
     "Best of Star Wars Medley": 15,
     "Cold Heart (PNAU Remix)": 16,
-    "do_you_want_to_build_a_snowman": 24,
+    "do_you_want_to_build_a_snowman": 25,
     "some_things_never_change": 19,
     "when_i_am_older": 4,
     "in_summer": 17,
@@ -116,7 +116,7 @@
     "frozen_heart": 17,
     "into_the_unknown": 13
    },
-   "totalRequests": 285,
+   "totalRequests": 288,
    "nights": {
     "2026-11-28": {
      "requests": {
@@ -1335,14 +1335,17 @@
       "when_i_am_older": 1,
       "some_things_never_change": 1,
       "The Greatest Show": 1,
-      "KPOP Demon Hunters": 1
+      "KPOP Demon Hunters": 1,
+      "Feliz Navidad": 1,
+      "do_you_want_to_build_a_snowman": 1,
+      "Gangnam Style": 1
      },
      "plays": {
       "frozen_heart": 2,
-      "do_you_want_to_build_a_snowman": 2,
+      "do_you_want_to_build_a_snowman": 3,
       "in_summer": 2,
       "let_it_go": 2,
-      "PSA_Santa": 6,
+      "PSA_Santa": 7,
       "some_things_never_change": 3,
       "into_the_unknown": 2,
       "show_yourself": 2,
@@ -1362,9 +1365,11 @@
       "Sounding Joy": 1,
       "Shake The Snow Globe": 1,
       "when_i_am_older": 1,
-      "The Greatest Show": 1
+      "The Greatest Show": 1,
+      "Feliz Navidad": 1,
+      "Gangnam Style": 1
      },
-     "totalRequests": 6
+     "totalRequests": 9
     }
    }
   }
