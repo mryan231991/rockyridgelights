@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T23:37:41Z",
+ "updated": "2026-12-19T23:47:52Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -43,7 +43,7 @@
     "Cold Heart (PNAU Remix)": 3,
     "Best of Wicked Part 1 Medley - Final": 4,
     "Fireflies": 4,
-    "Kid On Christmas (Innovative Version)": 2,
+    "Kid On Christmas (Innovative Version)": 3,
     "Step Into Christmas": 2,
     "Sleigh Ride": 2,
     "Encanto Compilation": 2,
@@ -60,7 +60,7 @@
     "KPOP Demon Hunters": 52,
     "Feliz Navidad": 30,
     "All I Want for Christmas Is You": 33,
-    "PSA_Santa": 272,
+    "PSA_Santa": 273,
     "Little Drummer Boy": 20,
     "Santa Shark": 30,
     "Best of Frozen v2": 17,
@@ -71,27 +71,27 @@
     "Encanto Compilation": 27,
     "Dance Mode": 55,
     "Pirates": 27,
-    "Rudolph The Red-Nosed Reindeer": 27,
+    "Rudolph The Red-Nosed Reindeer": 28,
     "Sleigh Ride": 19,
     "Shake The Snow Globe": 19,
     "Taylor Swift Compilation": 17,
     "The Greatest Show": 25,
     "9 to 5": 21,
     "Magic": 21,
-    "Dont stop the santa man": 26,
+    "Dont stop the santa man": 27,
     "What Christmas Means to Me": 18,
     "Merry Christmas": 21,
     "December": 19,
     "Candy Cane Lane": 24,
     "Step Into Christmas": 22,
     "Sounding Joy": 17,
-    "Kid On Christmas (Innovative Version)": 23,
+    "Kid On Christmas (Innovative Version)": 24,
     "The Christmas Song": 23,
     "It's Beginning To Look a Lot Like Christmas": 21,
     "Light Of Christmas": 19,
     "Noel (He Is Born)": 16,
     "You Make It Feel Like Christmas": 18,
-    "Christmas Can can": 16,
+    "Christmas Can can": 17,
     "Uptown Funk": 20,
     "Don't Start Now": 16,
     "Shut Up and Dance": 14,
@@ -116,7 +116,7 @@
     "frozen_heart": 17,
     "into_the_unknown": 13
    },
-   "totalRequests": 288,
+   "totalRequests": 289,
    "nights": {
     "2026-11-28": {
      "requests": {
@@ -1338,14 +1338,15 @@
       "KPOP Demon Hunters": 1,
       "Feliz Navidad": 1,
       "do_you_want_to_build_a_snowman": 1,
-      "Gangnam Style": 1
+      "Gangnam Style": 1,
+      "Kid On Christmas (Innovative Version)": 1
      },
      "plays": {
       "frozen_heart": 2,
       "do_you_want_to_build_a_snowman": 3,
       "in_summer": 2,
       "let_it_go": 2,
-      "PSA_Santa": 7,
+      "PSA_Santa": 8,
       "some_things_never_change": 3,
       "into_the_unknown": 2,
       "show_yourself": 2,
@@ -1367,9 +1368,13 @@
       "when_i_am_older": 1,
       "The Greatest Show": 1,
       "Feliz Navidad": 1,
-      "Gangnam Style": 1
+      "Gangnam Style": 1,
+      "Kid On Christmas (Innovative Version)": 1,
+      "Christmas Can can": 1,
+      "Rudolph The Red-Nosed Reindeer": 1,
+      "Dont stop the santa man": 1
      },
-     "totalRequests": 9
+     "totalRequests": 10
     }
    }
   }
