@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T00:38:51Z",
+ "updated": "2026-12-20T00:49:03Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -8,7 +8,7 @@
     "Taylor Swift Compilation": 4,
     "Dance Mode": 31,
     "disney mashup": 8,
-    "The Greatest Show": 12,
+    "The Greatest Show": 13,
     "You're Welcome": 8,
     "Best of Frozen v2": 3,
     "9 to 5": 10,
@@ -27,7 +27,7 @@
     "John William Mashup": 2,
     "Pirates": 6,
     "Believer": 7,
-    "KPOP Demon Hunters": 19,
+    "KPOP Demon Hunters": 20,
     "Uptown Funk": 6,
     "How Far I'll Go from Moana": 6,
     "when_i_am_older": 4,
@@ -57,10 +57,10 @@
    },
    "plays": {
     "How Far I'll Go from Moana": 27,
-    "KPOP Demon Hunters": 52,
+    "KPOP Demon Hunters": 53,
     "Feliz Navidad": 31,
     "All I Want for Christmas Is You": 34,
-    "PSA_Santa": 276,
+    "PSA_Santa": 277,
     "Little Drummer Boy": 21,
     "Santa Shark": 30,
     "Best of Frozen v2": 17,
@@ -75,7 +75,7 @@
     "Sleigh Ride": 19,
     "Shake The Snow Globe": 19,
     "Taylor Swift Compilation": 17,
-    "The Greatest Show": 25,
+    "The Greatest Show": 26,
     "9 to 5": 21,
     "Magic": 22,
     "Dont stop the santa man": 27,
@@ -116,7 +116,7 @@
     "frozen_heart": 17,
     "into_the_unknown": 13
    },
-   "totalRequests": 295,
+   "totalRequests": 297,
    "nights": {
     "2026-11-28": {
      "requests": {
@@ -1334,8 +1334,8 @@
       "Dance Mode": 2,
       "when_i_am_older": 1,
       "some_things_never_change": 1,
-      "The Greatest Show": 1,
-      "KPOP Demon Hunters": 1,
+      "The Greatest Show": 2,
+      "KPOP Demon Hunters": 2,
       "Feliz Navidad": 1,
       "do_you_want_to_build_a_snowman": 1,
       "Gangnam Style": 1,
@@ -1350,7 +1350,7 @@
       "do_you_want_to_build_a_snowman": 3,
       "in_summer": 2,
       "let_it_go": 3,
-      "PSA_Santa": 11,
+      "PSA_Santa": 12,
       "some_things_never_change": 3,
       "into_the_unknown": 2,
       "show_yourself": 2,
@@ -1359,7 +1359,7 @@
       "Hot Chocolate": 1,
       "All I Want for Christmas Is You": 2,
       "How Far I'll Go from Moana": 1,
-      "KPOP Demon Hunters": 2,
+      "KPOP Demon Hunters": 3,
       "Santa Shark": 1,
       "The Polar Express": 2,
       "You're Welcome": 1,
@@ -1370,7 +1370,7 @@
       "Sounding Joy": 1,
       "Shake The Snow Globe": 1,
       "when_i_am_older": 1,
-      "The Greatest Show": 1,
+      "The Greatest Show": 2,
       "Feliz Navidad": 2,
       "Gangnam Style": 1,
       "Kid On Christmas (Innovative Version)": 2,
@@ -1383,7 +1383,7 @@
       "It's Beginning To Look a Lot Like Christmas": 1,
       "Believer": 1
      },
-     "totalRequests": 16
+     "totalRequests": 18
     }
    }
   }
