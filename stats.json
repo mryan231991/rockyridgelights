@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T23:58:04Z",
+ "updated": "2026-12-20T00:08:15Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -7,7 +7,7 @@
     "All I Want for Christmas Is You": 18,
     "Taylor Swift Compilation": 4,
     "Dance Mode": 30,
-    "disney mashup": 7,
+    "disney mashup": 8,
     "The Greatest Show": 12,
     "You're Welcome": 8,
     "Best of Frozen v2": 3,
@@ -46,7 +46,7 @@
     "Kid On Christmas (Innovative Version)": 3,
     "Step Into Christmas": 2,
     "Sleigh Ride": 2,
-    "Encanto Compilation": 2,
+    "Encanto Compilation": 3,
     "Queen Mashup": 2,
     "Lets Groove": 1,
     "It's Beginning To Look a Lot Like Christmas": 3,
@@ -60,15 +60,15 @@
     "KPOP Demon Hunters": 52,
     "Feliz Navidad": 30,
     "All I Want for Christmas Is You": 34,
-    "PSA_Santa": 274,
+    "PSA_Santa": 275,
     "Little Drummer Boy": 21,
     "Santa Shark": 30,
     "Best of Frozen v2": 17,
-    "disney mashup": 26,
+    "disney mashup": 27,
     "You're Welcome": 31,
     "The Polar Express": 46,
     "Hot Chocolate": 45,
-    "Encanto Compilation": 27,
+    "Encanto Compilation": 28,
     "Dance Mode": 55,
     "Pirates": 27,
     "Rudolph The Red-Nosed Reindeer": 28,
@@ -116,7 +116,7 @@
     "frozen_heart": 17,
     "into_the_unknown": 13
    },
-   "totalRequests": 290,
+   "totalRequests": 292,
    "nights": {
     "2026-11-28": {
      "requests": {
@@ -1339,19 +1339,21 @@
       "Feliz Navidad": 1,
       "do_you_want_to_build_a_snowman": 1,
       "Gangnam Style": 1,
-      "Kid On Christmas (Innovative Version)": 1
+      "Kid On Christmas (Innovative Version)": 1,
+      "disney mashup": 1,
+      "Encanto Compilation": 1
      },
      "plays": {
       "frozen_heart": 2,
       "do_you_want_to_build_a_snowman": 3,
       "in_summer": 2,
       "let_it_go": 2,
-      "PSA_Santa": 9,
+      "PSA_Santa": 10,
       "some_things_never_change": 3,
       "into_the_unknown": 2,
       "show_yourself": 2,
       "Dance Mode": 3,
-      "Encanto Compilation": 1,
+      "Encanto Compilation": 2,
       "Hot Chocolate": 1,
       "All I Want for Christmas Is You": 2,
       "How Far I'll Go from Moana": 1,
@@ -1359,7 +1361,7 @@
       "Santa Shark": 1,
       "The Polar Express": 1,
       "You're Welcome": 1,
-      "disney mashup": 1,
+      "disney mashup": 2,
       "Pirates": 1,
       "Sleigh Ride": 1,
       "Merry Christmas": 1,
@@ -1375,7 +1377,7 @@
       "Dont stop the santa man": 1,
       "Little Drummer Boy": 1
      },
-     "totalRequests": 11
+     "totalRequests": 13
     }
    }
   }
