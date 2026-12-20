@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T01:50:12Z",
+ "updated": "2026-12-20T02:00:24Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -61,7 +61,7 @@
     "KPOP Demon Hunters": 53,
     "Feliz Navidad": 31,
     "All I Want for Christmas Is You": 35,
-    "PSA_Santa": 281,
+    "PSA_Santa": 282,
     "Little Drummer Boy": 21,
     "Santa Shark": 30,
     "Best of Frozen v2": 17,
@@ -76,7 +76,7 @@
     "Sleigh Ride": 19,
     "Shake The Snow Globe": 19,
     "Taylor Swift Compilation": 19,
-    "The Greatest Show": 26,
+    "The Greatest Show": 27,
     "9 to 5": 21,
     "Magic": 22,
     "Dont stop the santa man": 27,
@@ -103,7 +103,7 @@
     "Lets Groove": 14,
     "Believer": 15,
     "Christmas Eve Sarajevo": 20,
-    "Best of Michael Jackson": 18,
+    "Best of Michael Jackson": 19,
     "Gangnam Style": 17,
     "Fireflies": 17,
     "let_it_go": 21,
@@ -1356,7 +1356,7 @@
       "do_you_want_to_build_a_snowman": 3,
       "in_summer": 2,
       "let_it_go": 3,
-      "PSA_Santa": 16,
+      "PSA_Santa": 17,
       "some_things_never_change": 3,
       "into_the_unknown": 2,
       "show_yourself": 2,
@@ -1376,7 +1376,7 @@
       "Sounding Joy": 1,
       "Shake The Snow Globe": 1,
       "when_i_am_older": 1,
-      "The Greatest Show": 2,
+      "The Greatest Show": 3,
       "Feliz Navidad": 2,
       "Gangnam Style": 2,
       "Kid On Christmas (Innovative Version)": 2,
@@ -1395,7 +1395,8 @@
       "Don't Start Now": 1,
       "Best of Wicked Part 1 Medley - Final": 1,
       "Best of Star Wars Medley": 1,
-      "John William Mashup": 1
+      "John William Mashup": 1,
+      "Best of Michael Jackson": 1
      },
      "totalRequests": 25
     }
