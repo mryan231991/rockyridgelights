@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-20T00:28:39Z",
+ "updated": "2026-12-20T00:38:51Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
     "Feliz Navidad": 16,
     "All I Want for Christmas Is You": 18,
     "Taylor Swift Compilation": 4,
-    "Dance Mode": 30,
+    "Dance Mode": 31,
     "disney mashup": 8,
     "The Greatest Show": 12,
     "You're Welcome": 8,
@@ -26,7 +26,7 @@
     "Gangnam Style": 5,
     "John William Mashup": 2,
     "Pirates": 6,
-    "Believer": 6,
+    "Believer": 7,
     "KPOP Demon Hunters": 19,
     "Uptown Funk": 6,
     "How Far I'll Go from Moana": 6,
@@ -66,10 +66,10 @@
     "Best of Frozen v2": 17,
     "disney mashup": 27,
     "You're Welcome": 31,
-    "The Polar Express": 46,
+    "The Polar Express": 47,
     "Hot Chocolate": 45,
     "Encanto Compilation": 28,
-    "Dance Mode": 55,
+    "Dance Mode": 56,
     "Pirates": 27,
     "Rudolph The Red-Nosed Reindeer": 28,
     "Sleigh Ride": 19,
@@ -87,7 +87,7 @@
     "Sounding Joy": 17,
     "Kid On Christmas (Innovative Version)": 25,
     "The Christmas Song": 23,
-    "It's Beginning To Look a Lot Like Christmas": 21,
+    "It's Beginning To Look a Lot Like Christmas": 22,
     "Light Of Christmas": 20,
     "Noel (He Is Born)": 16,
     "You Make It Feel Like Christmas": 18,
@@ -100,7 +100,7 @@
     "Queen Mashup": 14,
     "Danger Zone": 18,
     "Lets Groove": 14,
-    "Believer": 14,
+    "Believer": 15,
     "Christmas Eve Sarajevo": 20,
     "Best of Michael Jackson": 18,
     "Gangnam Style": 16,
@@ -116,7 +116,7 @@
     "frozen_heart": 17,
     "into_the_unknown": 13
    },
-   "totalRequests": 293,
+   "totalRequests": 295,
    "nights": {
     "2026-11-28": {
      "requests": {
@@ -1331,7 +1331,7 @@
     "2026-12-19": {
      "requests": {
       "All I Want for Christmas Is You": 2,
-      "Dance Mode": 1,
+      "Dance Mode": 2,
       "when_i_am_older": 1,
       "some_things_never_change": 1,
       "The Greatest Show": 1,
@@ -1342,7 +1342,8 @@
       "Kid On Christmas (Innovative Version)": 1,
       "disney mashup": 1,
       "Encanto Compilation": 1,
-      "let_it_go": 1
+      "let_it_go": 1,
+      "Believer": 1
      },
      "plays": {
       "frozen_heart": 2,
@@ -1353,14 +1354,14 @@
       "some_things_never_change": 3,
       "into_the_unknown": 2,
       "show_yourself": 2,
-      "Dance Mode": 3,
+      "Dance Mode": 4,
       "Encanto Compilation": 2,
       "Hot Chocolate": 1,
       "All I Want for Christmas Is You": 2,
       "How Far I'll Go from Moana": 1,
       "KPOP Demon Hunters": 2,
       "Santa Shark": 1,
-      "The Polar Express": 1,
+      "The Polar Express": 2,
       "You're Welcome": 1,
       "disney mashup": 2,
       "Pirates": 1,
@@ -1378,9 +1379,11 @@
       "Dont stop the santa man": 1,
       "Little Drummer Boy": 1,
       "Magic": 1,
-      "Light Of Christmas": 1
+      "Light Of Christmas": 1,
+      "It's Beginning To Look a Lot Like Christmas": 1,
+      "Believer": 1
      },
-     "totalRequests": 14
+     "totalRequests": 16
     }
    }
   }
