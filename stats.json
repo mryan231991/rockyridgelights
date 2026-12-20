@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T00:08:15Z",
+ "updated": "2026-12-20T00:18:27Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -16,7 +16,7 @@
     "Little Drummer Boy": 3,
     "Best of Michael Jackson": 6,
     "The Polar Express": 8,
-    "let_it_go": 6,
+    "let_it_go": 7,
     "Hot Chocolate": 5,
     "Dont stop the santa man": 5,
     "Best of Star Wars Medley": 4,
@@ -58,7 +58,7 @@
    "plays": {
     "How Far I'll Go from Moana": 27,
     "KPOP Demon Hunters": 52,
-    "Feliz Navidad": 30,
+    "Feliz Navidad": 31,
     "All I Want for Christmas Is You": 34,
     "PSA_Santa": 275,
     "Little Drummer Boy": 21,
@@ -105,7 +105,7 @@
     "Best of Michael Jackson": 18,
     "Gangnam Style": 16,
     "Fireflies": 16,
-    "let_it_go": 20,
+    "let_it_go": 21,
     "Best of Star Wars Medley": 15,
     "Cold Heart (PNAU Remix)": 16,
     "do_you_want_to_build_a_snowman": 25,
@@ -116,7 +116,7 @@
     "frozen_heart": 17,
     "into_the_unknown": 13
    },
-   "totalRequests": 292,
+   "totalRequests": 293,
    "nights": {
     "2026-11-28": {
      "requests": {
@@ -1341,13 +1341,14 @@
       "Gangnam Style": 1,
       "Kid On Christmas (Innovative Version)": 1,
       "disney mashup": 1,
-      "Encanto Compilation": 1
+      "Encanto Compilation": 1,
+      "let_it_go": 1
      },
      "plays": {
       "frozen_heart": 2,
       "do_you_want_to_build_a_snowman": 3,
       "in_summer": 2,
-      "let_it_go": 2,
+      "let_it_go": 3,
       "PSA_Santa": 10,
       "some_things_never_change": 3,
       "into_the_unknown": 2,
@@ -1369,7 +1370,7 @@
       "Shake The Snow Globe": 1,
       "when_i_am_older": 1,
       "The Greatest Show": 1,
-      "Feliz Navidad": 1,
+      "Feliz Navidad": 2,
       "Gangnam Style": 1,
       "Kid On Christmas (Innovative Version)": 1,
       "Christmas Can can": 1,
@@ -1377,7 +1378,7 @@
       "Dont stop the santa man": 1,
       "Little Drummer Boy": 1
      },
-     "totalRequests": 13
+     "totalRequests": 14
     }
    }
   }
