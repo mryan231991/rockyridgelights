@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-20T23:48:10Z",
+ "updated": "2026-12-20T23:58:22Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
     "Feliz Navidad": 16,
     "All I Want for Christmas Is You": 19,
-    "Taylor Swift Compilation": 5,
+    "Taylor Swift Compilation": 6,
     "Dance Mode": 31,
     "disney mashup": 8,
     "The Greatest Show": 13,
@@ -16,7 +16,7 @@
     "Little Drummer Boy": 3,
     "Best of Michael Jackson": 7,
     "The Polar Express": 8,
-    "let_it_go": 7,
+    "let_it_go": 8,
     "Hot Chocolate": 6,
     "Dont stop the santa man": 5,
     "Best of Star Wars Medley": 4,
@@ -25,7 +25,7 @@
     "some_things_never_change": 5,
     "Gangnam Style": 5,
     "John William Mashup": 3,
-    "Pirates": 6,
+    "Pirates": 7,
     "Believer": 8,
     "KPOP Demon Hunters": 20,
     "Uptown Funk": 7,
@@ -33,7 +33,7 @@
     "when_i_am_older": 4,
     "Shake The Snow Globe": 2,
     "Christmas Eve Sarajevo": 5,
-    "Shut Up and Dance": 1,
+    "Shut Up and Dance": 2,
     "Magic": 2,
     "Candy Cane Lane": 5,
     "Don't Start Now": 3,
@@ -61,7 +61,7 @@
     "KPOP Demon Hunters": 54,
     "Feliz Navidad": 31,
     "All I Want for Christmas Is You": 35,
-    "PSA_Santa": 288,
+    "PSA_Santa": 289,
     "Little Drummer Boy": 21,
     "Santa Shark": 31,
     "Best of Frozen v2": 17,
@@ -71,11 +71,11 @@
     "Hot Chocolate": 47,
     "Encanto Compilation": 30,
     "Dance Mode": 58,
-    "Pirates": 28,
+    "Pirates": 29,
     "Rudolph The Red-Nosed Reindeer": 29,
     "Sleigh Ride": 20,
     "Shake The Snow Globe": 19,
-    "Taylor Swift Compilation": 19,
+    "Taylor Swift Compilation": 20,
     "The Greatest Show": 27,
     "9 to 5": 21,
     "Magic": 22,
@@ -95,7 +95,7 @@
     "Christmas Can can": 18,
     "Uptown Funk": 21,
     "Don't Start Now": 17,
-    "Shut Up and Dance": 14,
+    "Shut Up and Dance": 15,
     "John William Mashup": 11,
     "Best of Wicked Part 1 Medley - Final": 17,
     "Queen Mashup": 16,
@@ -106,7 +106,7 @@
     "Best of Michael Jackson": 20,
     "Gangnam Style": 17,
     "Fireflies": 17,
-    "let_it_go": 23,
+    "let_it_go": 24,
     "Best of Star Wars Medley": 16,
     "Cold Heart (PNAU Remix)": 16,
     "do_you_want_to_build_a_snowman": 27,
@@ -117,7 +117,7 @@
     "frozen_heart": 19,
     "into_the_unknown": 15
    },
-   "totalRequests": 310,
+   "totalRequests": 314,
    "nights": {
     "2026-11-28": {
      "requests": {
@@ -1407,14 +1407,18 @@
       "Best of Michael Jackson": 1,
       "Queen Mashup": 1,
       "Danger Zone": 1,
-      "Uptown Funk": 1
+      "Uptown Funk": 1,
+      "Shut Up and Dance": 1,
+      "Pirates": 1,
+      "let_it_go": 1,
+      "Taylor Swift Compilation": 1
      },
      "plays": {
       "frozen_heart": 2,
       "do_you_want_to_build_a_snowman": 2,
       "in_summer": 2,
-      "let_it_go": 2,
-      "PSA_Santa": 6,
+      "let_it_go": 3,
+      "PSA_Santa": 7,
       "some_things_never_change": 2,
       "into_the_unknown": 2,
       "show_yourself": 2,
@@ -1427,7 +1431,7 @@
       "The Polar Express": 1,
       "You're Welcome": 1,
       "disney mashup": 1,
-      "Pirates": 1,
+      "Pirates": 2,
       "It's Beginning To Look a Lot Like Christmas": 1,
       "Kid On Christmas (Innovative Version)": 1,
       "The Christmas Song": 1,
@@ -1438,9 +1442,11 @@
       "Best of Michael Jackson": 1,
       "Queen Mashup": 1,
       "Danger Zone": 1,
-      "Uptown Funk": 1
+      "Uptown Funk": 1,
+      "Shut Up and Dance": 1,
+      "Taylor Swift Compilation": 1
      },
-     "totalRequests": 6
+     "totalRequests": 10
     }
    }
   }
