@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T23:27:44Z",
+ "updated": "2026-12-20T23:37:57Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -14,7 +14,7 @@
     "9 to 5": 10,
     "Santa Shark": 11,
     "Little Drummer Boy": 3,
-    "Best of Michael Jackson": 6,
+    "Best of Michael Jackson": 7,
     "The Polar Express": 8,
     "let_it_go": 7,
     "Hot Chocolate": 6,
@@ -47,7 +47,7 @@
     "Step Into Christmas": 2,
     "Sleigh Ride": 2,
     "Encanto Compilation": 3,
-    "Queen Mashup": 2,
+    "Queen Mashup": 3,
     "Lets Groove": 1,
     "It's Beginning To Look a Lot Like Christmas": 3,
     "You Make It Feel Like Christmas": 1,
@@ -98,12 +98,12 @@
     "Shut Up and Dance": 14,
     "John William Mashup": 11,
     "Best of Wicked Part 1 Medley - Final": 17,
-    "Queen Mashup": 15,
+    "Queen Mashup": 16,
     "Danger Zone": 19,
     "Lets Groove": 14,
     "Believer": 16,
     "Christmas Eve Sarajevo": 20,
-    "Best of Michael Jackson": 19,
+    "Best of Michael Jackson": 20,
     "Gangnam Style": 17,
     "Fireflies": 17,
     "let_it_go": 23,
@@ -117,7 +117,7 @@
     "frozen_heart": 19,
     "into_the_unknown": 15
    },
-   "totalRequests": 306,
+   "totalRequests": 308,
    "nights": {
     "2026-11-28": {
      "requests": {
@@ -1403,7 +1403,9 @@
     "2026-12-20": {
      "requests": {
       "Believer": 1,
-      "John William Mashup": 1
+      "John William Mashup": 1,
+      "Best of Michael Jackson": 1,
+      "Queen Mashup": 1
      },
      "plays": {
       "frozen_heart": 2,
@@ -1430,9 +1432,11 @@
       "Sleigh Ride": 1,
       "Merry Christmas": 1,
       "Believer": 1,
-      "John William Mashup": 1
+      "John William Mashup": 1,
+      "Best of Michael Jackson": 1,
+      "Queen Mashup": 1
      },
-     "totalRequests": 2
+     "totalRequests": 4
     }
    }
   }
