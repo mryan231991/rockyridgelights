@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T01:40:00Z",
+ "updated": "2026-12-20T01:50:12Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -96,7 +96,7 @@
     "Uptown Funk": 20,
     "Don't Start Now": 17,
     "Shut Up and Dance": 14,
-    "John William Mashup": 9,
+    "John William Mashup": 10,
     "Best of Wicked Part 1 Medley - Final": 17,
     "Queen Mashup": 15,
     "Danger Zone": 19,
@@ -104,10 +104,10 @@
     "Believer": 15,
     "Christmas Eve Sarajevo": 20,
     "Best of Michael Jackson": 18,
-    "Gangnam Style": 16,
+    "Gangnam Style": 17,
     "Fireflies": 17,
     "let_it_go": 21,
-    "Best of Star Wars Medley": 15,
+    "Best of Star Wars Medley": 16,
     "Cold Heart (PNAU Remix)": 16,
     "do_you_want_to_build_a_snowman": 25,
     "some_things_never_change": 19,
@@ -1378,7 +1378,7 @@
       "when_i_am_older": 1,
       "The Greatest Show": 2,
       "Feliz Navidad": 2,
-      "Gangnam Style": 1,
+      "Gangnam Style": 2,
       "Kid On Christmas (Innovative Version)": 2,
       "Christmas Can can": 2,
       "Rudolph The Red-Nosed Reindeer": 2,
@@ -1393,7 +1393,9 @@
       "Fireflies": 1,
       "Queen Mashup": 1,
       "Don't Start Now": 1,
-      "Best of Wicked Part 1 Medley - Final": 1
+      "Best of Wicked Part 1 Medley - Final": 1,
+      "Best of Star Wars Medley": 1,
+      "John William Mashup": 1
      },
      "totalRequests": 25
     }
