@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-20T00:49:03Z",
+ "updated": "2026-12-20T00:59:14Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
     "Feliz Navidad": 16,
     "All I Want for Christmas Is You": 18,
-    "Taylor Swift Compilation": 4,
+    "Taylor Swift Compilation": 5,
     "Dance Mode": 31,
     "disney mashup": 8,
     "The Greatest Show": 13,
@@ -17,7 +17,7 @@
     "Best of Michael Jackson": 6,
     "The Polar Express": 8,
     "let_it_go": 7,
-    "Hot Chocolate": 5,
+    "Hot Chocolate": 6,
     "Dont stop the santa man": 5,
     "Best of Star Wars Medley": 4,
     "Danger Zone": 5,
@@ -67,14 +67,14 @@
     "disney mashup": 27,
     "You're Welcome": 31,
     "The Polar Express": 47,
-    "Hot Chocolate": 45,
+    "Hot Chocolate": 46,
     "Encanto Compilation": 28,
     "Dance Mode": 56,
     "Pirates": 27,
     "Rudolph The Red-Nosed Reindeer": 28,
     "Sleigh Ride": 19,
     "Shake The Snow Globe": 19,
-    "Taylor Swift Compilation": 17,
+    "Taylor Swift Compilation": 18,
     "The Greatest Show": 26,
     "9 to 5": 21,
     "Magic": 22,
@@ -116,7 +116,7 @@
     "frozen_heart": 17,
     "into_the_unknown": 13
    },
-   "totalRequests": 297,
+   "totalRequests": 299,
    "nights": {
     "2026-11-28": {
      "requests": {
@@ -1343,7 +1343,9 @@
       "disney mashup": 1,
       "Encanto Compilation": 1,
       "let_it_go": 1,
-      "Believer": 1
+      "Believer": 1,
+      "Taylor Swift Compilation": 1,
+      "Hot Chocolate": 1
      },
      "plays": {
       "frozen_heart": 2,
@@ -1356,7 +1358,7 @@
       "show_yourself": 2,
       "Dance Mode": 4,
       "Encanto Compilation": 2,
-      "Hot Chocolate": 1,
+      "Hot Chocolate": 2,
       "All I Want for Christmas Is You": 2,
       "How Far I'll Go from Moana": 1,
       "KPOP Demon Hunters": 3,
@@ -1381,9 +1383,10 @@
       "Magic": 1,
       "Light Of Christmas": 1,
       "It's Beginning To Look a Lot Like Christmas": 1,
-      "Believer": 1
+      "Believer": 1,
+      "Taylor Swift Compilation": 1
      },
-     "totalRequests": 18
+     "totalRequests": 20
     }
    }
   }
