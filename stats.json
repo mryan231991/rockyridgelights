@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T23:07:19Z",
+ "updated": "2026-12-20T23:17:32Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -73,7 +73,7 @@
     "Dance Mode": 58,
     "Pirates": 28,
     "Rudolph The Red-Nosed Reindeer": 29,
-    "Sleigh Ride": 19,
+    "Sleigh Ride": 20,
     "Shake The Snow Globe": 19,
     "Taylor Swift Compilation": 19,
     "The Greatest Show": 27,
@@ -86,8 +86,8 @@
     "Candy Cane Lane": 24,
     "Step Into Christmas": 22,
     "Sounding Joy": 17,
-    "Kid On Christmas (Innovative Version)": 25,
-    "The Christmas Song": 23,
+    "Kid On Christmas (Innovative Version)": 26,
+    "The Christmas Song": 24,
     "It's Beginning To Look a Lot Like Christmas": 23,
     "Light Of Christmas": 20,
     "Noel (He Is Born)": 16,
@@ -1421,7 +1421,10 @@
       "You're Welcome": 1,
       "disney mashup": 1,
       "Pirates": 1,
-      "It's Beginning To Look a Lot Like Christmas": 1
+      "It's Beginning To Look a Lot Like Christmas": 1,
+      "Kid On Christmas (Innovative Version)": 1,
+      "The Christmas Song": 1,
+      "Sleigh Ride": 1
      },
      "totalRequests": 0
     }
