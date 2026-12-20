@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-20T00:59:14Z",
+ "updated": "2026-12-20T01:09:26Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
     "Feliz Navidad": 16,
-    "All I Want for Christmas Is You": 18,
+    "All I Want for Christmas Is You": 19,
     "Taylor Swift Compilation": 5,
     "Dance Mode": 31,
     "disney mashup": 8,
@@ -20,7 +20,7 @@
     "Hot Chocolate": 6,
     "Dont stop the santa man": 5,
     "Best of Star Wars Medley": 4,
-    "Danger Zone": 5,
+    "Danger Zone": 6,
     "do_you_want_to_build_a_snowman": 10,
     "some_things_never_change": 5,
     "Gangnam Style": 5,
@@ -59,8 +59,8 @@
     "How Far I'll Go from Moana": 27,
     "KPOP Demon Hunters": 53,
     "Feliz Navidad": 31,
-    "All I Want for Christmas Is You": 34,
-    "PSA_Santa": 277,
+    "All I Want for Christmas Is You": 35,
+    "PSA_Santa": 278,
     "Little Drummer Boy": 21,
     "Santa Shark": 30,
     "Best of Frozen v2": 17,
@@ -74,7 +74,7 @@
     "Rudolph The Red-Nosed Reindeer": 28,
     "Sleigh Ride": 19,
     "Shake The Snow Globe": 19,
-    "Taylor Swift Compilation": 18,
+    "Taylor Swift Compilation": 19,
     "The Greatest Show": 26,
     "9 to 5": 21,
     "Magic": 22,
@@ -116,7 +116,7 @@
     "frozen_heart": 17,
     "into_the_unknown": 13
    },
-   "totalRequests": 299,
+   "totalRequests": 301,
    "nights": {
     "2026-11-28": {
      "requests": {
@@ -1330,7 +1330,7 @@
     },
     "2026-12-19": {
      "requests": {
-      "All I Want for Christmas Is You": 2,
+      "All I Want for Christmas Is You": 3,
       "Dance Mode": 2,
       "when_i_am_older": 1,
       "some_things_never_change": 1,
@@ -1345,21 +1345,22 @@
       "let_it_go": 1,
       "Believer": 1,
       "Taylor Swift Compilation": 1,
-      "Hot Chocolate": 1
+      "Hot Chocolate": 1,
+      "Danger Zone": 1
      },
      "plays": {
       "frozen_heart": 2,
       "do_you_want_to_build_a_snowman": 3,
       "in_summer": 2,
       "let_it_go": 3,
-      "PSA_Santa": 12,
+      "PSA_Santa": 13,
       "some_things_never_change": 3,
       "into_the_unknown": 2,
       "show_yourself": 2,
       "Dance Mode": 4,
       "Encanto Compilation": 2,
       "Hot Chocolate": 2,
-      "All I Want for Christmas Is You": 2,
+      "All I Want for Christmas Is You": 3,
       "How Far I'll Go from Moana": 1,
       "KPOP Demon Hunters": 3,
       "Santa Shark": 1,
@@ -1384,9 +1385,9 @@
       "Light Of Christmas": 1,
       "It's Beginning To Look a Lot Like Christmas": 1,
       "Believer": 1,
-      "Taylor Swift Compilation": 1
+      "Taylor Swift Compilation": 2
      },
-     "totalRequests": 20
+     "totalRequests": 22
     }
    }
   }
