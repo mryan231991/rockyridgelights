@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T23:27:35Z",
+ "updated": "2026-12-21T23:37:48Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -39,7 +39,7 @@
     "Don't Start Now": 3,
     "in_summer": 2,
     "show_yourself": 1,
-    "Rudolph The Red-Nosed Reindeer": 10,
+    "Rudolph The Red-Nosed Reindeer": 11,
     "Cold Heart (PNAU Remix)": 3,
     "Best of Wicked Part 1 Medley - Final": 4,
     "Fireflies": 4,
@@ -53,7 +53,7 @@
     "You Make It Feel Like Christmas": 2,
     "The Christmas Song": 1,
     "frozen_heart": 1,
-    "What Christmas Means to Me": 1,
+    "What Christmas Means to Me": 2,
     "Christmas Can can": 1,
     "into_the_unknown": 1
    },
@@ -62,7 +62,7 @@
     "KPOP Demon Hunters": 57,
     "Feliz Navidad": 32,
     "All I Want for Christmas Is You": 39,
-    "PSA_Santa": 303,
+    "PSA_Santa": 305,
     "Little Drummer Boy": 22,
     "Santa Shark": 32,
     "Best of Frozen v2": 17,
@@ -73,7 +73,7 @@
     "Encanto Compilation": 32,
     "Dance Mode": 61,
     "Pirates": 30,
-    "Rudolph The Red-Nosed Reindeer": 29,
+    "Rudolph The Red-Nosed Reindeer": 30,
     "Sleigh Ride": 20,
     "Shake The Snow Globe": 20,
     "Taylor Swift Compilation": 21,
@@ -81,12 +81,12 @@
     "9 to 5": 23,
     "Magic": 22,
     "Dont stop the santa man": 29,
-    "What Christmas Means to Me": 18,
+    "What Christmas Means to Me": 19,
     "Merry Christmas": 22,
     "December": 20,
     "Candy Cane Lane": 25,
     "Step Into Christmas": 22,
-    "Sounding Joy": 17,
+    "Sounding Joy": 18,
     "Kid On Christmas (Innovative Version)": 27,
     "The Christmas Song": 24,
     "It's Beginning To Look a Lot Like Christmas": 23,
@@ -118,7 +118,7 @@
     "frozen_heart": 21,
     "into_the_unknown": 18
    },
-   "totalRequests": 339,
+   "totalRequests": 341,
    "nights": {
     "2026-11-28": {
      "requests": {
@@ -1477,14 +1477,16 @@
     "2026-12-21": {
      "requests": {
       "All I Want for Christmas Is You": 1,
-      "into_the_unknown": 1
+      "into_the_unknown": 1,
+      "Rudolph The Red-Nosed Reindeer": 1,
+      "What Christmas Means to Me": 1
      },
      "plays": {
       "frozen_heart": 2,
       "do_you_want_to_build_a_snowman": 2,
       "in_summer": 2,
       "let_it_go": 2,
-      "PSA_Santa": 4,
+      "PSA_Santa": 6,
       "some_things_never_change": 2,
       "into_the_unknown": 3,
       "show_yourself": 2,
@@ -1502,9 +1504,12 @@
       "Noel (He Is Born)": 1,
       "Feliz Navidad": 1,
       "Little Drummer Boy": 1,
-      "All I Want for Christmas Is You": 1
+      "All I Want for Christmas Is You": 1,
+      "Rudolph The Red-Nosed Reindeer": 1,
+      "What Christmas Means to Me": 1,
+      "Sounding Joy": 1
      },
-     "totalRequests": 2
+     "totalRequests": 4
     }
    }
   }
