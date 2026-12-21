@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T22:05:38Z",
+ "updated": "2026-12-21T22:15:53Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -69,8 +69,8 @@
     "You're Welcome": 32,
     "The Polar Express": 49,
     "Hot Chocolate": 48,
-    "Encanto Compilation": 30,
-    "Dance Mode": 59,
+    "Encanto Compilation": 31,
+    "Dance Mode": 60,
     "Pirates": 29,
     "Rudolph The Red-Nosed Reindeer": 29,
     "Sleigh Ride": 20,
@@ -113,9 +113,9 @@
     "some_things_never_change": 22,
     "when_i_am_older": 4,
     "in_summer": 20,
-    "show_yourself": 16,
+    "show_yourself": 17,
     "frozen_heart": 20,
-    "into_the_unknown": 15
+    "into_the_unknown": 16
    },
    "totalRequests": 337,
    "nights": {
@@ -1481,7 +1481,11 @@
       "in_summer": 1,
       "let_it_go": 1,
       "PSA_Santa": 1,
-      "some_things_never_change": 1
+      "some_things_never_change": 1,
+      "into_the_unknown": 1,
+      "show_yourself": 1,
+      "Dance Mode": 1,
+      "Encanto Compilation": 1
      },
      "totalRequests": 0
     }
