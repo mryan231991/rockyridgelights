@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-21T01:40:28Z",
+ "updated": "2026-12-21T01:50:41Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
     "Feliz Navidad": 16,
     "All I Want for Christmas Is You": 21,
     "Taylor Swift Compilation": 6,
-    "Dance Mode": 31,
+    "Dance Mode": 32,
     "disney mashup": 9,
     "The Greatest Show": 14,
     "You're Welcome": 8,
@@ -27,7 +27,7 @@
     "John William Mashup": 4,
     "Pirates": 7,
     "Believer": 10,
-    "KPOP Demon Hunters": 21,
+    "KPOP Demon Hunters": 22,
     "Uptown Funk": 8,
     "How Far I'll Go from Moana": 6,
     "when_i_am_older": 4,
@@ -35,7 +35,7 @@
     "Christmas Eve Sarajevo": 5,
     "Shut Up and Dance": 2,
     "Magic": 2,
-    "Candy Cane Lane": 5,
+    "Candy Cane Lane": 6,
     "Don't Start Now": 3,
     "in_summer": 2,
     "show_yourself": 1,
@@ -58,10 +58,10 @@
    },
    "plays": {
     "How Far I'll Go from Moana": 28,
-    "KPOP Demon Hunters": 55,
+    "KPOP Demon Hunters": 56,
     "Feliz Navidad": 31,
     "All I Want for Christmas Is You": 38,
-    "PSA_Santa": 297,
+    "PSA_Santa": 298,
     "Little Drummer Boy": 21,
     "Santa Shark": 31,
     "Best of Frozen v2": 17,
@@ -70,7 +70,7 @@
     "The Polar Express": 49,
     "Hot Chocolate": 48,
     "Encanto Compilation": 30,
-    "Dance Mode": 58,
+    "Dance Mode": 59,
     "Pirates": 29,
     "Rudolph The Red-Nosed Reindeer": 29,
     "Sleigh Ride": 20,
@@ -83,7 +83,7 @@
     "What Christmas Means to Me": 18,
     "Merry Christmas": 22,
     "December": 20,
-    "Candy Cane Lane": 24,
+    "Candy Cane Lane": 25,
     "Step Into Christmas": 22,
     "Sounding Joy": 17,
     "Kid On Christmas (Innovative Version)": 27,
@@ -117,7 +117,7 @@
     "frozen_heart": 19,
     "into_the_unknown": 15
    },
-   "totalRequests": 331,
+   "totalRequests": 334,
    "nights": {
     "2026-11-28": {
      "requests": {
@@ -1417,26 +1417,28 @@
       "disney mashup": 1,
       "Kid On Christmas (Innovative Version)": 1,
       "Shake The Snow Globe": 1,
-      "KPOP Demon Hunters": 1,
+      "KPOP Demon Hunters": 2,
       "Hot Chocolate": 1,
       "Little Drummer Boy": 1,
       "You Make It Feel Like Christmas": 1,
-      "The Greatest Show": 1
+      "The Greatest Show": 1,
+      "Dance Mode": 1,
+      "Candy Cane Lane": 1
      },
      "plays": {
       "frozen_heart": 2,
       "do_you_want_to_build_a_snowman": 2,
       "in_summer": 2,
       "let_it_go": 3,
-      "PSA_Santa": 15,
+      "PSA_Santa": 16,
       "some_things_never_change": 2,
       "into_the_unknown": 2,
       "show_yourself": 2,
-      "Dance Mode": 2,
+      "Dance Mode": 3,
       "Encanto Compilation": 2,
       "Hot Chocolate": 2,
       "How Far I'll Go from Moana": 1,
-      "KPOP Demon Hunters": 2,
+      "KPOP Demon Hunters": 3,
       "Santa Shark": 1,
       "The Polar Express": 2,
       "You're Welcome": 1,
@@ -1463,9 +1465,10 @@
       "Shake The Snow Globe": 1,
       "December": 1,
       "The Greatest Show": 2,
-      "Lets Groove": 1
+      "Lets Groove": 1,
+      "Candy Cane Lane": 1
      },
-     "totalRequests": 27
+     "totalRequests": 30
     }
    }
   }
