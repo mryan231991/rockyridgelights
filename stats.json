@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-21T23:17:21Z",
+ "updated": "2026-12-21T23:27:35Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
     "Feliz Navidad": 16,
-    "All I Want for Christmas Is You": 21,
+    "All I Want for Christmas Is You": 22,
     "Taylor Swift Compilation": 6,
     "Dance Mode": 32,
     "disney mashup": 9,
@@ -54,15 +54,16 @@
     "The Christmas Song": 1,
     "frozen_heart": 1,
     "What Christmas Means to Me": 1,
-    "Christmas Can can": 1
+    "Christmas Can can": 1,
+    "into_the_unknown": 1
    },
    "plays": {
     "How Far I'll Go from Moana": 29,
     "KPOP Demon Hunters": 57,
     "Feliz Navidad": 32,
-    "All I Want for Christmas Is You": 38,
+    "All I Want for Christmas Is You": 39,
     "PSA_Santa": 303,
-    "Little Drummer Boy": 21,
+    "Little Drummer Boy": 22,
     "Santa Shark": 32,
     "Best of Frozen v2": 17,
     "disney mashup": 30,
@@ -115,9 +116,9 @@
     "in_summer": 21,
     "show_yourself": 18,
     "frozen_heart": 21,
-    "into_the_unknown": 17
+    "into_the_unknown": 18
    },
-   "totalRequests": 337,
+   "totalRequests": 339,
    "nights": {
     "2026-11-28": {
      "requests": {
@@ -1474,7 +1475,10 @@
      "totalRequests": 33
     },
     "2026-12-21": {
-     "requests": {},
+     "requests": {
+      "All I Want for Christmas Is You": 1,
+      "into_the_unknown": 1
+     },
      "plays": {
       "frozen_heart": 2,
       "do_you_want_to_build_a_snowman": 2,
@@ -1482,7 +1486,7 @@
       "let_it_go": 2,
       "PSA_Santa": 4,
       "some_things_never_change": 2,
-      "into_the_unknown": 2,
+      "into_the_unknown": 3,
       "show_yourself": 2,
       "Dance Mode": 2,
       "Encanto Compilation": 2,
@@ -1496,9 +1500,11 @@
       "Pirates": 1,
       "Dont stop the santa man": 1,
       "Noel (He Is Born)": 1,
-      "Feliz Navidad": 1
+      "Feliz Navidad": 1,
+      "Little Drummer Boy": 1,
+      "All I Want for Christmas Is You": 1
      },
-     "totalRequests": 0
+     "totalRequests": 2
     }
    }
   }
