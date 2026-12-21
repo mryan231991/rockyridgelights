@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T00:29:01Z",
+ "updated": "2026-12-21T00:39:13Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -31,7 +31,7 @@
     "Uptown Funk": 7,
     "How Far I'll Go from Moana": 6,
     "when_i_am_older": 4,
-    "Shake The Snow Globe": 2,
+    "Shake The Snow Globe": 3,
     "Christmas Eve Sarajevo": 5,
     "Shut Up and Dance": 2,
     "Magic": 2,
@@ -43,7 +43,7 @@
     "Cold Heart (PNAU Remix)": 3,
     "Best of Wicked Part 1 Medley - Final": 4,
     "Fireflies": 4,
-    "Kid On Christmas (Innovative Version)": 3,
+    "Kid On Christmas (Innovative Version)": 4,
     "Step Into Christmas": 2,
     "Sleigh Ride": 2,
     "Encanto Compilation": 3,
@@ -60,8 +60,8 @@
     "How Far I'll Go from Moana": 28,
     "KPOP Demon Hunters": 54,
     "Feliz Navidad": 31,
-    "All I Want for Christmas Is You": 36,
-    "PSA_Santa": 292,
+    "All I Want for Christmas Is You": 37,
+    "PSA_Santa": 293,
     "Little Drummer Boy": 21,
     "Santa Shark": 31,
     "Best of Frozen v2": 17,
@@ -74,7 +74,7 @@
     "Pirates": 29,
     "Rudolph The Red-Nosed Reindeer": 29,
     "Sleigh Ride": 20,
-    "Shake The Snow Globe": 19,
+    "Shake The Snow Globe": 20,
     "Taylor Swift Compilation": 20,
     "The Greatest Show": 27,
     "9 to 5": 22,
@@ -86,7 +86,7 @@
     "Candy Cane Lane": 24,
     "Step Into Christmas": 22,
     "Sounding Joy": 17,
-    "Kid On Christmas (Innovative Version)": 26,
+    "Kid On Christmas (Innovative Version)": 27,
     "The Christmas Song": 24,
     "It's Beginning To Look a Lot Like Christmas": 23,
     "Light Of Christmas": 20,
@@ -117,7 +117,7 @@
     "frozen_heart": 19,
     "into_the_unknown": 15
    },
-   "totalRequests": 318,
+   "totalRequests": 320,
    "nights": {
     "2026-11-28": {
      "requests": {
@@ -1414,14 +1414,16 @@
       "Taylor Swift Compilation": 1,
       "All I Want for Christmas Is You": 1,
       "9 to 5": 1,
-      "disney mashup": 1
+      "disney mashup": 1,
+      "Kid On Christmas (Innovative Version)": 1,
+      "Shake The Snow Globe": 1
      },
      "plays": {
       "frozen_heart": 2,
       "do_you_want_to_build_a_snowman": 2,
       "in_summer": 2,
       "let_it_go": 3,
-      "PSA_Santa": 10,
+      "PSA_Santa": 11,
       "some_things_never_change": 2,
       "into_the_unknown": 2,
       "show_yourself": 2,
@@ -1436,7 +1438,7 @@
       "disney mashup": 2,
       "Pirates": 2,
       "It's Beginning To Look a Lot Like Christmas": 1,
-      "Kid On Christmas (Innovative Version)": 1,
+      "Kid On Christmas (Innovative Version)": 2,
       "The Christmas Song": 1,
       "Sleigh Ride": 1,
       "Merry Christmas": 1,
@@ -1448,13 +1450,14 @@
       "Uptown Funk": 1,
       "Shut Up and Dance": 1,
       "Taylor Swift Compilation": 1,
-      "All I Want for Christmas Is You": 1,
+      "All I Want for Christmas Is You": 2,
       "9 to 5": 1,
       "Dont stop the santa man": 1,
       "You Make It Feel Like Christmas": 1,
-      "Christmas Eve Sarajevo": 1
+      "Christmas Eve Sarajevo": 1,
+      "Shake The Snow Globe": 1
      },
-     "totalRequests": 14
+     "totalRequests": 16
     }
    }
   }
