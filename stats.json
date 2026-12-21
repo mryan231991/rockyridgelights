@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T00:59:38Z",
+ "updated": "2026-12-21T01:09:51Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -11,9 +11,9 @@
     "The Greatest Show": 13,
     "You're Welcome": 8,
     "Best of Frozen v2": 3,
-    "9 to 5": 11,
+    "9 to 5": 12,
     "Santa Shark": 11,
-    "Little Drummer Boy": 3,
+    "Little Drummer Boy": 4,
     "Best of Michael Jackson": 7,
     "The Polar Express": 8,
     "let_it_go": 8,
@@ -50,7 +50,7 @@
     "Queen Mashup": 3,
     "Lets Groove": 1,
     "It's Beginning To Look a Lot Like Christmas": 3,
-    "You Make It Feel Like Christmas": 1,
+    "You Make It Feel Like Christmas": 2,
     "The Christmas Song": 1,
     "frozen_heart": 1,
     "What Christmas Means to Me": 1,
@@ -61,7 +61,7 @@
     "KPOP Demon Hunters": 55,
     "Feliz Navidad": 31,
     "All I Want for Christmas Is You": 38,
-    "PSA_Santa": 294,
+    "PSA_Santa": 295,
     "Little Drummer Boy": 21,
     "Santa Shark": 31,
     "Best of Frozen v2": 17,
@@ -76,8 +76,8 @@
     "Sleigh Ride": 20,
     "Shake The Snow Globe": 20,
     "Taylor Swift Compilation": 20,
-    "The Greatest Show": 27,
-    "9 to 5": 22,
+    "The Greatest Show": 28,
+    "9 to 5": 23,
     "Magic": 22,
     "Dont stop the santa man": 28,
     "What Christmas Means to Me": 18,
@@ -91,7 +91,7 @@
     "It's Beginning To Look a Lot Like Christmas": 23,
     "Light Of Christmas": 20,
     "Noel (He Is Born)": 16,
-    "You Make It Feel Like Christmas": 19,
+    "You Make It Feel Like Christmas": 20,
     "Christmas Can can": 18,
     "Uptown Funk": 21,
     "Don't Start Now": 17,
@@ -117,7 +117,7 @@
     "frozen_heart": 19,
     "into_the_unknown": 15
    },
-   "totalRequests": 324,
+   "totalRequests": 327,
    "nights": {
     "2026-11-28": {
      "requests": {
@@ -1413,19 +1413,21 @@
       "let_it_go": 1,
       "Taylor Swift Compilation": 1,
       "All I Want for Christmas Is You": 2,
-      "9 to 5": 1,
+      "9 to 5": 2,
       "disney mashup": 1,
       "Kid On Christmas (Innovative Version)": 1,
       "Shake The Snow Globe": 1,
       "KPOP Demon Hunters": 1,
-      "Hot Chocolate": 1
+      "Hot Chocolate": 1,
+      "Little Drummer Boy": 1,
+      "You Make It Feel Like Christmas": 1
      },
      "plays": {
       "frozen_heart": 2,
       "do_you_want_to_build_a_snowman": 2,
       "in_summer": 2,
       "let_it_go": 3,
-      "PSA_Santa": 12,
+      "PSA_Santa": 13,
       "some_things_never_change": 2,
       "into_the_unknown": 2,
       "show_yourself": 2,
@@ -1453,14 +1455,15 @@
       "Shut Up and Dance": 1,
       "Taylor Swift Compilation": 1,
       "All I Want for Christmas Is You": 3,
-      "9 to 5": 1,
+      "9 to 5": 2,
       "Dont stop the santa man": 1,
-      "You Make It Feel Like Christmas": 1,
+      "You Make It Feel Like Christmas": 2,
       "Christmas Eve Sarajevo": 1,
       "Shake The Snow Globe": 1,
-      "December": 1
+      "December": 1,
+      "The Greatest Show": 1
      },
-     "totalRequests": 20
+     "totalRequests": 23
     }
    }
   }
