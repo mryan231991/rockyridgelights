@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T23:07:07Z",
+ "updated": "2026-12-21T23:17:21Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -59,7 +59,7 @@
    "plays": {
     "How Far I'll Go from Moana": 29,
     "KPOP Demon Hunters": 57,
-    "Feliz Navidad": 31,
+    "Feliz Navidad": 32,
     "All I Want for Christmas Is You": 38,
     "PSA_Santa": 303,
     "Little Drummer Boy": 21,
@@ -90,7 +90,7 @@
     "The Christmas Song": 24,
     "It's Beginning To Look a Lot Like Christmas": 23,
     "Light Of Christmas": 20,
-    "Noel (He Is Born)": 16,
+    "Noel (He Is Born)": 17,
     "You Make It Feel Like Christmas": 20,
     "Christmas Can can": 18,
     "Uptown Funk": 22,
@@ -1494,7 +1494,9 @@
       "You're Welcome": 1,
       "disney mashup": 1,
       "Pirates": 1,
-      "Dont stop the santa man": 1
+      "Dont stop the santa man": 1,
+      "Noel (He Is Born)": 1,
+      "Feliz Navidad": 1
      },
      "totalRequests": 0
     }
