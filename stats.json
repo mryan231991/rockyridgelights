@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T02:00:53Z",
+ "updated": "2026-12-21T02:11:06Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -12,7 +12,7 @@
     "You're Welcome": 8,
     "Best of Frozen v2": 3,
     "9 to 5": 12,
-    "Santa Shark": 11,
+    "Santa Shark": 12,
     "Little Drummer Boy": 4,
     "Best of Michael Jackson": 8,
     "The Polar Express": 8,
@@ -117,7 +117,7 @@
     "frozen_heart": 19,
     "into_the_unknown": 15
    },
-   "totalRequests": 336,
+   "totalRequests": 337,
    "nights": {
     "2026-11-28": {
      "requests": {
@@ -1424,7 +1424,8 @@
       "The Greatest Show": 1,
       "Dance Mode": 1,
       "Candy Cane Lane": 1,
-      "Gangnam Style": 1
+      "Gangnam Style": 1,
+      "Santa Shark": 1
      },
      "plays": {
       "frozen_heart": 2,
@@ -1470,7 +1471,7 @@
       "Candy Cane Lane": 1,
       "Gangnam Style": 1
      },
-     "totalRequests": 32
+     "totalRequests": 33
     }
    }
   }
