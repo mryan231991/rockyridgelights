@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T01:09:51Z",
+ "updated": "2026-12-21T01:20:03Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -8,7 +8,7 @@
     "Taylor Swift Compilation": 6,
     "Dance Mode": 31,
     "disney mashup": 9,
-    "The Greatest Show": 13,
+    "The Greatest Show": 14,
     "You're Welcome": 8,
     "Best of Frozen v2": 3,
     "9 to 5": 12,
@@ -28,7 +28,7 @@
     "Pirates": 7,
     "Believer": 9,
     "KPOP Demon Hunters": 21,
-    "Uptown Funk": 7,
+    "Uptown Funk": 8,
     "How Far I'll Go from Moana": 6,
     "when_i_am_older": 4,
     "Shake The Snow Globe": 3,
@@ -61,7 +61,7 @@
     "KPOP Demon Hunters": 55,
     "Feliz Navidad": 31,
     "All I Want for Christmas Is You": 38,
-    "PSA_Santa": 295,
+    "PSA_Santa": 296,
     "Little Drummer Boy": 21,
     "Santa Shark": 31,
     "Best of Frozen v2": 17,
@@ -76,7 +76,7 @@
     "Sleigh Ride": 20,
     "Shake The Snow Globe": 20,
     "Taylor Swift Compilation": 20,
-    "The Greatest Show": 28,
+    "The Greatest Show": 29,
     "9 to 5": 23,
     "Magic": 22,
     "Dont stop the santa man": 28,
@@ -93,7 +93,7 @@
     "Noel (He Is Born)": 16,
     "You Make It Feel Like Christmas": 20,
     "Christmas Can can": 18,
-    "Uptown Funk": 21,
+    "Uptown Funk": 22,
     "Don't Start Now": 17,
     "Shut Up and Dance": 15,
     "John William Mashup": 12,
@@ -117,7 +117,7 @@
     "frozen_heart": 19,
     "into_the_unknown": 15
    },
-   "totalRequests": 327,
+   "totalRequests": 329,
    "nights": {
     "2026-11-28": {
      "requests": {
@@ -1407,7 +1407,7 @@
       "Best of Michael Jackson": 1,
       "Queen Mashup": 1,
       "Danger Zone": 1,
-      "Uptown Funk": 1,
+      "Uptown Funk": 2,
       "Shut Up and Dance": 1,
       "Pirates": 1,
       "let_it_go": 1,
@@ -1420,14 +1420,15 @@
       "KPOP Demon Hunters": 1,
       "Hot Chocolate": 1,
       "Little Drummer Boy": 1,
-      "You Make It Feel Like Christmas": 1
+      "You Make It Feel Like Christmas": 1,
+      "The Greatest Show": 1
      },
      "plays": {
       "frozen_heart": 2,
       "do_you_want_to_build_a_snowman": 2,
       "in_summer": 2,
       "let_it_go": 3,
-      "PSA_Santa": 13,
+      "PSA_Santa": 14,
       "some_things_never_change": 2,
       "into_the_unknown": 2,
       "show_yourself": 2,
@@ -1451,7 +1452,7 @@
       "Best of Michael Jackson": 1,
       "Queen Mashup": 1,
       "Danger Zone": 1,
-      "Uptown Funk": 1,
+      "Uptown Funk": 2,
       "Shut Up and Dance": 1,
       "Taylor Swift Compilation": 1,
       "All I Want for Christmas Is You": 3,
@@ -1461,9 +1462,9 @@
       "Christmas Eve Sarajevo": 1,
       "Shake The Snow Globe": 1,
       "December": 1,
-      "The Greatest Show": 1
+      "The Greatest Show": 2
      },
-     "totalRequests": 23
+     "totalRequests": 25
     }
    }
   }
