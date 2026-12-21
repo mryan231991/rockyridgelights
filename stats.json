@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-21T00:49:26Z",
+ "updated": "2026-12-21T00:59:38Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
     "Feliz Navidad": 16,
-    "All I Want for Christmas Is You": 20,
+    "All I Want for Christmas Is You": 21,
     "Taylor Swift Compilation": 6,
     "Dance Mode": 31,
     "disney mashup": 9,
@@ -17,7 +17,7 @@
     "Best of Michael Jackson": 7,
     "The Polar Express": 8,
     "let_it_go": 8,
-    "Hot Chocolate": 6,
+    "Hot Chocolate": 7,
     "Dont stop the santa man": 5,
     "Best of Star Wars Medley": 4,
     "Danger Zone": 8,
@@ -27,7 +27,7 @@
     "John William Mashup": 4,
     "Pirates": 7,
     "Believer": 9,
-    "KPOP Demon Hunters": 20,
+    "KPOP Demon Hunters": 21,
     "Uptown Funk": 7,
     "How Far I'll Go from Moana": 6,
     "when_i_am_older": 4,
@@ -58,17 +58,17 @@
    },
    "plays": {
     "How Far I'll Go from Moana": 28,
-    "KPOP Demon Hunters": 54,
+    "KPOP Demon Hunters": 55,
     "Feliz Navidad": 31,
-    "All I Want for Christmas Is You": 37,
-    "PSA_Santa": 293,
+    "All I Want for Christmas Is You": 38,
+    "PSA_Santa": 294,
     "Little Drummer Boy": 21,
     "Santa Shark": 31,
     "Best of Frozen v2": 17,
     "disney mashup": 29,
     "You're Welcome": 32,
     "The Polar Express": 49,
-    "Hot Chocolate": 47,
+    "Hot Chocolate": 48,
     "Encanto Compilation": 30,
     "Dance Mode": 58,
     "Pirates": 29,
@@ -117,7 +117,7 @@
     "frozen_heart": 19,
     "into_the_unknown": 15
    },
-   "totalRequests": 321,
+   "totalRequests": 324,
    "nights": {
     "2026-11-28": {
      "requests": {
@@ -1412,26 +1412,28 @@
       "Pirates": 1,
       "let_it_go": 1,
       "Taylor Swift Compilation": 1,
-      "All I Want for Christmas Is You": 1,
+      "All I Want for Christmas Is You": 2,
       "9 to 5": 1,
       "disney mashup": 1,
       "Kid On Christmas (Innovative Version)": 1,
-      "Shake The Snow Globe": 1
+      "Shake The Snow Globe": 1,
+      "KPOP Demon Hunters": 1,
+      "Hot Chocolate": 1
      },
      "plays": {
       "frozen_heart": 2,
       "do_you_want_to_build_a_snowman": 2,
       "in_summer": 2,
       "let_it_go": 3,
-      "PSA_Santa": 11,
+      "PSA_Santa": 12,
       "some_things_never_change": 2,
       "into_the_unknown": 2,
       "show_yourself": 2,
       "Dance Mode": 2,
       "Encanto Compilation": 2,
-      "Hot Chocolate": 1,
+      "Hot Chocolate": 2,
       "How Far I'll Go from Moana": 1,
-      "KPOP Demon Hunters": 1,
+      "KPOP Demon Hunters": 2,
       "Santa Shark": 1,
       "The Polar Express": 2,
       "You're Welcome": 1,
@@ -1450,7 +1452,7 @@
       "Uptown Funk": 1,
       "Shut Up and Dance": 1,
       "Taylor Swift Compilation": 1,
-      "All I Want for Christmas Is You": 2,
+      "All I Want for Christmas Is You": 3,
       "9 to 5": 1,
       "Dont stop the santa man": 1,
       "You Make It Feel Like Christmas": 1,
@@ -1458,7 +1460,7 @@
       "Shake The Snow Globe": 1,
       "December": 1
      },
-     "totalRequests": 17
+     "totalRequests": 20
     }
    }
   }
