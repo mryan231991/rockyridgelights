@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T00:39:13Z",
+ "updated": "2026-12-21T00:49:26Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -26,7 +26,7 @@
     "Gangnam Style": 5,
     "John William Mashup": 4,
     "Pirates": 7,
-    "Believer": 8,
+    "Believer": 9,
     "KPOP Demon Hunters": 20,
     "Uptown Funk": 7,
     "How Far I'll Go from Moana": 6,
@@ -82,7 +82,7 @@
     "Dont stop the santa man": 28,
     "What Christmas Means to Me": 18,
     "Merry Christmas": 22,
-    "December": 19,
+    "December": 20,
     "Candy Cane Lane": 24,
     "Step Into Christmas": 22,
     "Sounding Joy": 17,
@@ -101,7 +101,7 @@
     "Queen Mashup": 16,
     "Danger Zone": 20,
     "Lets Groove": 14,
-    "Believer": 16,
+    "Believer": 17,
     "Christmas Eve Sarajevo": 21,
     "Best of Michael Jackson": 20,
     "Gangnam Style": 17,
@@ -117,7 +117,7 @@
     "frozen_heart": 19,
     "into_the_unknown": 15
    },
-   "totalRequests": 320,
+   "totalRequests": 321,
    "nights": {
     "2026-11-28": {
      "requests": {
@@ -1402,7 +1402,7 @@
     },
     "2026-12-20": {
      "requests": {
-      "Believer": 1,
+      "Believer": 2,
       "John William Mashup": 2,
       "Best of Michael Jackson": 1,
       "Queen Mashup": 1,
@@ -1442,7 +1442,7 @@
       "The Christmas Song": 1,
       "Sleigh Ride": 1,
       "Merry Christmas": 1,
-      "Believer": 1,
+      "Believer": 2,
       "John William Mashup": 2,
       "Best of Michael Jackson": 1,
       "Queen Mashup": 1,
@@ -1455,9 +1455,10 @@
       "Dont stop the santa man": 1,
       "You Make It Feel Like Christmas": 1,
       "Christmas Eve Sarajevo": 1,
-      "Shake The Snow Globe": 1
+      "Shake The Snow Globe": 1,
+      "December": 1
      },
-     "totalRequests": 16
+     "totalRequests": 17
     }
    }
   }
