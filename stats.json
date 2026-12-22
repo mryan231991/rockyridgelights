@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-22T00:08:30Z",
+ "updated": "2026-12-22T00:18:44Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
     "Feliz Navidad": 16,
-    "All I Want for Christmas Is You": 22,
+    "All I Want for Christmas Is You": 23,
     "Taylor Swift Compilation": 6,
     "Dance Mode": 32,
     "disney mashup": 9,
@@ -61,7 +61,7 @@
     "How Far I'll Go from Moana": 29,
     "KPOP Demon Hunters": 57,
     "Feliz Navidad": 32,
-    "All I Want for Christmas Is You": 39,
+    "All I Want for Christmas Is You": 40,
     "PSA_Santa": 307,
     "Little Drummer Boy": 22,
     "Santa Shark": 32,
@@ -74,7 +74,7 @@
     "Dance Mode": 61,
     "Pirates": 30,
     "Rudolph The Red-Nosed Reindeer": 30,
-    "Sleigh Ride": 20,
+    "Sleigh Ride": 21,
     "Shake The Snow Globe": 21,
     "Taylor Swift Compilation": 21,
     "The Greatest Show": 29,
@@ -90,7 +90,7 @@
     "Kid On Christmas (Innovative Version)": 27,
     "The Christmas Song": 24,
     "It's Beginning To Look a Lot Like Christmas": 24,
-    "Light Of Christmas": 20,
+    "Light Of Christmas": 21,
     "Noel (He Is Born)": 17,
     "You Make It Feel Like Christmas": 20,
     "Christmas Can can": 19,
@@ -118,7 +118,7 @@
     "frozen_heart": 21,
     "into_the_unknown": 18
    },
-   "totalRequests": 341,
+   "totalRequests": 342,
    "nights": {
     "2026-11-28": {
      "requests": {
@@ -1476,7 +1476,7 @@
     },
     "2026-12-21": {
      "requests": {
-      "All I Want for Christmas Is You": 1,
+      "All I Want for Christmas Is You": 2,
       "into_the_unknown": 1,
       "Rudolph The Red-Nosed Reindeer": 1,
       "What Christmas Means to Me": 1
@@ -1504,7 +1504,7 @@
       "Noel (He Is Born)": 1,
       "Feliz Navidad": 1,
       "Little Drummer Boy": 1,
-      "All I Want for Christmas Is You": 1,
+      "All I Want for Christmas Is You": 2,
       "Rudolph The Red-Nosed Reindeer": 1,
       "What Christmas Means to Me": 2,
       "Sounding Joy": 1,
@@ -1514,9 +1514,11 @@
       "Shake The Snow Globe": 1,
       "Merry Christmas": 1,
       "Magic": 1,
-      "December": 1
+      "December": 1,
+      "Light Of Christmas": 1,
+      "Sleigh Ride": 1
      },
-     "totalRequests": 4
+     "totalRequests": 5
     }
    }
   }
