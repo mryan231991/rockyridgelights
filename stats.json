@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T22:25:54Z",
+ "updated": "2026-12-22T22:36:08Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -19,7 +19,7 @@
     "let_it_go": 8,
     "Hot Chocolate": 7,
     "Dont stop the santa man": 5,
-    "Best of Star Wars Medley": 5,
+    "Best of Star Wars Medley": 6,
     "Danger Zone": 9,
     "do_you_want_to_build_a_snowman": 10,
     "some_things_never_change": 5,
@@ -51,7 +51,7 @@
     "Lets Groove": 1,
     "It's Beginning To Look a Lot Like Christmas": 4,
     "You Make It Feel Like Christmas": 2,
-    "The Christmas Song": 1,
+    "The Christmas Song": 2,
     "frozen_heart": 1,
     "What Christmas Means to Me": 2,
     "Christmas Can can": 1,
@@ -64,7 +64,7 @@
     "KPOP Demon Hunters": 60,
     "Feliz Navidad": 34,
     "All I Want for Christmas Is You": 43,
-    "PSA_Santa": 318,
+    "PSA_Santa": 319,
     "Little Drummer Boy": 22,
     "Santa Shark": 32,
     "Best of Frozen v2": 17,
@@ -90,7 +90,7 @@
     "Step Into Christmas": 23,
     "Sounding Joy": 18,
     "Kid On Christmas (Innovative Version)": 28,
-    "The Christmas Song": 24,
+    "The Christmas Song": 25,
     "It's Beginning To Look a Lot Like Christmas": 25,
     "Light Of Christmas": 22,
     "Noel (He Is Born)": 17,
@@ -110,7 +110,7 @@
     "Gangnam Style": 19,
     "Fireflies": 18,
     "let_it_go": 26,
-    "Best of Star Wars Medley": 18,
+    "Best of Star Wars Medley": 19,
     "Cold Heart (PNAU Remix)": 16,
     "do_you_want_to_build_a_snowman": 29,
     "some_things_never_change": 23,
@@ -120,7 +120,7 @@
     "frozen_heart": 22,
     "into_the_unknown": 19
    },
-   "totalRequests": 373,
+   "totalRequests": 375,
    "nights": {
     "2026-11-28": {
      "requests": {
@@ -1554,11 +1554,13 @@
       "Fireflies": 1,
       "Feliz Navidad": 1,
       "Merry Christmas": 1,
-      "Light Of Christmas": 1
+      "Light Of Christmas": 1,
+      "The Christmas Song": 1,
+      "Best of Star Wars Medley": 1
      },
      "plays": {
       "frozen_heart": 1,
-      "PSA_Santa": 3,
+      "PSA_Santa": 4,
       "The Polar Express": 1,
       "You're Welcome": 1,
       "Rudolph The Red-Nosed Reindeer": 1,
@@ -1566,9 +1568,11 @@
       "Fireflies": 1,
       "Feliz Navidad": 1,
       "Merry Christmas": 1,
-      "Light Of Christmas": 1
+      "Light Of Christmas": 1,
+      "The Christmas Song": 1,
+      "Best of Star Wars Medley": 1
      },
-     "totalRequests": 8
+     "totalRequests": 10
     }
    }
   }
