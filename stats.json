@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T23:17:05Z",
+ "updated": "2026-12-22T23:27:19Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -27,7 +27,7 @@
     "John William Mashup": 4,
     "Pirates": 8,
     "Believer": 12,
-    "KPOP Demon Hunters": 27,
+    "KPOP Demon Hunters": 28,
     "Uptown Funk": 8,
     "How Far I'll Go from Moana": 6,
     "when_i_am_older": 4,
@@ -64,18 +64,18 @@
     "KPOP Demon Hunters": 61,
     "Feliz Navidad": 34,
     "All I Want for Christmas Is You": 45,
-    "PSA_Santa": 322,
+    "PSA_Santa": 323,
     "Little Drummer Boy": 22,
     "Santa Shark": 32,
     "Best of Frozen v2": 17,
     "disney mashup": 31,
     "You're Welcome": 34,
-    "The Polar Express": 53,
+    "The Polar Express": 54,
     "Hot Chocolate": 50,
     "Encanto Compilation": 33,
     "Dance Mode": 62,
     "Pirates": 31,
-    "Rudolph The Red-Nosed Reindeer": 36,
+    "Rudolph The Red-Nosed Reindeer": 37,
     "Sleigh Ride": 22,
     "Shake The Snow Globe": 21,
     "Taylor Swift Compilation": 22,
@@ -87,7 +87,7 @@
     "Merry Christmas": 24,
     "December": 21,
     "Candy Cane Lane": 28,
-    "Step Into Christmas": 23,
+    "Step Into Christmas": 24,
     "Sounding Joy": 18,
     "Kid On Christmas (Innovative Version)": 28,
     "The Christmas Song": 25,
@@ -120,7 +120,7 @@
     "frozen_heart": 22,
     "into_the_unknown": 20
    },
-   "totalRequests": 379,
+   "totalRequests": 380,
    "nights": {
     "2026-11-28": {
      "requests": {
@@ -1550,7 +1550,7 @@
       "The Polar Express": 1,
       "You're Welcome": 1,
       "Rudolph The Red-Nosed Reindeer": 2,
-      "KPOP Demon Hunters": 2,
+      "KPOP Demon Hunters": 3,
       "Fireflies": 1,
       "Feliz Navidad": 1,
       "Merry Christmas": 1,
@@ -1562,10 +1562,10 @@
      },
      "plays": {
       "frozen_heart": 1,
-      "PSA_Santa": 7,
-      "The Polar Express": 1,
+      "PSA_Santa": 8,
+      "The Polar Express": 2,
       "You're Welcome": 1,
-      "Rudolph The Red-Nosed Reindeer": 2,
+      "Rudolph The Red-Nosed Reindeer": 3,
       "KPOP Demon Hunters": 2,
       "Fireflies": 1,
       "Feliz Navidad": 1,
@@ -1583,9 +1583,10 @@
       "show_yourself": 1,
       "Dance Mode": 1,
       "Encanto Compilation": 1,
-      "Dont stop the santa man": 1
+      "Dont stop the santa man": 1,
+      "Step Into Christmas": 1
      },
-     "totalRequests": 14
+     "totalRequests": 15
     }
    }
   }
