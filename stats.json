@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T02:11:02Z",
+ "updated": "2026-12-22T22:05:23Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -9,13 +9,13 @@
     "Dance Mode": 32,
     "disney mashup": 10,
     "The Greatest Show": 14,
-    "You're Welcome": 8,
+    "You're Welcome": 9,
     "Best of Frozen v2": 3,
     "9 to 5": 13,
     "Santa Shark": 12,
     "Little Drummer Boy": 4,
     "Best of Michael Jackson": 9,
-    "The Polar Express": 9,
+    "The Polar Express": 10,
     "let_it_go": 8,
     "Hot Chocolate": 7,
     "Dont stop the santa man": 5,
@@ -62,13 +62,13 @@
     "KPOP Demon Hunters": 59,
     "Feliz Navidad": 33,
     "All I Want for Christmas Is You": 43,
-    "PSA_Santa": 315,
+    "PSA_Santa": 316,
     "Little Drummer Boy": 22,
     "Santa Shark": 32,
     "Best of Frozen v2": 17,
     "disney mashup": 31,
-    "You're Welcome": 33,
-    "The Polar Express": 52,
+    "You're Welcome": 34,
+    "The Polar Express": 53,
     "Hot Chocolate": 50,
     "Encanto Compilation": 32,
     "Dance Mode": 61,
@@ -115,10 +115,10 @@
     "when_i_am_older": 4,
     "in_summer": 21,
     "show_yourself": 18,
-    "frozen_heart": 21,
+    "frozen_heart": 22,
     "into_the_unknown": 19
    },
-   "totalRequests": 365,
+   "totalRequests": 367,
    "nights": {
     "2026-11-28": {
      "requests": {
@@ -1542,6 +1542,19 @@
       "Best of Michael Jackson": 1
      },
      "totalRequests": 28
+    },
+    "2026-12-22": {
+     "requests": {
+      "The Polar Express": 1,
+      "You're Welcome": 1
+     },
+     "plays": {
+      "frozen_heart": 1,
+      "PSA_Santa": 1,
+      "The Polar Express": 1,
+      "You're Welcome": 1
+     },
+     "totalRequests": 2
     }
    }
   }
