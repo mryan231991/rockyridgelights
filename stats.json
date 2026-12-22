@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-22T01:30:08Z",
+ "updated": "2026-12-22T01:40:21Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
     "Feliz Navidad": 17,
-    "All I Want for Christmas Is You": 24,
+    "All I Want for Christmas Is You": 25,
     "Taylor Swift Compilation": 7,
     "Dance Mode": 32,
-    "disney mashup": 9,
+    "disney mashup": 10,
     "The Greatest Show": 14,
     "You're Welcome": 8,
     "Best of Frozen v2": 3,
@@ -27,7 +27,7 @@
     "John William Mashup": 4,
     "Pirates": 7,
     "Believer": 12,
-    "KPOP Demon Hunters": 23,
+    "KPOP Demon Hunters": 24,
     "Uptown Funk": 8,
     "How Far I'll Go from Moana": 6,
     "when_i_am_older": 4,
@@ -59,10 +59,10 @@
    },
    "plays": {
     "How Far I'll Go from Moana": 29,
-    "KPOP Demon Hunters": 58,
+    "KPOP Demon Hunters": 59,
     "Feliz Navidad": 33,
-    "All I Want for Christmas Is You": 42,
-    "PSA_Santa": 312,
+    "All I Want for Christmas Is You": 43,
+    "PSA_Santa": 313,
     "Little Drummer Boy": 22,
     "Santa Shark": 32,
     "Best of Frozen v2": 17,
@@ -118,7 +118,7 @@
     "frozen_heart": 21,
     "into_the_unknown": 18
    },
-   "totalRequests": 356,
+   "totalRequests": 359,
    "nights": {
     "2026-11-28": {
      "requests": {
@@ -1476,7 +1476,7 @@
     },
     "2026-12-21": {
      "requests": {
-      "All I Want for Christmas Is You": 3,
+      "All I Want for Christmas Is You": 4,
       "into_the_unknown": 1,
       "Rudolph The Red-Nosed Reindeer": 3,
       "What Christmas Means to Me": 1,
@@ -1486,17 +1486,18 @@
       "It's Beginning To Look a Lot Like Christmas": 1,
       "Believer": 2,
       "Feliz Navidad": 1,
-      "KPOP Demon Hunters": 1,
+      "KPOP Demon Hunters": 2,
       "Gangnam Style": 1,
       "Sleigh Ride": 1,
-      "Taylor Swift Compilation": 1
+      "Taylor Swift Compilation": 1,
+      "disney mashup": 1
      },
      "plays": {
       "frozen_heart": 2,
       "do_you_want_to_build_a_snowman": 2,
       "in_summer": 2,
       "let_it_go": 2,
-      "PSA_Santa": 13,
+      "PSA_Santa": 14,
       "some_things_never_change": 2,
       "into_the_unknown": 3,
       "show_yourself": 2,
@@ -1504,7 +1505,7 @@
       "Encanto Compilation": 2,
       "Hot Chocolate": 2,
       "How Far I'll Go from Moana": 1,
-      "KPOP Demon Hunters": 2,
+      "KPOP Demon Hunters": 3,
       "Santa Shark": 1,
       "The Polar Express": 3,
       "You're Welcome": 1,
@@ -1514,7 +1515,7 @@
       "Noel (He Is Born)": 1,
       "Feliz Navidad": 2,
       "Little Drummer Boy": 1,
-      "All I Want for Christmas Is You": 4,
+      "All I Want for Christmas Is You": 5,
       "Rudolph The Red-Nosed Reindeer": 4,
       "What Christmas Means to Me": 2,
       "Sounding Joy": 1,
@@ -1537,7 +1538,7 @@
       "Believer": 1,
       "Taylor Swift Compilation": 1
      },
-     "totalRequests": 19
+     "totalRequests": 22
     }
    }
   }
