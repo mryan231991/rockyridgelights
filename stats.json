@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-22T23:27:19Z",
+ "updated": "2026-12-22T23:37:33Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
     "Feliz Navidad": 18,
     "All I Want for Christmas Is You": 26,
-    "Taylor Swift Compilation": 7,
+    "Taylor Swift Compilation": 8,
     "Dance Mode": 32,
     "disney mashup": 10,
     "The Greatest Show": 14,
@@ -19,7 +19,7 @@
     "let_it_go": 8,
     "Hot Chocolate": 7,
     "Dont stop the santa man": 5,
-    "Best of Star Wars Medley": 6,
+    "Best of Star Wars Medley": 7,
     "Danger Zone": 9,
     "do_you_want_to_build_a_snowman": 10,
     "some_things_never_change": 5,
@@ -61,10 +61,10 @@
    },
    "plays": {
     "How Far I'll Go from Moana": 29,
-    "KPOP Demon Hunters": 61,
+    "KPOP Demon Hunters": 62,
     "Feliz Navidad": 34,
     "All I Want for Christmas Is You": 45,
-    "PSA_Santa": 323,
+    "PSA_Santa": 324,
     "Little Drummer Boy": 22,
     "Santa Shark": 32,
     "Best of Frozen v2": 17,
@@ -78,7 +78,7 @@
     "Rudolph The Red-Nosed Reindeer": 37,
     "Sleigh Ride": 22,
     "Shake The Snow Globe": 21,
-    "Taylor Swift Compilation": 22,
+    "Taylor Swift Compilation": 23,
     "The Greatest Show": 29,
     "9 to 5": 24,
     "Magic": 23,
@@ -110,7 +110,7 @@
     "Gangnam Style": 19,
     "Fireflies": 18,
     "let_it_go": 27,
-    "Best of Star Wars Medley": 19,
+    "Best of Star Wars Medley": 20,
     "Cold Heart (PNAU Remix)": 16,
     "do_you_want_to_build_a_snowman": 30,
     "some_things_never_change": 24,
@@ -120,7 +120,7 @@
     "frozen_heart": 22,
     "into_the_unknown": 20
    },
-   "totalRequests": 380,
+   "totalRequests": 382,
    "nights": {
     "2026-11-28": {
      "requests": {
@@ -1556,23 +1556,24 @@
       "Merry Christmas": 1,
       "Light Of Christmas": 1,
       "The Christmas Song": 1,
-      "Best of Star Wars Medley": 1,
+      "Best of Star Wars Medley": 2,
       "Pirates": 1,
-      "All I Want for Christmas Is You": 1
+      "All I Want for Christmas Is You": 1,
+      "Taylor Swift Compilation": 1
      },
      "plays": {
       "frozen_heart": 1,
-      "PSA_Santa": 8,
+      "PSA_Santa": 9,
       "The Polar Express": 2,
       "You're Welcome": 1,
       "Rudolph The Red-Nosed Reindeer": 3,
-      "KPOP Demon Hunters": 2,
+      "KPOP Demon Hunters": 3,
       "Fireflies": 1,
       "Feliz Navidad": 1,
       "Merry Christmas": 1,
       "Light Of Christmas": 1,
       "The Christmas Song": 1,
-      "Best of Star Wars Medley": 1,
+      "Best of Star Wars Medley": 2,
       "Pirates": 1,
       "All I Want for Christmas Is You": 2,
       "do_you_want_to_build_a_snowman": 1,
@@ -1584,9 +1585,10 @@
       "Dance Mode": 1,
       "Encanto Compilation": 1,
       "Dont stop the santa man": 1,
-      "Step Into Christmas": 1
+      "Step Into Christmas": 1,
+      "Taylor Swift Compilation": 1
      },
-     "totalRequests": 15
+     "totalRequests": 17
     }
    }
   }
