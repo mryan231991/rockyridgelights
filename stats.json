@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T23:06:50Z",
+ "updated": "2026-12-22T23:17:05Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -27,7 +27,7 @@
     "John William Mashup": 4,
     "Pirates": 8,
     "Believer": 12,
-    "KPOP Demon Hunters": 26,
+    "KPOP Demon Hunters": 27,
     "Uptown Funk": 8,
     "How Far I'll Go from Moana": 6,
     "when_i_am_older": 4,
@@ -39,7 +39,7 @@
     "Don't Start Now": 3,
     "in_summer": 2,
     "show_yourself": 1,
-    "Rudolph The Red-Nosed Reindeer": 15,
+    "Rudolph The Red-Nosed Reindeer": 16,
     "Cold Heart (PNAU Remix)": 3,
     "Best of Wicked Part 1 Medley - Final": 4,
     "Fireflies": 5,
@@ -61,7 +61,7 @@
    },
    "plays": {
     "How Far I'll Go from Moana": 29,
-    "KPOP Demon Hunters": 60,
+    "KPOP Demon Hunters": 61,
     "Feliz Navidad": 34,
     "All I Want for Christmas Is You": 45,
     "PSA_Santa": 322,
@@ -75,14 +75,14 @@
     "Encanto Compilation": 33,
     "Dance Mode": 62,
     "Pirates": 31,
-    "Rudolph The Red-Nosed Reindeer": 35,
+    "Rudolph The Red-Nosed Reindeer": 36,
     "Sleigh Ride": 22,
     "Shake The Snow Globe": 21,
     "Taylor Swift Compilation": 22,
     "The Greatest Show": 29,
     "9 to 5": 24,
     "Magic": 23,
-    "Dont stop the santa man": 29,
+    "Dont stop the santa man": 30,
     "What Christmas Means to Me": 20,
     "Merry Christmas": 24,
     "December": 21,
@@ -120,7 +120,7 @@
     "frozen_heart": 22,
     "into_the_unknown": 20
    },
-   "totalRequests": 377,
+   "totalRequests": 379,
    "nights": {
     "2026-11-28": {
      "requests": {
@@ -1549,8 +1549,8 @@
      "requests": {
       "The Polar Express": 1,
       "You're Welcome": 1,
-      "Rudolph The Red-Nosed Reindeer": 1,
-      "KPOP Demon Hunters": 1,
+      "Rudolph The Red-Nosed Reindeer": 2,
+      "KPOP Demon Hunters": 2,
       "Fireflies": 1,
       "Feliz Navidad": 1,
       "Merry Christmas": 1,
@@ -1565,8 +1565,8 @@
       "PSA_Santa": 7,
       "The Polar Express": 1,
       "You're Welcome": 1,
-      "Rudolph The Red-Nosed Reindeer": 1,
-      "KPOP Demon Hunters": 1,
+      "Rudolph The Red-Nosed Reindeer": 2,
+      "KPOP Demon Hunters": 2,
       "Fireflies": 1,
       "Feliz Navidad": 1,
       "Merry Christmas": 1,
@@ -1582,9 +1582,10 @@
       "into_the_unknown": 1,
       "show_yourself": 1,
       "Dance Mode": 1,
-      "Encanto Compilation": 1
+      "Encanto Compilation": 1,
+      "Dont stop the santa man": 1
      },
-     "totalRequests": 12
+     "totalRequests": 14
     }
    }
   }
