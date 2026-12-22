@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T00:39:13Z",
+ "updated": "2026-12-22T00:49:26Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -49,7 +49,7 @@
     "Encanto Compilation": 3,
     "Queen Mashup": 3,
     "Lets Groove": 1,
-    "It's Beginning To Look a Lot Like Christmas": 3,
+    "It's Beginning To Look a Lot Like Christmas": 4,
     "You Make It Feel Like Christmas": 2,
     "The Christmas Song": 1,
     "frozen_heart": 1,
@@ -61,8 +61,8 @@
     "How Far I'll Go from Moana": 29,
     "KPOP Demon Hunters": 57,
     "Feliz Navidad": 32,
-    "All I Want for Christmas Is You": 41,
-    "PSA_Santa": 308,
+    "All I Want for Christmas Is You": 42,
+    "PSA_Santa": 309,
     "Little Drummer Boy": 22,
     "Santa Shark": 32,
     "Best of Frozen v2": 17,
@@ -84,12 +84,12 @@
     "What Christmas Means to Me": 20,
     "Merry Christmas": 23,
     "December": 21,
-    "Candy Cane Lane": 26,
+    "Candy Cane Lane": 27,
     "Step Into Christmas": 23,
     "Sounding Joy": 18,
     "Kid On Christmas (Innovative Version)": 27,
     "The Christmas Song": 24,
-    "It's Beginning To Look a Lot Like Christmas": 24,
+    "It's Beginning To Look a Lot Like Christmas": 25,
     "Light Of Christmas": 21,
     "Noel (He Is Born)": 17,
     "You Make It Feel Like Christmas": 20,
@@ -118,7 +118,7 @@
     "frozen_heart": 21,
     "into_the_unknown": 18
    },
-   "totalRequests": 347,
+   "totalRequests": 348,
    "nights": {
     "2026-11-28": {
      "requests": {
@@ -1482,14 +1482,15 @@
       "What Christmas Means to Me": 1,
       "Candy Cane Lane": 1,
       "The Polar Express": 1,
-      "9 to 5": 1
+      "9 to 5": 1,
+      "It's Beginning To Look a Lot Like Christmas": 1
      },
      "plays": {
       "frozen_heart": 2,
       "do_you_want_to_build_a_snowman": 2,
       "in_summer": 2,
       "let_it_go": 2,
-      "PSA_Santa": 9,
+      "PSA_Santa": 10,
       "some_things_never_change": 2,
       "into_the_unknown": 3,
       "show_yourself": 2,
@@ -1507,23 +1508,23 @@
       "Noel (He Is Born)": 1,
       "Feliz Navidad": 1,
       "Little Drummer Boy": 1,
-      "All I Want for Christmas Is You": 3,
+      "All I Want for Christmas Is You": 4,
       "Rudolph The Red-Nosed Reindeer": 3,
       "What Christmas Means to Me": 2,
       "Sounding Joy": 1,
       "Christmas Can can": 1,
       "Step Into Christmas": 1,
-      "It's Beginning To Look a Lot Like Christmas": 1,
+      "It's Beginning To Look a Lot Like Christmas": 2,
       "Shake The Snow Globe": 1,
       "Merry Christmas": 1,
       "Magic": 1,
       "December": 1,
       "Light Of Christmas": 1,
       "Sleigh Ride": 1,
-      "Candy Cane Lane": 1,
+      "Candy Cane Lane": 2,
       "9 to 5": 1
      },
-     "totalRequests": 10
+     "totalRequests": 11
     }
    }
   }
