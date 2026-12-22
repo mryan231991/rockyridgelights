@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-22T22:15:38Z",
+ "updated": "2026-12-22T22:25:54Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
-    "Feliz Navidad": 17,
+    "Feliz Navidad": 18,
     "All I Want for Christmas Is You": 25,
     "Taylor Swift Compilation": 7,
     "Dance Mode": 32,
@@ -55,14 +55,16 @@
     "frozen_heart": 1,
     "What Christmas Means to Me": 2,
     "Christmas Can can": 1,
-    "into_the_unknown": 2
+    "into_the_unknown": 2,
+    "Merry Christmas": 1,
+    "Light Of Christmas": 1
    },
    "plays": {
     "How Far I'll Go from Moana": 29,
     "KPOP Demon Hunters": 60,
-    "Feliz Navidad": 33,
+    "Feliz Navidad": 34,
     "All I Want for Christmas Is You": 43,
-    "PSA_Santa": 317,
+    "PSA_Santa": 318,
     "Little Drummer Boy": 22,
     "Santa Shark": 32,
     "Best of Frozen v2": 17,
@@ -82,7 +84,7 @@
     "Magic": 23,
     "Dont stop the santa man": 29,
     "What Christmas Means to Me": 20,
-    "Merry Christmas": 23,
+    "Merry Christmas": 24,
     "December": 21,
     "Candy Cane Lane": 28,
     "Step Into Christmas": 23,
@@ -90,7 +92,7 @@
     "Kid On Christmas (Innovative Version)": 28,
     "The Christmas Song": 24,
     "It's Beginning To Look a Lot Like Christmas": 25,
-    "Light Of Christmas": 21,
+    "Light Of Christmas": 22,
     "Noel (He Is Born)": 17,
     "You Make It Feel Like Christmas": 21,
     "Christmas Can can": 19,
@@ -118,7 +120,7 @@
     "frozen_heart": 22,
     "into_the_unknown": 19
    },
-   "totalRequests": 370,
+   "totalRequests": 373,
    "nights": {
     "2026-11-28": {
      "requests": {
@@ -1549,18 +1551,24 @@
       "You're Welcome": 1,
       "Rudolph The Red-Nosed Reindeer": 1,
       "KPOP Demon Hunters": 1,
-      "Fireflies": 1
+      "Fireflies": 1,
+      "Feliz Navidad": 1,
+      "Merry Christmas": 1,
+      "Light Of Christmas": 1
      },
      "plays": {
       "frozen_heart": 1,
-      "PSA_Santa": 2,
+      "PSA_Santa": 3,
       "The Polar Express": 1,
       "You're Welcome": 1,
       "Rudolph The Red-Nosed Reindeer": 1,
       "KPOP Demon Hunters": 1,
-      "Fireflies": 1
+      "Fireflies": 1,
+      "Feliz Navidad": 1,
+      "Merry Christmas": 1,
+      "Light Of Christmas": 1
      },
-     "totalRequests": 5
+     "totalRequests": 8
     }
    }
   }
