@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T22:46:22Z",
+ "updated": "2026-12-22T22:56:36Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -64,7 +64,7 @@
     "KPOP Demon Hunters": 60,
     "Feliz Navidad": 34,
     "All I Want for Christmas Is You": 44,
-    "PSA_Santa": 320,
+    "PSA_Santa": 321,
     "Little Drummer Boy": 22,
     "Santa Shark": 32,
     "Best of Frozen v2": 17,
@@ -72,8 +72,8 @@
     "You're Welcome": 34,
     "The Polar Express": 53,
     "Hot Chocolate": 50,
-    "Encanto Compilation": 32,
-    "Dance Mode": 61,
+    "Encanto Compilation": 33,
+    "Dance Mode": 62,
     "Pirates": 31,
     "Rudolph The Red-Nosed Reindeer": 35,
     "Sleigh Ride": 22,
@@ -113,12 +113,12 @@
     "Best of Star Wars Medley": 19,
     "Cold Heart (PNAU Remix)": 16,
     "do_you_want_to_build_a_snowman": 30,
-    "some_things_never_change": 23,
+    "some_things_never_change": 24,
     "when_i_am_older": 4,
     "in_summer": 22,
-    "show_yourself": 18,
+    "show_yourself": 19,
     "frozen_heart": 22,
-    "into_the_unknown": 19
+    "into_the_unknown": 20
    },
    "totalRequests": 377,
    "nights": {
@@ -1562,7 +1562,7 @@
      },
      "plays": {
       "frozen_heart": 1,
-      "PSA_Santa": 5,
+      "PSA_Santa": 6,
       "The Polar Express": 1,
       "You're Welcome": 1,
       "Rudolph The Red-Nosed Reindeer": 1,
@@ -1577,7 +1577,12 @@
       "All I Want for Christmas Is You": 1,
       "do_you_want_to_build_a_snowman": 1,
       "in_summer": 1,
-      "let_it_go": 1
+      "let_it_go": 1,
+      "some_things_never_change": 1,
+      "into_the_unknown": 1,
+      "show_yourself": 1,
+      "Dance Mode": 1,
+      "Encanto Compilation": 1
      },
      "totalRequests": 12
     }
