@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T22:05:23Z",
+ "updated": "2026-12-22T22:15:38Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -27,7 +27,7 @@
     "John William Mashup": 4,
     "Pirates": 7,
     "Believer": 12,
-    "KPOP Demon Hunters": 25,
+    "KPOP Demon Hunters": 26,
     "Uptown Funk": 8,
     "How Far I'll Go from Moana": 6,
     "when_i_am_older": 4,
@@ -39,10 +39,10 @@
     "Don't Start Now": 3,
     "in_summer": 2,
     "show_yourself": 1,
-    "Rudolph The Red-Nosed Reindeer": 14,
+    "Rudolph The Red-Nosed Reindeer": 15,
     "Cold Heart (PNAU Remix)": 3,
     "Best of Wicked Part 1 Medley - Final": 4,
-    "Fireflies": 4,
+    "Fireflies": 5,
     "Kid On Christmas (Innovative Version)": 4,
     "Step Into Christmas": 2,
     "Sleigh Ride": 3,
@@ -59,10 +59,10 @@
    },
    "plays": {
     "How Far I'll Go from Moana": 29,
-    "KPOP Demon Hunters": 59,
+    "KPOP Demon Hunters": 60,
     "Feliz Navidad": 33,
     "All I Want for Christmas Is You": 43,
-    "PSA_Santa": 316,
+    "PSA_Santa": 317,
     "Little Drummer Boy": 22,
     "Santa Shark": 32,
     "Best of Frozen v2": 17,
@@ -73,7 +73,7 @@
     "Encanto Compilation": 32,
     "Dance Mode": 61,
     "Pirates": 30,
-    "Rudolph The Red-Nosed Reindeer": 34,
+    "Rudolph The Red-Nosed Reindeer": 35,
     "Sleigh Ride": 22,
     "Shake The Snow Globe": 21,
     "Taylor Swift Compilation": 22,
@@ -106,7 +106,7 @@
     "Christmas Eve Sarajevo": 22,
     "Best of Michael Jackson": 22,
     "Gangnam Style": 19,
-    "Fireflies": 17,
+    "Fireflies": 18,
     "let_it_go": 26,
     "Best of Star Wars Medley": 18,
     "Cold Heart (PNAU Remix)": 16,
@@ -118,7 +118,7 @@
     "frozen_heart": 22,
     "into_the_unknown": 19
    },
-   "totalRequests": 367,
+   "totalRequests": 370,
    "nights": {
     "2026-11-28": {
      "requests": {
@@ -1546,15 +1546,21 @@
     "2026-12-22": {
      "requests": {
       "The Polar Express": 1,
-      "You're Welcome": 1
+      "You're Welcome": 1,
+      "Rudolph The Red-Nosed Reindeer": 1,
+      "KPOP Demon Hunters": 1,
+      "Fireflies": 1
      },
      "plays": {
       "frozen_heart": 1,
-      "PSA_Santa": 1,
+      "PSA_Santa": 2,
       "The Polar Express": 1,
-      "You're Welcome": 1
+      "You're Welcome": 1,
+      "Rudolph The Red-Nosed Reindeer": 1,
+      "KPOP Demon Hunters": 1,
+      "Fireflies": 1
      },
-     "totalRequests": 2
+     "totalRequests": 5
     }
    }
   }
