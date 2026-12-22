@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-22T22:36:08Z",
+ "updated": "2026-12-22T22:46:22Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
     "Feliz Navidad": 18,
-    "All I Want for Christmas Is You": 25,
+    "All I Want for Christmas Is You": 26,
     "Taylor Swift Compilation": 7,
     "Dance Mode": 32,
     "disney mashup": 10,
@@ -25,7 +25,7 @@
     "some_things_never_change": 5,
     "Gangnam Style": 7,
     "John William Mashup": 4,
-    "Pirates": 7,
+    "Pirates": 8,
     "Believer": 12,
     "KPOP Demon Hunters": 26,
     "Uptown Funk": 8,
@@ -63,8 +63,8 @@
     "How Far I'll Go from Moana": 29,
     "KPOP Demon Hunters": 60,
     "Feliz Navidad": 34,
-    "All I Want for Christmas Is You": 43,
-    "PSA_Santa": 319,
+    "All I Want for Christmas Is You": 44,
+    "PSA_Santa": 320,
     "Little Drummer Boy": 22,
     "Santa Shark": 32,
     "Best of Frozen v2": 17,
@@ -74,7 +74,7 @@
     "Hot Chocolate": 50,
     "Encanto Compilation": 32,
     "Dance Mode": 61,
-    "Pirates": 30,
+    "Pirates": 31,
     "Rudolph The Red-Nosed Reindeer": 35,
     "Sleigh Ride": 22,
     "Shake The Snow Globe": 21,
@@ -109,18 +109,18 @@
     "Best of Michael Jackson": 22,
     "Gangnam Style": 19,
     "Fireflies": 18,
-    "let_it_go": 26,
+    "let_it_go": 27,
     "Best of Star Wars Medley": 19,
     "Cold Heart (PNAU Remix)": 16,
-    "do_you_want_to_build_a_snowman": 29,
+    "do_you_want_to_build_a_snowman": 30,
     "some_things_never_change": 23,
     "when_i_am_older": 4,
-    "in_summer": 21,
+    "in_summer": 22,
     "show_yourself": 18,
     "frozen_heart": 22,
     "into_the_unknown": 19
    },
-   "totalRequests": 375,
+   "totalRequests": 377,
    "nights": {
     "2026-11-28": {
      "requests": {
@@ -1556,11 +1556,13 @@
       "Merry Christmas": 1,
       "Light Of Christmas": 1,
       "The Christmas Song": 1,
-      "Best of Star Wars Medley": 1
+      "Best of Star Wars Medley": 1,
+      "Pirates": 1,
+      "All I Want for Christmas Is You": 1
      },
      "plays": {
       "frozen_heart": 1,
-      "PSA_Santa": 4,
+      "PSA_Santa": 5,
       "The Polar Express": 1,
       "You're Welcome": 1,
       "Rudolph The Red-Nosed Reindeer": 1,
@@ -1570,9 +1572,14 @@
       "Merry Christmas": 1,
       "Light Of Christmas": 1,
       "The Christmas Song": 1,
-      "Best of Star Wars Medley": 1
+      "Best of Star Wars Medley": 1,
+      "Pirates": 1,
+      "All I Want for Christmas Is You": 1,
+      "do_you_want_to_build_a_snowman": 1,
+      "in_summer": 1,
+      "let_it_go": 1
      },
-     "totalRequests": 10
+     "totalRequests": 12
     }
    }
   }
