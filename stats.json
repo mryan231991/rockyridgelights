@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T00:28:44Z",
+ "updated": "2026-12-23T00:38:58Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -12,10 +12,10 @@
     "You're Welcome": 9,
     "Best of Frozen v2": 3,
     "9 to 5": 13,
-    "Santa Shark": 12,
+    "Santa Shark": 13,
     "Little Drummer Boy": 4,
-    "Best of Michael Jackson": 9,
-    "The Polar Express": 10,
+    "Best of Michael Jackson": 10,
+    "The Polar Express": 11,
     "let_it_go": 9,
     "Hot Chocolate": 7,
     "Dont stop the santa man": 5,
@@ -39,7 +39,7 @@
     "Don't Start Now": 3,
     "in_summer": 2,
     "show_yourself": 1,
-    "Rudolph The Red-Nosed Reindeer": 16,
+    "Rudolph The Red-Nosed Reindeer": 17,
     "Cold Heart (PNAU Remix)": 3,
     "Best of Wicked Part 1 Medley - Final": 5,
     "Fireflies": 5,
@@ -64,18 +64,18 @@
     "KPOP Demon Hunters": 62,
     "Feliz Navidad": 35,
     "All I Want for Christmas Is You": 45,
-    "PSA_Santa": 327,
+    "PSA_Santa": 328,
     "Little Drummer Boy": 22,
-    "Santa Shark": 32,
+    "Santa Shark": 33,
     "Best of Frozen v2": 17,
     "disney mashup": 31,
     "You're Welcome": 34,
-    "The Polar Express": 54,
+    "The Polar Express": 55,
     "Hot Chocolate": 50,
     "Encanto Compilation": 34,
     "Dance Mode": 63,
     "Pirates": 32,
-    "Rudolph The Red-Nosed Reindeer": 37,
+    "Rudolph The Red-Nosed Reindeer": 38,
     "Sleigh Ride": 22,
     "Shake The Snow Globe": 21,
     "Taylor Swift Compilation": 24,
@@ -106,7 +106,7 @@
     "Lets Groove": 15,
     "Believer": 21,
     "Christmas Eve Sarajevo": 22,
-    "Best of Michael Jackson": 22,
+    "Best of Michael Jackson": 23,
     "Gangnam Style": 19,
     "Fireflies": 18,
     "let_it_go": 28,
@@ -120,7 +120,7 @@
     "frozen_heart": 22,
     "into_the_unknown": 20
    },
-   "totalRequests": 393,
+   "totalRequests": 397,
    "nights": {
     "2026-11-28": {
      "requests": {
@@ -1547,9 +1547,9 @@
     },
     "2026-12-22": {
      "requests": {
-      "The Polar Express": 1,
+      "The Polar Express": 2,
       "You're Welcome": 1,
-      "Rudolph The Red-Nosed Reindeer": 2,
+      "Rudolph The Red-Nosed Reindeer": 3,
       "KPOP Demon Hunters": 3,
       "Fireflies": 1,
       "Feliz Navidad": 2,
@@ -1566,14 +1566,16 @@
       "Best of Wicked Part 1 Medley - Final": 1,
       "Encanto Compilation": 1,
       "Dance Mode": 1,
-      "Kid On Christmas (Innovative Version)": 1
+      "Kid On Christmas (Innovative Version)": 1,
+      "Santa Shark": 1,
+      "Best of Michael Jackson": 1
      },
      "plays": {
       "frozen_heart": 1,
-      "PSA_Santa": 12,
-      "The Polar Express": 2,
+      "PSA_Santa": 13,
+      "The Polar Express": 3,
       "You're Welcome": 1,
-      "Rudolph The Red-Nosed Reindeer": 3,
+      "Rudolph The Red-Nosed Reindeer": 4,
       "KPOP Demon Hunters": 3,
       "Fireflies": 1,
       "Feliz Navidad": 2,
@@ -1597,9 +1599,11 @@
       "Candy Cane Lane": 1,
       "Believer": 1,
       "Best of Wicked Part 1 Medley - Final": 1,
-      "Kid On Christmas (Innovative Version)": 1
+      "Kid On Christmas (Innovative Version)": 1,
+      "Santa Shark": 1,
+      "Best of Michael Jackson": 1
      },
-     "totalRequests": 28
+     "totalRequests": 32
     }
    }
   }
