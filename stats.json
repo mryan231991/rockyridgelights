@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T00:38:58Z",
+ "updated": "2026-12-23T00:49:11Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -8,7 +8,7 @@
     "Taylor Swift Compilation": 9,
     "Dance Mode": 33,
     "disney mashup": 10,
-    "The Greatest Show": 14,
+    "The Greatest Show": 15,
     "You're Welcome": 9,
     "Best of Frozen v2": 3,
     "9 to 5": 13,
@@ -64,7 +64,7 @@
     "KPOP Demon Hunters": 62,
     "Feliz Navidad": 35,
     "All I Want for Christmas Is You": 45,
-    "PSA_Santa": 328,
+    "PSA_Santa": 329,
     "Little Drummer Boy": 22,
     "Santa Shark": 33,
     "Best of Frozen v2": 17,
@@ -79,7 +79,7 @@
     "Sleigh Ride": 22,
     "Shake The Snow Globe": 21,
     "Taylor Swift Compilation": 24,
-    "The Greatest Show": 29,
+    "The Greatest Show": 30,
     "9 to 5": 24,
     "Magic": 23,
     "Dont stop the santa man": 30,
@@ -120,7 +120,7 @@
     "frozen_heart": 22,
     "into_the_unknown": 20
    },
-   "totalRequests": 397,
+   "totalRequests": 398,
    "nights": {
     "2026-11-28": {
      "requests": {
@@ -1568,11 +1568,12 @@
       "Dance Mode": 1,
       "Kid On Christmas (Innovative Version)": 1,
       "Santa Shark": 1,
-      "Best of Michael Jackson": 1
+      "Best of Michael Jackson": 1,
+      "The Greatest Show": 1
      },
      "plays": {
       "frozen_heart": 1,
-      "PSA_Santa": 13,
+      "PSA_Santa": 14,
       "The Polar Express": 3,
       "You're Welcome": 1,
       "Rudolph The Red-Nosed Reindeer": 4,
@@ -1601,9 +1602,10 @@
       "Best of Wicked Part 1 Medley - Final": 1,
       "Kid On Christmas (Innovative Version)": 1,
       "Santa Shark": 1,
-      "Best of Michael Jackson": 1
+      "Best of Michael Jackson": 1,
+      "The Greatest Show": 1
      },
-     "totalRequests": 32
+     "totalRequests": 33
     }
    }
   }
