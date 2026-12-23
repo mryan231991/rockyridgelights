@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-23T00:18:29Z",
+ "updated": "2026-12-23T00:28:44Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
     "Feliz Navidad": 19,
     "All I Want for Christmas Is You": 26,
-    "Taylor Swift Compilation": 8,
+    "Taylor Swift Compilation": 9,
     "Dance Mode": 33,
     "disney mashup": 10,
     "The Greatest Show": 14,
@@ -43,7 +43,7 @@
     "Cold Heart (PNAU Remix)": 3,
     "Best of Wicked Part 1 Medley - Final": 5,
     "Fireflies": 5,
-    "Kid On Christmas (Innovative Version)": 4,
+    "Kid On Christmas (Innovative Version)": 5,
     "Step Into Christmas": 2,
     "Sleigh Ride": 3,
     "Encanto Compilation": 4,
@@ -64,7 +64,7 @@
     "KPOP Demon Hunters": 62,
     "Feliz Navidad": 35,
     "All I Want for Christmas Is You": 45,
-    "PSA_Santa": 326,
+    "PSA_Santa": 327,
     "Little Drummer Boy": 22,
     "Santa Shark": 32,
     "Best of Frozen v2": 17,
@@ -78,7 +78,7 @@
     "Rudolph The Red-Nosed Reindeer": 37,
     "Sleigh Ride": 22,
     "Shake The Snow Globe": 21,
-    "Taylor Swift Compilation": 23,
+    "Taylor Swift Compilation": 24,
     "The Greatest Show": 29,
     "9 to 5": 24,
     "Magic": 23,
@@ -89,7 +89,7 @@
     "Candy Cane Lane": 29,
     "Step Into Christmas": 24,
     "Sounding Joy": 18,
-    "Kid On Christmas (Innovative Version)": 28,
+    "Kid On Christmas (Innovative Version)": 29,
     "The Christmas Song": 25,
     "It's Beginning To Look a Lot Like Christmas": 25,
     "Light Of Christmas": 22,
@@ -120,7 +120,7 @@
     "frozen_heart": 22,
     "into_the_unknown": 20
    },
-   "totalRequests": 391,
+   "totalRequests": 393,
    "nights": {
     "2026-11-28": {
      "requests": {
@@ -1559,17 +1559,18 @@
       "Best of Star Wars Medley": 2,
       "Pirates": 2,
       "All I Want for Christmas Is You": 1,
-      "Taylor Swift Compilation": 1,
+      "Taylor Swift Compilation": 2,
       "Candy Cane Lane": 1,
       "let_it_go": 1,
       "Believer": 1,
       "Best of Wicked Part 1 Medley - Final": 1,
       "Encanto Compilation": 1,
-      "Dance Mode": 1
+      "Dance Mode": 1,
+      "Kid On Christmas (Innovative Version)": 1
      },
      "plays": {
       "frozen_heart": 1,
-      "PSA_Santa": 11,
+      "PSA_Santa": 12,
       "The Polar Express": 2,
       "You're Welcome": 1,
       "Rudolph The Red-Nosed Reindeer": 3,
@@ -1592,12 +1593,13 @@
       "Encanto Compilation": 2,
       "Dont stop the santa man": 1,
       "Step Into Christmas": 1,
-      "Taylor Swift Compilation": 1,
+      "Taylor Swift Compilation": 2,
       "Candy Cane Lane": 1,
       "Believer": 1,
-      "Best of Wicked Part 1 Medley - Final": 1
+      "Best of Wicked Part 1 Medley - Final": 1,
+      "Kid On Christmas (Innovative Version)": 1
      },
-     "totalRequests": 26
+     "totalRequests": 28
     }
    }
   }
