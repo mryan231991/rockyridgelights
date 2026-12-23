@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T23:58:00Z",
+ "updated": "2026-12-23T00:08:15Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -25,7 +25,7 @@
     "some_things_never_change": 5,
     "Gangnam Style": 7,
     "John William Mashup": 4,
-    "Pirates": 8,
+    "Pirates": 9,
     "Believer": 13,
     "KPOP Demon Hunters": 28,
     "Uptown Funk": 8,
@@ -46,7 +46,7 @@
     "Kid On Christmas (Innovative Version)": 4,
     "Step Into Christmas": 2,
     "Sleigh Ride": 3,
-    "Encanto Compilation": 3,
+    "Encanto Compilation": 4,
     "Queen Mashup": 3,
     "Lets Groove": 1,
     "It's Beginning To Look a Lot Like Christmas": 4,
@@ -64,7 +64,7 @@
     "KPOP Demon Hunters": 62,
     "Feliz Navidad": 34,
     "All I Want for Christmas Is You": 45,
-    "PSA_Santa": 325,
+    "PSA_Santa": 326,
     "Little Drummer Boy": 22,
     "Santa Shark": 32,
     "Best of Frozen v2": 17,
@@ -72,9 +72,9 @@
     "You're Welcome": 34,
     "The Polar Express": 54,
     "Hot Chocolate": 50,
-    "Encanto Compilation": 33,
+    "Encanto Compilation": 34,
     "Dance Mode": 62,
-    "Pirates": 31,
+    "Pirates": 32,
     "Rudolph The Red-Nosed Reindeer": 37,
     "Sleigh Ride": 22,
     "Shake The Snow Globe": 21,
@@ -120,7 +120,7 @@
     "frozen_heart": 22,
     "into_the_unknown": 20
    },
-   "totalRequests": 386,
+   "totalRequests": 388,
    "nights": {
     "2026-11-28": {
      "requests": {
@@ -1557,17 +1557,18 @@
       "Light Of Christmas": 1,
       "The Christmas Song": 1,
       "Best of Star Wars Medley": 2,
-      "Pirates": 1,
+      "Pirates": 2,
       "All I Want for Christmas Is You": 1,
       "Taylor Swift Compilation": 1,
       "Candy Cane Lane": 1,
       "let_it_go": 1,
       "Believer": 1,
-      "Best of Wicked Part 1 Medley - Final": 1
+      "Best of Wicked Part 1 Medley - Final": 1,
+      "Encanto Compilation": 1
      },
      "plays": {
       "frozen_heart": 1,
-      "PSA_Santa": 10,
+      "PSA_Santa": 11,
       "The Polar Express": 2,
       "You're Welcome": 1,
       "Rudolph The Red-Nosed Reindeer": 3,
@@ -1578,7 +1579,7 @@
       "Light Of Christmas": 1,
       "The Christmas Song": 1,
       "Best of Star Wars Medley": 2,
-      "Pirates": 1,
+      "Pirates": 2,
       "All I Want for Christmas Is You": 2,
       "do_you_want_to_build_a_snowman": 1,
       "in_summer": 1,
@@ -1587,7 +1588,7 @@
       "into_the_unknown": 1,
       "show_yourself": 1,
       "Dance Mode": 1,
-      "Encanto Compilation": 1,
+      "Encanto Compilation": 2,
       "Dont stop the santa man": 1,
       "Step Into Christmas": 1,
       "Taylor Swift Compilation": 1,
@@ -1595,7 +1596,7 @@
       "Believer": 1,
       "Best of Wicked Part 1 Medley - Final": 1
      },
-     "totalRequests": 21
+     "totalRequests": 23
     }
    }
   }
