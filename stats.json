@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T01:09:41Z",
+ "updated": "2026-12-23T01:19:56Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -20,11 +20,11 @@
     "Hot Chocolate": 7,
     "Dont stop the santa man": 5,
     "Best of Star Wars Medley": 7,
-    "Danger Zone": 9,
+    "Danger Zone": 10,
     "do_you_want_to_build_a_snowman": 10,
     "some_things_never_change": 5,
     "Gangnam Style": 7,
-    "John William Mashup": 4,
+    "John William Mashup": 5,
     "Pirates": 9,
     "Believer": 13,
     "KPOP Demon Hunters": 28,
@@ -64,7 +64,7 @@
     "KPOP Demon Hunters": 62,
     "Feliz Navidad": 35,
     "All I Want for Christmas Is You": 45,
-    "PSA_Santa": 330,
+    "PSA_Santa": 331,
     "Little Drummer Boy": 22,
     "Santa Shark": 33,
     "Best of Frozen v2": 17,
@@ -99,10 +99,10 @@
     "Uptown Funk": 22,
     "Don't Start Now": 17,
     "Shut Up and Dance": 15,
-    "John William Mashup": 12,
+    "John William Mashup": 13,
     "Best of Wicked Part 1 Medley - Final": 18,
     "Queen Mashup": 17,
-    "Danger Zone": 21,
+    "Danger Zone": 22,
     "Lets Groove": 15,
     "Believer": 21,
     "Christmas Eve Sarajevo": 22,
@@ -120,7 +120,7 @@
     "frozen_heart": 22,
     "into_the_unknown": 20
    },
-   "totalRequests": 403,
+   "totalRequests": 405,
    "nights": {
     "2026-11-28": {
      "requests": {
@@ -1572,11 +1572,13 @@
       "The Greatest Show": 1,
       "Step Into Christmas": 1,
       "Magic": 1,
-      "9 to 5": 1
+      "9 to 5": 1,
+      "Danger Zone": 1,
+      "John William Mashup": 1
      },
      "plays": {
       "frozen_heart": 1,
-      "PSA_Santa": 15,
+      "PSA_Santa": 16,
       "The Polar Express": 3,
       "You're Welcome": 1,
       "Rudolph The Red-Nosed Reindeer": 4,
@@ -1608,9 +1610,11 @@
       "Best of Michael Jackson": 1,
       "The Greatest Show": 1,
       "Magic": 1,
-      "Queen Mashup": 1
+      "Queen Mashup": 1,
+      "Danger Zone": 1,
+      "John William Mashup": 1
      },
-     "totalRequests": 38
+     "totalRequests": 40
     }
    }
   }
