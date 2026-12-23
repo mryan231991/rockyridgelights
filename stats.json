@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-23T00:08:15Z",
+ "updated": "2026-12-23T00:18:29Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
-    "Feliz Navidad": 18,
+    "Feliz Navidad": 19,
     "All I Want for Christmas Is You": 26,
     "Taylor Swift Compilation": 8,
-    "Dance Mode": 32,
+    "Dance Mode": 33,
     "disney mashup": 10,
     "The Greatest Show": 14,
     "You're Welcome": 9,
@@ -56,13 +56,13 @@
     "What Christmas Means to Me": 2,
     "Christmas Can can": 1,
     "into_the_unknown": 2,
-    "Merry Christmas": 1,
+    "Merry Christmas": 2,
     "Light Of Christmas": 1
    },
    "plays": {
     "How Far I'll Go from Moana": 29,
     "KPOP Demon Hunters": 62,
-    "Feliz Navidad": 34,
+    "Feliz Navidad": 35,
     "All I Want for Christmas Is You": 45,
     "PSA_Santa": 326,
     "Little Drummer Boy": 22,
@@ -73,7 +73,7 @@
     "The Polar Express": 54,
     "Hot Chocolate": 50,
     "Encanto Compilation": 34,
-    "Dance Mode": 62,
+    "Dance Mode": 63,
     "Pirates": 32,
     "Rudolph The Red-Nosed Reindeer": 37,
     "Sleigh Ride": 22,
@@ -84,7 +84,7 @@
     "Magic": 23,
     "Dont stop the santa man": 30,
     "What Christmas Means to Me": 20,
-    "Merry Christmas": 24,
+    "Merry Christmas": 25,
     "December": 21,
     "Candy Cane Lane": 29,
     "Step Into Christmas": 24,
@@ -120,7 +120,7 @@
     "frozen_heart": 22,
     "into_the_unknown": 20
    },
-   "totalRequests": 388,
+   "totalRequests": 391,
    "nights": {
     "2026-11-28": {
      "requests": {
@@ -1552,8 +1552,8 @@
       "Rudolph The Red-Nosed Reindeer": 2,
       "KPOP Demon Hunters": 3,
       "Fireflies": 1,
-      "Feliz Navidad": 1,
-      "Merry Christmas": 1,
+      "Feliz Navidad": 2,
+      "Merry Christmas": 2,
       "Light Of Christmas": 1,
       "The Christmas Song": 1,
       "Best of Star Wars Medley": 2,
@@ -1564,7 +1564,8 @@
       "let_it_go": 1,
       "Believer": 1,
       "Best of Wicked Part 1 Medley - Final": 1,
-      "Encanto Compilation": 1
+      "Encanto Compilation": 1,
+      "Dance Mode": 1
      },
      "plays": {
       "frozen_heart": 1,
@@ -1574,8 +1575,8 @@
       "Rudolph The Red-Nosed Reindeer": 3,
       "KPOP Demon Hunters": 3,
       "Fireflies": 1,
-      "Feliz Navidad": 1,
-      "Merry Christmas": 1,
+      "Feliz Navidad": 2,
+      "Merry Christmas": 2,
       "Light Of Christmas": 1,
       "The Christmas Song": 1,
       "Best of Star Wars Medley": 2,
@@ -1587,7 +1588,7 @@
       "some_things_never_change": 1,
       "into_the_unknown": 1,
       "show_yourself": 1,
-      "Dance Mode": 1,
+      "Dance Mode": 2,
       "Encanto Compilation": 2,
       "Dont stop the santa man": 1,
       "Step Into Christmas": 1,
@@ -1596,7 +1597,7 @@
       "Believer": 1,
       "Best of Wicked Part 1 Medley - Final": 1
      },
-     "totalRequests": 23
+     "totalRequests": 26
     }
    }
   }
