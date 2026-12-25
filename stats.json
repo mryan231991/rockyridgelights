@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T23:38:15Z",
+ "updated": "2026-12-25T23:48:29Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -62,8 +62,8 @@
    "plays": {
     "How Far I'll Go from Moana": 30,
     "KPOP Demon Hunters": 64,
-    "Feliz Navidad": 36,
-    "All I Want for Christmas Is You": 45,
+    "Feliz Navidad": 37,
+    "All I Want for Christmas Is You": 46,
     "PSA_Santa": 342,
     "Little Drummer Boy": 23,
     "Santa Shark": 34,
@@ -87,7 +87,7 @@
     "Merry Christmas": 25,
     "December": 21,
     "Candy Cane Lane": 29,
-    "Step Into Christmas": 25,
+    "Step Into Christmas": 26,
     "Sounding Joy": 18,
     "Kid On Christmas (Innovative Version)": 30,
     "The Christmas Song": 27,
@@ -1652,7 +1652,7 @@
       "The Polar Express": 2,
       "You're Welcome": 1,
       "disney mashup": 1,
-      "Feliz Navidad": 1,
+      "Feliz Navidad": 2,
       "Dont stop the santa man": 1,
       "You Make It Feel Like Christmas": 1,
       "Kid On Christmas (Innovative Version)": 1,
@@ -1662,7 +1662,9 @@
       "Christmas Can can": 1,
       "Little Drummer Boy": 1,
       "Santa Claus Is Comin' to Town": 1,
-      "The Christmas Song": 1
+      "The Christmas Song": 1,
+      "All I Want for Christmas Is You": 1,
+      "Step Into Christmas": 1
      },
      "totalRequests": 9
     }
