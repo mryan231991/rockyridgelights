@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T23:07:33Z",
+ "updated": "2026-12-25T23:17:47Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -21,7 +21,7 @@
     "Dont stop the santa man": 6,
     "Best of Star Wars Medley": 7,
     "Danger Zone": 10,
-    "do_you_want_to_build_a_snowman": 11,
+    "do_you_want_to_build_a_snowman": 12,
     "some_things_never_change": 6,
     "Gangnam Style": 7,
     "John William Mashup": 5,
@@ -70,7 +70,7 @@
     "Best of Frozen v2": 17,
     "disney mashup": 32,
     "You're Welcome": 35,
-    "The Polar Express": 56,
+    "The Polar Express": 57,
     "Hot Chocolate": 51,
     "Encanto Compilation": 36,
     "Dance Mode": 65,
@@ -91,8 +91,8 @@
     "Sounding Joy": 18,
     "Kid On Christmas (Innovative Version)": 30,
     "The Christmas Song": 26,
-    "It's Beginning To Look a Lot Like Christmas": 25,
-    "Light Of Christmas": 22,
+    "It's Beginning To Look a Lot Like Christmas": 26,
+    "Light Of Christmas": 23,
     "Noel (He Is Born)": 17,
     "You Make It Feel Like Christmas": 22,
     "Christmas Can can": 19,
@@ -112,7 +112,7 @@
     "let_it_go": 29,
     "Best of Star Wars Medley": 20,
     "Cold Heart (PNAU Remix)": 17,
-    "do_you_want_to_build_a_snowman": 31,
+    "do_you_want_to_build_a_snowman": 32,
     "some_things_never_change": 26,
     "when_i_am_older": 5,
     "in_summer": 23,
@@ -120,7 +120,7 @@
     "frozen_heart": 23,
     "into_the_unknown": 21
    },
-   "totalRequests": 417,
+   "totalRequests": 418,
    "nights": {
     "2026-11-28": {
      "requests": {
@@ -1628,7 +1628,7 @@
       "Feliz Navidad": 1,
       "Dont stop the santa man": 1,
       "some_things_never_change": 1,
-      "do_you_want_to_build_a_snowman": 1,
+      "do_you_want_to_build_a_snowman": 2,
       "Kid On Christmas (Innovative Version)": 1,
       "when_i_am_older": 1
      },
@@ -1636,7 +1636,7 @@
       "frozen_heart": 1,
       "PSA_Santa": 6,
       "The Greatest Show": 1,
-      "do_you_want_to_build_a_snowman": 1,
+      "do_you_want_to_build_a_snowman": 2,
       "in_summer": 1,
       "let_it_go": 1,
       "some_things_never_change": 2,
@@ -1648,16 +1648,18 @@
       "How Far I'll Go from Moana": 1,
       "KPOP Demon Hunters": 1,
       "Santa Shark": 1,
-      "The Polar Express": 1,
+      "The Polar Express": 2,
       "You're Welcome": 1,
       "disney mashup": 1,
       "Feliz Navidad": 1,
       "Dont stop the santa man": 1,
       "You Make It Feel Like Christmas": 1,
       "Kid On Christmas (Innovative Version)": 1,
-      "when_i_am_older": 1
+      "when_i_am_older": 1,
+      "Light Of Christmas": 1,
+      "It's Beginning To Look a Lot Like Christmas": 1
      },
-     "totalRequests": 8
+     "totalRequests": 9
     }
    }
   }
