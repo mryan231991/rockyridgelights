@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-25T22:47:04Z",
+ "updated": "2026-12-25T22:57:18Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
-    "Feliz Navidad": 19,
+    "Feliz Navidad": 20,
     "All I Want for Christmas Is You": 26,
     "Taylor Swift Compilation": 10,
-    "Dance Mode": 34,
+    "Dance Mode": 35,
     "disney mashup": 10,
     "The Greatest Show": 16,
     "You're Welcome": 9,
@@ -18,7 +18,7 @@
     "The Polar Express": 11,
     "let_it_go": 9,
     "Hot Chocolate": 7,
-    "Dont stop the santa man": 5,
+    "Dont stop the santa man": 6,
     "Best of Star Wars Medley": 7,
     "Danger Zone": 10,
     "do_you_want_to_build_a_snowman": 10,
@@ -62,7 +62,7 @@
    "plays": {
     "How Far I'll Go from Moana": 30,
     "KPOP Demon Hunters": 64,
-    "Feliz Navidad": 35,
+    "Feliz Navidad": 36,
     "All I Want for Christmas Is You": 45,
     "PSA_Santa": 338,
     "Little Drummer Boy": 22,
@@ -73,7 +73,7 @@
     "The Polar Express": 56,
     "Hot Chocolate": 51,
     "Encanto Compilation": 36,
-    "Dance Mode": 64,
+    "Dance Mode": 65,
     "Pirates": 32,
     "Rudolph The Red-Nosed Reindeer": 38,
     "Sleigh Ride": 22,
@@ -82,7 +82,7 @@
     "The Greatest Show": 31,
     "9 to 5": 25,
     "Magic": 24,
-    "Dont stop the santa man": 30,
+    "Dont stop the santa man": 31,
     "What Christmas Means to Me": 20,
     "Merry Christmas": 25,
     "December": 21,
@@ -120,7 +120,7 @@
     "frozen_heart": 23,
     "into_the_unknown": 21
    },
-   "totalRequests": 410,
+   "totalRequests": 413,
    "nights": {
     "2026-11-28": {
      "requests": {
@@ -1623,7 +1623,10 @@
     },
     "2026-12-25": {
      "requests": {
-      "The Greatest Show": 1
+      "The Greatest Show": 1,
+      "Dance Mode": 1,
+      "Feliz Navidad": 1,
+      "Dont stop the santa man": 1
      },
      "plays": {
       "frozen_heart": 1,
@@ -1635,7 +1638,7 @@
       "some_things_never_change": 1,
       "into_the_unknown": 1,
       "show_yourself": 1,
-      "Dance Mode": 1,
+      "Dance Mode": 2,
       "Encanto Compilation": 1,
       "Hot Chocolate": 1,
       "How Far I'll Go from Moana": 1,
@@ -1643,9 +1646,11 @@
       "Santa Shark": 1,
       "The Polar Express": 1,
       "You're Welcome": 1,
-      "disney mashup": 1
+      "disney mashup": 1,
+      "Feliz Navidad": 1,
+      "Dont stop the santa man": 1
      },
-     "totalRequests": 1
+     "totalRequests": 4
     }
    }
   }
