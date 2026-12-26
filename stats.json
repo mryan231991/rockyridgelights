@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T23:27:13Z",
+ "updated": "2026-12-26T23:37:28Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -72,7 +72,7 @@
     "disney mashup": 34,
     "You're Welcome": 36,
     "The Polar Express": 58,
-    "Hot Chocolate": 54,
+    "Hot Chocolate": 55,
     "Encanto Compilation": 39,
     "Dance Mode": 68,
     "Pirates": 34,
@@ -87,7 +87,7 @@
     "What Christmas Means to Me": 21,
     "Merry Christmas": 28,
     "December": 23,
-    "Candy Cane Lane": 31,
+    "Candy Cane Lane": 32,
     "Step Into Christmas": 27,
     "Sounding Joy": 21,
     "Kid On Christmas (Innovative Version)": 33,
@@ -95,7 +95,7 @@
     "It's Beginning To Look a Lot Like Christmas": 27,
     "Light Of Christmas": 24,
     "Noel (He Is Born)": 20,
-    "You Make It Feel Like Christmas": 23,
+    "You Make It Feel Like Christmas": 24,
     "Christmas Can can": 20,
     "Uptown Funk": 24,
     "Don't Start Now": 18,
@@ -1719,7 +1719,7 @@
       "show_yourself": 2,
       "Dance Mode": 2,
       "Encanto Compilation": 2,
-      "Hot Chocolate": 1,
+      "Hot Chocolate": 2,
       "How Far I'll Go from Moana": 1,
       "KPOP Demon Hunters": 1,
       "Santa Shark": 1,
@@ -1733,7 +1733,9 @@
       "Rudolph The Red-Nosed Reindeer": 1,
       "Shake The Snow Globe": 1,
       "Christmas Eve Sarajevo": 1,
-      "Sounding Joy": 1
+      "Sounding Joy": 1,
+      "You Make It Feel Like Christmas": 1,
+      "Candy Cane Lane": 1
      },
      "totalRequests": 0
     }
