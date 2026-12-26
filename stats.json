@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T23:16:57Z",
+ "updated": "2026-12-26T23:27:13Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -65,7 +65,7 @@
     "KPOP Demon Hunters": 67,
     "Feliz Navidad": 39,
     "All I Want for Christmas Is You": 46,
-    "PSA_Santa": 360,
+    "PSA_Santa": 361,
     "Little Drummer Boy": 23,
     "Santa Shark": 36,
     "Best of Frozen v2": 17,
@@ -76,9 +76,9 @@
     "Encanto Compilation": 39,
     "Dance Mode": 68,
     "Pirates": 34,
-    "Rudolph The Red-Nosed Reindeer": 39,
+    "Rudolph The Red-Nosed Reindeer": 40,
     "Sleigh Ride": 23,
-    "Shake The Snow Globe": 23,
+    "Shake The Snow Globe": 24,
     "Taylor Swift Compilation": 27,
     "The Greatest Show": 32,
     "9 to 5": 26,
@@ -89,7 +89,7 @@
     "December": 23,
     "Candy Cane Lane": 31,
     "Step Into Christmas": 27,
-    "Sounding Joy": 20,
+    "Sounding Joy": 21,
     "Kid On Christmas (Innovative Version)": 33,
     "The Christmas Song": 28,
     "It's Beginning To Look a Lot Like Christmas": 27,
@@ -106,7 +106,7 @@
     "Danger Zone": 22,
     "Lets Groove": 16,
     "Believer": 22,
-    "Christmas Eve Sarajevo": 23,
+    "Christmas Eve Sarajevo": 24,
     "Best of Michael Jackson": 23,
     "Gangnam Style": 20,
     "Fireflies": 18,
@@ -1713,7 +1713,7 @@
       "do_you_want_to_build_a_snowman": 2,
       "in_summer": 2,
       "let_it_go": 2,
-      "PSA_Santa": 4,
+      "PSA_Santa": 5,
       "some_things_never_change": 2,
       "into_the_unknown": 2,
       "show_yourself": 2,
@@ -1729,7 +1729,11 @@
       "Pirates": 1,
       "Kid On Christmas (Innovative Version)": 1,
       "Noel (He Is Born)": 1,
-      "Merry Christmas": 1
+      "Merry Christmas": 1,
+      "Rudolph The Red-Nosed Reindeer": 1,
+      "Shake The Snow Globe": 1,
+      "Christmas Eve Sarajevo": 1,
+      "Sounding Joy": 1
      },
      "totalRequests": 0
     }
