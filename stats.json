@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T00:19:11Z",
+ "updated": "2026-12-26T00:29:25Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -64,7 +64,7 @@
     "KPOP Demon Hunters": 64,
     "Feliz Navidad": 37,
     "All I Want for Christmas Is You": 46,
-    "PSA_Santa": 344,
+    "PSA_Santa": 345,
     "Little Drummer Boy": 23,
     "Santa Shark": 34,
     "Best of Frozen v2": 17,
@@ -76,7 +76,7 @@
     "Dance Mode": 65,
     "Pirates": 32,
     "Rudolph The Red-Nosed Reindeer": 38,
-    "Sleigh Ride": 22,
+    "Sleigh Ride": 23,
     "Shake The Snow Globe": 22,
     "Taylor Swift Compilation": 25,
     "The Greatest Show": 31,
@@ -85,7 +85,7 @@
     "Dont stop the santa man": 32,
     "What Christmas Means to Me": 21,
     "Merry Christmas": 26,
-    "December": 21,
+    "December": 22,
     "Candy Cane Lane": 29,
     "Step Into Christmas": 26,
     "Sounding Joy": 19,
@@ -93,7 +93,7 @@
     "The Christmas Song": 27,
     "It's Beginning To Look a Lot Like Christmas": 26,
     "Light Of Christmas": 23,
-    "Noel (He Is Born)": 17,
+    "Noel (He Is Born)": 18,
     "You Make It Feel Like Christmas": 22,
     "Christmas Can can": 20,
     "Uptown Funk": 23,
@@ -1635,7 +1635,7 @@
      },
      "plays": {
       "frozen_heart": 1,
-      "PSA_Santa": 10,
+      "PSA_Santa": 11,
       "The Greatest Show": 1,
       "do_you_want_to_build_a_snowman": 2,
       "in_summer": 1,
@@ -1670,7 +1670,10 @@
       "What Christmas Means to Me": 1,
       "Shake The Snow Globe": 1,
       "Merry Christmas": 1,
-      "Christmas Eve Sarajevo": 1
+      "Christmas Eve Sarajevo": 1,
+      "December": 1,
+      "Sleigh Ride": 1,
+      "Noel (He Is Born)": 1
      },
      "totalRequests": 9
     }
