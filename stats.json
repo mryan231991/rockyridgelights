@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T01:40:59Z",
+ "updated": "2026-12-26T01:51:14Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -36,7 +36,7 @@
     "Shut Up and Dance": 3,
     "Magic": 3,
     "Candy Cane Lane": 9,
-    "Don't Start Now": 3,
+    "Don't Start Now": 4,
     "in_summer": 2,
     "show_yourself": 1,
     "Rudolph The Red-Nosed Reindeer": 17,
@@ -65,7 +65,7 @@
     "KPOP Demon Hunters": 65,
     "Feliz Navidad": 38,
     "All I Want for Christmas Is You": 46,
-    "PSA_Santa": 351,
+    "PSA_Santa": 352,
     "Little Drummer Boy": 23,
     "Santa Shark": 34,
     "Best of Frozen v2": 17,
@@ -83,7 +83,7 @@
     "The Greatest Show": 32,
     "9 to 5": 26,
     "Magic": 25,
-    "Dont stop the santa man": 32,
+    "Dont stop the santa man": 33,
     "What Christmas Means to Me": 21,
     "Merry Christmas": 26,
     "December": 23,
@@ -95,10 +95,10 @@
     "It's Beginning To Look a Lot Like Christmas": 26,
     "Light Of Christmas": 23,
     "Noel (He Is Born)": 18,
-    "You Make It Feel Like Christmas": 22,
+    "You Make It Feel Like Christmas": 23,
     "Christmas Can can": 20,
     "Uptown Funk": 24,
-    "Don't Start Now": 17,
+    "Don't Start Now": 18,
     "Shut Up and Dance": 17,
     "John William Mashup": 13,
     "Best of Wicked Part 1 Medley - Final": 19,
@@ -122,7 +122,7 @@
     "into_the_unknown": 21,
     "Santa Claus Is Comin' to Town": 1
    },
-   "totalRequests": 435,
+   "totalRequests": 436,
    "nights": {
     "2026-11-28": {
      "requests": {
@@ -1645,11 +1645,12 @@
       "Uptown Funk": 1,
       "disney mashup": 1,
       "December": 1,
-      "Believer": 1
+      "Believer": 1,
+      "Don't Start Now": 1
      },
      "plays": {
       "frozen_heart": 1,
-      "PSA_Santa": 17,
+      "PSA_Santa": 18,
       "The Greatest Show": 2,
       "do_you_want_to_build_a_snowman": 3,
       "in_summer": 1,
@@ -1667,8 +1668,8 @@
       "You're Welcome": 1,
       "disney mashup": 2,
       "Feliz Navidad": 3,
-      "Dont stop the santa man": 2,
-      "You Make It Feel Like Christmas": 1,
+      "Dont stop the santa man": 3,
+      "You Make It Feel Like Christmas": 2,
       "Kid On Christmas (Innovative Version)": 2,
       "when_i_am_older": 1,
       "Light Of Christmas": 1,
@@ -1698,9 +1699,10 @@
       "Taylor Swift Compilation": 1,
       "Shut Up and Dance": 1,
       "Uptown Funk": 1,
-      "Believer": 1
+      "Believer": 1,
+      "Don't Start Now": 1
      },
-     "totalRequests": 26
+     "totalRequests": 27
     }
    }
   }
