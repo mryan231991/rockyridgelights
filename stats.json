@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T02:32:11Z",
+ "updated": "2026-12-26T02:42:26Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -63,9 +63,9 @@
    "plays": {
     "How Far I'll Go from Moana": 30,
     "KPOP Demon Hunters": 66,
-    "Feliz Navidad": 38,
+    "Feliz Navidad": 39,
     "All I Want for Christmas Is You": 46,
-    "PSA_Santa": 354,
+    "PSA_Santa": 355,
     "Little Drummer Boy": 23,
     "Santa Shark": 35,
     "Best of Frozen v2": 17,
@@ -93,8 +93,8 @@
     "Kid On Christmas (Innovative Version)": 32,
     "The Christmas Song": 27,
     "It's Beginning To Look a Lot Like Christmas": 26,
-    "Light Of Christmas": 23,
-    "Noel (He Is Born)": 18,
+    "Light Of Christmas": 24,
+    "Noel (He Is Born)": 19,
     "You Make It Feel Like Christmas": 23,
     "Christmas Can can": 20,
     "Uptown Funk": 24,
@@ -1652,7 +1652,7 @@
      },
      "plays": {
       "frozen_heart": 1,
-      "PSA_Santa": 20,
+      "PSA_Santa": 21,
       "The Greatest Show": 2,
       "do_you_want_to_build_a_snowman": 3,
       "in_summer": 1,
@@ -1669,12 +1669,12 @@
       "The Polar Express": 2,
       "You're Welcome": 1,
       "disney mashup": 2,
-      "Feliz Navidad": 3,
+      "Feliz Navidad": 4,
       "Dont stop the santa man": 3,
       "You Make It Feel Like Christmas": 2,
       "Kid On Christmas (Innovative Version)": 3,
       "when_i_am_older": 1,
-      "Light Of Christmas": 1,
+      "Light Of Christmas": 2,
       "It's Beginning To Look a Lot Like Christmas": 1,
       "Christmas Can can": 1,
       "Little Drummer Boy": 1,
@@ -1690,7 +1690,7 @@
       "Christmas Eve Sarajevo": 1,
       "December": 2,
       "Sleigh Ride": 1,
-      "Noel (He Is Born)": 1,
+      "Noel (He Is Born)": 2,
       "Candy Cane Lane": 1,
       "Rudolph The Red-Nosed Reindeer": 1,
       "9 to 5": 1,
