@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T00:39:29Z",
+ "updated": "2026-12-26T00:49:45Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -8,10 +8,10 @@
     "Taylor Swift Compilation": 10,
     "Dance Mode": 35,
     "disney mashup": 10,
-    "The Greatest Show": 16,
+    "The Greatest Show": 17,
     "You're Welcome": 9,
     "Best of Frozen v2": 3,
-    "9 to 5": 14,
+    "9 to 5": 15,
     "Santa Shark": 13,
     "Little Drummer Boy": 4,
     "Best of Michael Jackson": 10,
@@ -19,7 +19,7 @@
     "let_it_go": 9,
     "Hot Chocolate": 7,
     "Dont stop the santa man": 6,
-    "Best of Star Wars Medley": 7,
+    "Best of Star Wars Medley": 8,
     "Danger Zone": 10,
     "do_you_want_to_build_a_snowman": 12,
     "some_things_never_change": 6,
@@ -79,8 +79,8 @@
     "Sleigh Ride": 23,
     "Shake The Snow Globe": 22,
     "Taylor Swift Compilation": 25,
-    "The Greatest Show": 31,
-    "9 to 5": 25,
+    "The Greatest Show": 32,
+    "9 to 5": 26,
     "Magic": 25,
     "Dont stop the santa man": 32,
     "What Christmas Means to Me": 21,
@@ -110,7 +110,7 @@
     "Gangnam Style": 19,
     "Fireflies": 18,
     "let_it_go": 29,
-    "Best of Star Wars Medley": 20,
+    "Best of Star Wars Medley": 21,
     "Cold Heart (PNAU Remix)": 17,
     "do_you_want_to_build_a_snowman": 32,
     "some_things_never_change": 26,
@@ -121,7 +121,7 @@
     "into_the_unknown": 21,
     "Santa Claus Is Comin' to Town": 1
    },
-   "totalRequests": 418,
+   "totalRequests": 421,
    "nights": {
     "2026-11-28": {
      "requests": {
@@ -1624,19 +1624,21 @@
     },
     "2026-12-25": {
      "requests": {
-      "The Greatest Show": 1,
+      "The Greatest Show": 2,
       "Dance Mode": 1,
       "Feliz Navidad": 1,
       "Dont stop the santa man": 1,
       "some_things_never_change": 1,
       "do_you_want_to_build_a_snowman": 2,
       "Kid On Christmas (Innovative Version)": 1,
-      "when_i_am_older": 1
+      "when_i_am_older": 1,
+      "9 to 5": 1,
+      "Best of Star Wars Medley": 1
      },
      "plays": {
       "frozen_heart": 1,
       "PSA_Santa": 12,
-      "The Greatest Show": 1,
+      "The Greatest Show": 2,
       "do_you_want_to_build_a_snowman": 2,
       "in_summer": 1,
       "let_it_go": 1,
@@ -1675,9 +1677,11 @@
       "Sleigh Ride": 1,
       "Noel (He Is Born)": 1,
       "Candy Cane Lane": 1,
-      "Rudolph The Red-Nosed Reindeer": 1
+      "Rudolph The Red-Nosed Reindeer": 1,
+      "9 to 5": 1,
+      "Best of Star Wars Medley": 1
      },
-     "totalRequests": 9
+     "totalRequests": 12
     }
    }
   }
