@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-26T01:00:00Z",
+ "updated": "2026-12-26T01:10:15Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
     "Feliz Navidad": 20,
     "All I Want for Christmas Is You": 26,
-    "Taylor Swift Compilation": 10,
+    "Taylor Swift Compilation": 11,
     "Dance Mode": 35,
     "disney mashup": 10,
     "The Greatest Show": 17,
@@ -25,7 +25,7 @@
     "some_things_never_change": 6,
     "Gangnam Style": 8,
     "John William Mashup": 5,
-    "Pirates": 9,
+    "Pirates": 10,
     "Believer": 13,
     "KPOP Demon Hunters": 29,
     "Uptown Funk": 8,
@@ -74,11 +74,11 @@
     "Hot Chocolate": 53,
     "Encanto Compilation": 36,
     "Dance Mode": 65,
-    "Pirates": 32,
+    "Pirates": 33,
     "Rudolph The Red-Nosed Reindeer": 39,
     "Sleigh Ride": 23,
     "Shake The Snow Globe": 22,
-    "Taylor Swift Compilation": 25,
+    "Taylor Swift Compilation": 26,
     "The Greatest Show": 32,
     "9 to 5": 26,
     "Magic": 25,
@@ -121,7 +121,7 @@
     "into_the_unknown": 21,
     "Santa Claus Is Comin' to Town": 1
    },
-   "totalRequests": 425,
+   "totalRequests": 427,
    "nights": {
     "2026-11-28": {
      "requests": {
@@ -1636,7 +1636,9 @@
       "Best of Star Wars Medley": 1,
       "Gangnam Style": 1,
       "let_it_go": 1,
-      "Queen Mashup": 1
+      "Queen Mashup": 1,
+      "Pirates": 1,
+      "Taylor Swift Compilation": 1
      },
      "plays": {
       "frozen_heart": 1,
@@ -1684,9 +1686,11 @@
       "9 to 5": 1,
       "Best of Star Wars Medley": 1,
       "Gangnam Style": 1,
-      "Queen Mashup": 1
+      "Queen Mashup": 1,
+      "Pirates": 1,
+      "Taylor Swift Compilation": 1
      },
-     "totalRequests": 16
+     "totalRequests": 18
     }
    }
   }
