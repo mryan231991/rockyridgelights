@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T03:02:55Z",
+ "updated": "2026-12-26T22:05:15Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -65,7 +65,7 @@
     "KPOP Demon Hunters": 66,
     "Feliz Navidad": 39,
     "All I Want for Christmas Is You": 46,
-    "PSA_Santa": 356,
+    "PSA_Santa": 357,
     "Little Drummer Boy": 23,
     "Santa Shark": 35,
     "Best of Frozen v2": 17,
@@ -110,15 +110,15 @@
     "Best of Michael Jackson": 23,
     "Gangnam Style": 20,
     "Fireflies": 18,
-    "let_it_go": 30,
+    "let_it_go": 31,
     "Best of Star Wars Medley": 21,
     "Cold Heart (PNAU Remix)": 17,
-    "do_you_want_to_build_a_snowman": 33,
+    "do_you_want_to_build_a_snowman": 34,
     "some_things_never_change": 26,
     "when_i_am_older": 5,
-    "in_summer": 23,
+    "in_summer": 24,
     "show_yourself": 20,
-    "frozen_heart": 23,
+    "frozen_heart": 24,
     "into_the_unknown": 21,
     "Santa Claus Is Comin' to Town": 2
    },
@@ -1705,6 +1705,17 @@
       "Don't Start Now": 1
      },
      "totalRequests": 31
+    },
+    "2026-12-26": {
+     "requests": {},
+     "plays": {
+      "frozen_heart": 1,
+      "do_you_want_to_build_a_snowman": 1,
+      "in_summer": 1,
+      "let_it_go": 1,
+      "PSA_Santa": 1
+     },
+     "totalRequests": 0
     }
    }
   }
