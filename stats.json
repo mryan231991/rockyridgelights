@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T00:49:45Z",
+ "updated": "2026-12-26T01:00:00Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -16,14 +16,14 @@
     "Little Drummer Boy": 4,
     "Best of Michael Jackson": 10,
     "The Polar Express": 11,
-    "let_it_go": 9,
+    "let_it_go": 10,
     "Hot Chocolate": 7,
     "Dont stop the santa man": 6,
     "Best of Star Wars Medley": 8,
     "Danger Zone": 10,
-    "do_you_want_to_build_a_snowman": 12,
+    "do_you_want_to_build_a_snowman": 13,
     "some_things_never_change": 6,
-    "Gangnam Style": 7,
+    "Gangnam Style": 8,
     "John William Mashup": 5,
     "Pirates": 9,
     "Believer": 13,
@@ -47,7 +47,7 @@
     "Step Into Christmas": 3,
     "Sleigh Ride": 3,
     "Encanto Compilation": 5,
-    "Queen Mashup": 3,
+    "Queen Mashup": 4,
     "Lets Groove": 1,
     "It's Beginning To Look a Lot Like Christmas": 4,
     "You Make It Feel Like Christmas": 2,
@@ -64,7 +64,7 @@
     "KPOP Demon Hunters": 64,
     "Feliz Navidad": 37,
     "All I Want for Christmas Is You": 46,
-    "PSA_Santa": 346,
+    "PSA_Santa": 348,
     "Little Drummer Boy": 23,
     "Santa Shark": 34,
     "Best of Frozen v2": 17,
@@ -101,18 +101,18 @@
     "Shut Up and Dance": 16,
     "John William Mashup": 13,
     "Best of Wicked Part 1 Medley - Final": 19,
-    "Queen Mashup": 17,
+    "Queen Mashup": 18,
     "Danger Zone": 22,
     "Lets Groove": 16,
     "Believer": 21,
     "Christmas Eve Sarajevo": 23,
     "Best of Michael Jackson": 23,
-    "Gangnam Style": 19,
+    "Gangnam Style": 20,
     "Fireflies": 18,
-    "let_it_go": 29,
+    "let_it_go": 30,
     "Best of Star Wars Medley": 21,
     "Cold Heart (PNAU Remix)": 17,
-    "do_you_want_to_build_a_snowman": 32,
+    "do_you_want_to_build_a_snowman": 33,
     "some_things_never_change": 26,
     "when_i_am_older": 5,
     "in_summer": 23,
@@ -121,7 +121,7 @@
     "into_the_unknown": 21,
     "Santa Claus Is Comin' to Town": 1
    },
-   "totalRequests": 421,
+   "totalRequests": 425,
    "nights": {
     "2026-11-28": {
      "requests": {
@@ -1629,19 +1629,22 @@
       "Feliz Navidad": 1,
       "Dont stop the santa man": 1,
       "some_things_never_change": 1,
-      "do_you_want_to_build_a_snowman": 2,
+      "do_you_want_to_build_a_snowman": 3,
       "Kid On Christmas (Innovative Version)": 1,
       "when_i_am_older": 1,
       "9 to 5": 1,
-      "Best of Star Wars Medley": 1
+      "Best of Star Wars Medley": 1,
+      "Gangnam Style": 1,
+      "let_it_go": 1,
+      "Queen Mashup": 1
      },
      "plays": {
       "frozen_heart": 1,
-      "PSA_Santa": 12,
+      "PSA_Santa": 14,
       "The Greatest Show": 2,
-      "do_you_want_to_build_a_snowman": 2,
+      "do_you_want_to_build_a_snowman": 3,
       "in_summer": 1,
-      "let_it_go": 1,
+      "let_it_go": 2,
       "some_things_never_change": 2,
       "into_the_unknown": 1,
       "show_yourself": 1,
@@ -1679,9 +1682,11 @@
       "Candy Cane Lane": 1,
       "Rudolph The Red-Nosed Reindeer": 1,
       "9 to 5": 1,
-      "Best of Star Wars Medley": 1
+      "Best of Star Wars Medley": 1,
+      "Gangnam Style": 1,
+      "Queen Mashup": 1
      },
-     "totalRequests": 12
+     "totalRequests": 16
     }
    }
   }
