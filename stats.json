@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T01:10:15Z",
+ "updated": "2026-12-26T01:20:28Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -27,13 +27,13 @@
     "John William Mashup": 5,
     "Pirates": 10,
     "Believer": 13,
-    "KPOP Demon Hunters": 29,
-    "Uptown Funk": 8,
+    "KPOP Demon Hunters": 30,
+    "Uptown Funk": 9,
     "How Far I'll Go from Moana": 6,
     "when_i_am_older": 5,
     "Shake The Snow Globe": 3,
     "Christmas Eve Sarajevo": 5,
-    "Shut Up and Dance": 2,
+    "Shut Up and Dance": 3,
     "Magic": 3,
     "Candy Cane Lane": 9,
     "Don't Start Now": 3,
@@ -61,10 +61,10 @@
    },
    "plays": {
     "How Far I'll Go from Moana": 30,
-    "KPOP Demon Hunters": 64,
+    "KPOP Demon Hunters": 65,
     "Feliz Navidad": 37,
     "All I Want for Christmas Is You": 46,
-    "PSA_Santa": 348,
+    "PSA_Santa": 349,
     "Little Drummer Boy": 23,
     "Santa Shark": 34,
     "Best of Frozen v2": 17,
@@ -96,9 +96,9 @@
     "Noel (He Is Born)": 18,
     "You Make It Feel Like Christmas": 22,
     "Christmas Can can": 20,
-    "Uptown Funk": 23,
+    "Uptown Funk": 24,
     "Don't Start Now": 17,
-    "Shut Up and Dance": 16,
+    "Shut Up and Dance": 17,
     "John William Mashup": 13,
     "Best of Wicked Part 1 Medley - Final": 19,
     "Queen Mashup": 18,
@@ -121,7 +121,7 @@
     "into_the_unknown": 21,
     "Santa Claus Is Comin' to Town": 1
    },
-   "totalRequests": 427,
+   "totalRequests": 430,
    "nights": {
     "2026-11-28": {
      "requests": {
@@ -1638,11 +1638,14 @@
       "let_it_go": 1,
       "Queen Mashup": 1,
       "Pirates": 1,
-      "Taylor Swift Compilation": 1
+      "Taylor Swift Compilation": 1,
+      "KPOP Demon Hunters": 1,
+      "Shut Up and Dance": 1,
+      "Uptown Funk": 1
      },
      "plays": {
       "frozen_heart": 1,
-      "PSA_Santa": 14,
+      "PSA_Santa": 15,
       "The Greatest Show": 2,
       "do_you_want_to_build_a_snowman": 3,
       "in_summer": 1,
@@ -1654,7 +1657,7 @@
       "Encanto Compilation": 1,
       "Hot Chocolate": 3,
       "How Far I'll Go from Moana": 1,
-      "KPOP Demon Hunters": 1,
+      "KPOP Demon Hunters": 2,
       "Santa Shark": 1,
       "The Polar Express": 2,
       "You're Welcome": 1,
@@ -1688,9 +1691,11 @@
       "Gangnam Style": 1,
       "Queen Mashup": 1,
       "Pirates": 1,
-      "Taylor Swift Compilation": 1
+      "Taylor Swift Compilation": 1,
+      "Shut Up and Dance": 1,
+      "Uptown Funk": 1
      },
-     "totalRequests": 18
+     "totalRequests": 21
     }
    }
   }
