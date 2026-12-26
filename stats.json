@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T02:01:28Z",
+ "updated": "2026-12-26T02:11:42Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -12,7 +12,7 @@
     "You're Welcome": 9,
     "Best of Frozen v2": 3,
     "9 to 5": 15,
-    "Santa Shark": 13,
+    "Santa Shark": 14,
     "Little Drummer Boy": 4,
     "Best of Michael Jackson": 10,
     "The Polar Express": 11,
@@ -27,7 +27,7 @@
     "John William Mashup": 5,
     "Pirates": 10,
     "Believer": 14,
-    "KPOP Demon Hunters": 30,
+    "KPOP Demon Hunters": 31,
     "Uptown Funk": 9,
     "How Far I'll Go from Moana": 6,
     "when_i_am_older": 5,
@@ -62,12 +62,12 @@
    },
    "plays": {
     "How Far I'll Go from Moana": 30,
-    "KPOP Demon Hunters": 65,
+    "KPOP Demon Hunters": 66,
     "Feliz Navidad": 38,
     "All I Want for Christmas Is You": 46,
     "PSA_Santa": 353,
     "Little Drummer Boy": 23,
-    "Santa Shark": 34,
+    "Santa Shark": 35,
     "Best of Frozen v2": 17,
     "disney mashup": 33,
     "You're Welcome": 35,
@@ -85,7 +85,7 @@
     "Magic": 25,
     "Dont stop the santa man": 33,
     "What Christmas Means to Me": 21,
-    "Merry Christmas": 26,
+    "Merry Christmas": 27,
     "December": 23,
     "Candy Cane Lane": 30,
     "Step Into Christmas": 27,
@@ -122,7 +122,7 @@
     "into_the_unknown": 21,
     "Santa Claus Is Comin' to Town": 1
    },
-   "totalRequests": 436,
+   "totalRequests": 438,
    "nights": {
     "2026-11-28": {
      "requests": {
@@ -1640,13 +1640,14 @@
       "Queen Mashup": 1,
       "Pirates": 1,
       "Taylor Swift Compilation": 1,
-      "KPOP Demon Hunters": 1,
+      "KPOP Demon Hunters": 2,
       "Shut Up and Dance": 1,
       "Uptown Funk": 1,
       "disney mashup": 1,
       "December": 1,
       "Believer": 1,
-      "Don't Start Now": 1
+      "Don't Start Now": 1,
+      "Santa Shark": 1
      },
      "plays": {
       "frozen_heart": 1,
@@ -1662,8 +1663,8 @@
       "Encanto Compilation": 1,
       "Hot Chocolate": 3,
       "How Far I'll Go from Moana": 1,
-      "KPOP Demon Hunters": 2,
-      "Santa Shark": 1,
+      "KPOP Demon Hunters": 3,
+      "Santa Shark": 2,
       "The Polar Express": 2,
       "You're Welcome": 1,
       "disney mashup": 2,
@@ -1684,7 +1685,7 @@
       "Magic": 1,
       "What Christmas Means to Me": 1,
       "Shake The Snow Globe": 2,
-      "Merry Christmas": 1,
+      "Merry Christmas": 2,
       "Christmas Eve Sarajevo": 1,
       "December": 2,
       "Sleigh Ride": 1,
@@ -1702,7 +1703,7 @@
       "Believer": 1,
       "Don't Start Now": 1
      },
-     "totalRequests": 27
+     "totalRequests": 29
     }
    }
   }
