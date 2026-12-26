@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T00:08:56Z",
+ "updated": "2026-12-26T00:19:11Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -82,9 +82,9 @@
     "The Greatest Show": 31,
     "9 to 5": 25,
     "Magic": 25,
-    "Dont stop the santa man": 31,
+    "Dont stop the santa man": 32,
     "What Christmas Means to Me": 21,
-    "Merry Christmas": 25,
+    "Merry Christmas": 26,
     "December": 21,
     "Candy Cane Lane": 29,
     "Step Into Christmas": 26,
@@ -105,7 +105,7 @@
     "Danger Zone": 22,
     "Lets Groove": 16,
     "Believer": 21,
-    "Christmas Eve Sarajevo": 22,
+    "Christmas Eve Sarajevo": 23,
     "Best of Michael Jackson": 23,
     "Gangnam Style": 19,
     "Fireflies": 18,
@@ -1653,7 +1653,7 @@
       "You're Welcome": 1,
       "disney mashup": 1,
       "Feliz Navidad": 2,
-      "Dont stop the santa man": 1,
+      "Dont stop the santa man": 2,
       "You Make It Feel Like Christmas": 1,
       "Kid On Christmas (Innovative Version)": 2,
       "when_i_am_older": 1,
@@ -1668,7 +1668,9 @@
       "Sounding Joy": 1,
       "Magic": 1,
       "What Christmas Means to Me": 1,
-      "Shake The Snow Globe": 1
+      "Shake The Snow Globe": 1,
+      "Merry Christmas": 1,
+      "Christmas Eve Sarajevo": 1
      },
      "totalRequests": 9
     }
