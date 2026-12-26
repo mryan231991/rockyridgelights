@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-26T01:20:28Z",
+ "updated": "2026-12-26T01:30:44Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
-    "Feliz Navidad": 20,
+    "Feliz Navidad": 21,
     "All I Want for Christmas Is You": 26,
     "Taylor Swift Compilation": 11,
     "Dance Mode": 35,
-    "disney mashup": 10,
+    "disney mashup": 11,
     "The Greatest Show": 17,
     "You're Welcome": 9,
     "Best of Frozen v2": 3,
@@ -62,13 +62,13 @@
    "plays": {
     "How Far I'll Go from Moana": 30,
     "KPOP Demon Hunters": 65,
-    "Feliz Navidad": 37,
+    "Feliz Navidad": 38,
     "All I Want for Christmas Is You": 46,
-    "PSA_Santa": 349,
+    "PSA_Santa": 350,
     "Little Drummer Boy": 23,
     "Santa Shark": 34,
     "Best of Frozen v2": 17,
-    "disney mashup": 32,
+    "disney mashup": 33,
     "You're Welcome": 35,
     "The Polar Express": 57,
     "Hot Chocolate": 53,
@@ -121,7 +121,7 @@
     "into_the_unknown": 21,
     "Santa Claus Is Comin' to Town": 1
    },
-   "totalRequests": 430,
+   "totalRequests": 432,
    "nights": {
     "2026-11-28": {
      "requests": {
@@ -1626,7 +1626,7 @@
      "requests": {
       "The Greatest Show": 2,
       "Dance Mode": 1,
-      "Feliz Navidad": 1,
+      "Feliz Navidad": 2,
       "Dont stop the santa man": 1,
       "some_things_never_change": 1,
       "do_you_want_to_build_a_snowman": 3,
@@ -1641,11 +1641,12 @@
       "Taylor Swift Compilation": 1,
       "KPOP Demon Hunters": 1,
       "Shut Up and Dance": 1,
-      "Uptown Funk": 1
+      "Uptown Funk": 1,
+      "disney mashup": 1
      },
      "plays": {
       "frozen_heart": 1,
-      "PSA_Santa": 15,
+      "PSA_Santa": 16,
       "The Greatest Show": 2,
       "do_you_want_to_build_a_snowman": 3,
       "in_summer": 1,
@@ -1661,8 +1662,8 @@
       "Santa Shark": 1,
       "The Polar Express": 2,
       "You're Welcome": 1,
-      "disney mashup": 1,
-      "Feliz Navidad": 2,
+      "disney mashup": 2,
+      "Feliz Navidad": 3,
       "Dont stop the santa man": 2,
       "You Make It Feel Like Christmas": 1,
       "Kid On Christmas (Innovative Version)": 2,
@@ -1695,7 +1696,7 @@
       "Shut Up and Dance": 1,
       "Uptown Funk": 1
      },
-     "totalRequests": 21
+     "totalRequests": 23
     }
    }
   }
