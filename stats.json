@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T23:37:28Z",
+ "updated": "2026-12-26T23:47:42Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -65,7 +65,7 @@
     "KPOP Demon Hunters": 67,
     "Feliz Navidad": 39,
     "All I Want for Christmas Is You": 46,
-    "PSA_Santa": 361,
+    "PSA_Santa": 362,
     "Little Drummer Boy": 23,
     "Santa Shark": 36,
     "Best of Frozen v2": 17,
@@ -82,18 +82,18 @@
     "Taylor Swift Compilation": 27,
     "The Greatest Show": 32,
     "9 to 5": 26,
-    "Magic": 26,
+    "Magic": 27,
     "Dont stop the santa man": 33,
     "What Christmas Means to Me": 21,
     "Merry Christmas": 28,
     "December": 23,
     "Candy Cane Lane": 32,
-    "Step Into Christmas": 27,
+    "Step Into Christmas": 28,
     "Sounding Joy": 21,
     "Kid On Christmas (Innovative Version)": 33,
     "The Christmas Song": 28,
     "It's Beginning To Look a Lot Like Christmas": 27,
-    "Light Of Christmas": 24,
+    "Light Of Christmas": 25,
     "Noel (He Is Born)": 20,
     "You Make It Feel Like Christmas": 24,
     "Christmas Can can": 20,
@@ -1713,7 +1713,7 @@
       "do_you_want_to_build_a_snowman": 2,
       "in_summer": 2,
       "let_it_go": 2,
-      "PSA_Santa": 5,
+      "PSA_Santa": 6,
       "some_things_never_change": 2,
       "into_the_unknown": 2,
       "show_yourself": 2,
@@ -1735,7 +1735,10 @@
       "Christmas Eve Sarajevo": 1,
       "Sounding Joy": 1,
       "You Make It Feel Like Christmas": 1,
-      "Candy Cane Lane": 1
+      "Candy Cane Lane": 1,
+      "Light Of Christmas": 1,
+      "Step Into Christmas": 1,
+      "Magic": 1
      },
      "totalRequests": 0
     }
