@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-27T23:28:07Z",
+ "updated": "2026-12-27T23:38:21Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
     "Feliz Navidad": 22,
     "All I Want for Christmas Is You": 28,
     "Taylor Swift Compilation": 13,
-    "Dance Mode": 36,
+    "Dance Mode": 37,
     "disney mashup": 11,
     "The Greatest Show": 17,
     "You're Welcome": 9,
@@ -58,15 +58,16 @@
     "into_the_unknown": 2,
     "Merry Christmas": 3,
     "Light Of Christmas": 1,
-    "December": 1,
-    "Santa Claus Is Comin' to Town": 1
+    "December": 2,
+    "Santa Claus Is Comin' to Town": 1,
+    "Jing Jing Jing": 1
    },
    "plays": {
     "How Far I'll Go from Moana": 32,
     "KPOP Demon Hunters": 70,
     "Feliz Navidad": 41,
     "All I Want for Christmas Is You": 49,
-    "PSA_Santa": 381,
+    "PSA_Santa": 382,
     "Little Drummer Boy": 25,
     "Santa Shark": 37,
     "Best of Frozen v2": 17,
@@ -75,7 +76,7 @@
     "The Polar Express": 60,
     "Hot Chocolate": 56,
     "Encanto Compilation": 42,
-    "Dance Mode": 70,
+    "Dance Mode": 71,
     "Pirates": 36,
     "Rudolph The Red-Nosed Reindeer": 40,
     "Sleigh Ride": 24,
@@ -87,7 +88,7 @@
     "Dont stop the santa man": 34,
     "What Christmas Means to Me": 22,
     "Merry Christmas": 29,
-    "December": 25,
+    "December": 26,
     "Candy Cane Lane": 34,
     "Step Into Christmas": 28,
     "Sounding Joy": 21,
@@ -121,9 +122,10 @@
     "show_yourself": 24,
     "frozen_heart": 27,
     "into_the_unknown": 25,
-    "Santa Claus Is Comin' to Town": 4
+    "Santa Claus Is Comin' to Town": 4,
+    "Jing Jing Jing": 1
    },
-   "totalRequests": 464,
+   "totalRequests": 467,
    "nights": {
     "2026-11-28": {
      "requests": {
@@ -1793,18 +1795,21 @@
       "Fireflies": 1,
       "Christmas Eve Sarajevo": 1,
       "John William Mashup": 1,
-      "Best of Star Wars Medley": 1
+      "Best of Star Wars Medley": 1,
+      "Jing Jing Jing": 1,
+      "December": 1,
+      "Dance Mode": 1
      },
      "plays": {
       "frozen_heart": 2,
       "do_you_want_to_build_a_snowman": 2,
       "in_summer": 2,
       "let_it_go": 2,
-      "PSA_Santa": 5,
+      "PSA_Santa": 6,
       "some_things_never_change": 2,
       "into_the_unknown": 2,
       "show_yourself": 2,
-      "Dance Mode": 2,
+      "Dance Mode": 3,
       "Encanto Compilation": 2,
       "Hot Chocolate": 1,
       "How Far I'll Go from Moana": 1,
@@ -1814,14 +1819,15 @@
       "You're Welcome": 1,
       "disney mashup": 1,
       "Pirates": 1,
-      "December": 1,
+      "December": 2,
       "The Christmas Song": 1,
       "Fireflies": 1,
       "Christmas Eve Sarajevo": 1,
       "John William Mashup": 1,
-      "Best of Star Wars Medley": 1
+      "Best of Star Wars Medley": 1,
+      "Jing Jing Jing": 1
      },
-     "totalRequests": 4
+     "totalRequests": 7
     }
    }
   }
