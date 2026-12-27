@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T22:36:55Z",
+ "updated": "2026-12-27T22:47:09Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -70,13 +70,13 @@
     "Little Drummer Boy": 25,
     "Santa Shark": 37,
     "Best of Frozen v2": 17,
-    "disney mashup": 34,
+    "disney mashup": 35,
     "You're Welcome": 37,
     "The Polar Express": 60,
     "Hot Chocolate": 56,
     "Encanto Compilation": 41,
     "Dance Mode": 69,
-    "Pirates": 35,
+    "Pirates": 36,
     "Rudolph The Red-Nosed Reindeer": 40,
     "Sleigh Ride": 24,
     "Shake The Snow Globe": 24,
@@ -114,12 +114,12 @@
     "let_it_go": 33,
     "Best of Star Wars Medley": 22,
     "Cold Heart (PNAU Remix)": 18,
-    "do_you_want_to_build_a_snowman": 36,
+    "do_you_want_to_build_a_snowman": 37,
     "some_things_never_change": 29,
     "when_i_am_older": 5,
     "in_summer": 26,
     "show_yourself": 23,
-    "frozen_heart": 26,
+    "frozen_heart": 27,
     "into_the_unknown": 24,
     "Santa Claus Is Comin' to Town": 4
    },
@@ -1791,8 +1791,8 @@
     "2026-12-27": {
      "requests": {},
      "plays": {
-      "frozen_heart": 1,
-      "do_you_want_to_build_a_snowman": 1,
+      "frozen_heart": 2,
+      "do_you_want_to_build_a_snowman": 2,
       "in_summer": 1,
       "let_it_go": 1,
       "PSA_Santa": 3,
@@ -1806,7 +1806,9 @@
       "KPOP Demon Hunters": 1,
       "Santa Shark": 1,
       "The Polar Express": 1,
-      "You're Welcome": 1
+      "You're Welcome": 1,
+      "disney mashup": 1,
+      "Pirates": 1
      },
      "totalRequests": 0
     }
