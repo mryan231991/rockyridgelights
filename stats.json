@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T00:59:18Z",
+ "updated": "2026-12-27T01:09:32Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -46,7 +46,7 @@
     "Kid On Christmas (Innovative Version)": 6,
     "Step Into Christmas": 3,
     "Sleigh Ride": 3,
-    "Encanto Compilation": 6,
+    "Encanto Compilation": 7,
     "Queen Mashup": 4,
     "Lets Groove": 1,
     "It's Beginning To Look a Lot Like Christmas": 5,
@@ -65,7 +65,7 @@
     "KPOP Demon Hunters": 68,
     "Feliz Navidad": 39,
     "All I Want for Christmas Is You": 48,
-    "PSA_Santa": 367,
+    "PSA_Santa": 368,
     "Little Drummer Boy": 24,
     "Santa Shark": 36,
     "Best of Frozen v2": 17,
@@ -73,7 +73,7 @@
     "You're Welcome": 36,
     "The Polar Express": 59,
     "Hot Chocolate": 55,
-    "Encanto Compilation": 39,
+    "Encanto Compilation": 40,
     "Dance Mode": 68,
     "Pirates": 34,
     "Rudolph The Red-Nosed Reindeer": 40,
@@ -122,7 +122,7 @@
     "into_the_unknown": 23,
     "Santa Claus Is Comin' to Town": 3
    },
-   "totalRequests": 449,
+   "totalRequests": 450,
    "nights": {
     "2026-11-28": {
      "requests": {
@@ -1716,19 +1716,20 @@
       "Danger Zone": 1,
       "It's Beginning To Look a Lot Like Christmas": 1,
       "You Make It Feel Like Christmas": 1,
-      "KPOP Demon Hunters": 1
+      "KPOP Demon Hunters": 1,
+      "Encanto Compilation": 1
      },
      "plays": {
       "frozen_heart": 2,
       "do_you_want_to_build_a_snowman": 2,
       "in_summer": 2,
       "let_it_go": 2,
-      "PSA_Santa": 11,
+      "PSA_Santa": 12,
       "some_things_never_change": 2,
       "into_the_unknown": 2,
       "show_yourself": 2,
       "Dance Mode": 2,
-      "Encanto Compilation": 2,
+      "Encanto Compilation": 3,
       "Hot Chocolate": 2,
       "How Far I'll Go from Moana": 1,
       "KPOP Demon Hunters": 2,
@@ -1761,7 +1762,7 @@
       "Taylor Swift Compilation": 1,
       "Danger Zone": 1
      },
-     "totalRequests": 9
+     "totalRequests": 10
     }
    }
   }
