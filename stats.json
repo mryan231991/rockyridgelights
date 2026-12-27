@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T22:57:23Z",
+ "updated": "2026-12-27T23:07:38Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -74,7 +74,7 @@
     "You're Welcome": 37,
     "The Polar Express": 60,
     "Hot Chocolate": 56,
-    "Encanto Compilation": 41,
+    "Encanto Compilation": 42,
     "Dance Mode": 70,
     "Pirates": 36,
     "Rudolph The Red-Nosed Reindeer": 40,
@@ -87,7 +87,7 @@
     "Dont stop the santa man": 34,
     "What Christmas Means to Me": 22,
     "Merry Christmas": 29,
-    "December": 24,
+    "December": 25,
     "Candy Cane Lane": 34,
     "Step Into Christmas": 28,
     "Sounding Joy": 21,
@@ -1800,7 +1800,7 @@
       "into_the_unknown": 2,
       "show_yourself": 2,
       "Dance Mode": 2,
-      "Encanto Compilation": 1,
+      "Encanto Compilation": 2,
       "Hot Chocolate": 1,
       "How Far I'll Go from Moana": 1,
       "KPOP Demon Hunters": 1,
@@ -1808,7 +1808,8 @@
       "The Polar Express": 1,
       "You're Welcome": 1,
       "disney mashup": 1,
-      "Pirates": 1
+      "Pirates": 1,
+      "December": 1
      },
      "totalRequests": 0
     }
