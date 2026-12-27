@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T23:48:36Z",
+ "updated": "2026-12-27T23:58:50Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -66,8 +66,8 @@
     "How Far I'll Go from Moana": 32,
     "KPOP Demon Hunters": 70,
     "Feliz Navidad": 41,
-    "All I Want for Christmas Is You": 49,
-    "PSA_Santa": 383,
+    "All I Want for Christmas Is You": 50,
+    "PSA_Santa": 384,
     "Little Drummer Boy": 25,
     "Santa Shark": 37,
     "Best of Frozen v2": 17,
@@ -78,7 +78,7 @@
     "Encanto Compilation": 42,
     "Dance Mode": 71,
     "Pirates": 36,
-    "Rudolph The Red-Nosed Reindeer": 41,
+    "Rudolph The Red-Nosed Reindeer": 42,
     "Sleigh Ride": 25,
     "Shake The Snow Globe": 24,
     "Taylor Swift Compilation": 28,
@@ -90,7 +90,7 @@
     "Merry Christmas": 29,
     "December": 26,
     "Candy Cane Lane": 34,
-    "Step Into Christmas": 28,
+    "Step Into Christmas": 29,
     "Sounding Joy": 21,
     "Kid On Christmas (Innovative Version)": 34,
     "The Christmas Song": 31,
@@ -1806,7 +1806,7 @@
       "do_you_want_to_build_a_snowman": 2,
       "in_summer": 2,
       "let_it_go": 2,
-      "PSA_Santa": 7,
+      "PSA_Santa": 8,
       "some_things_never_change": 2,
       "into_the_unknown": 2,
       "show_yourself": 2,
@@ -1827,9 +1827,11 @@
       "John William Mashup": 1,
       "Best of Star Wars Medley": 1,
       "Jing Jing Jing": 1,
-      "Rudolph The Red-Nosed Reindeer": 1,
+      "Rudolph The Red-Nosed Reindeer": 2,
       "Kid On Christmas (Innovative Version)": 1,
-      "Sleigh Ride": 1
+      "Sleigh Ride": 1,
+      "Step Into Christmas": 1,
+      "All I Want for Christmas Is You": 1
      },
      "totalRequests": 8
     }
