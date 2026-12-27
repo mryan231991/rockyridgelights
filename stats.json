@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-27T01:09:32Z",
+ "updated": "2026-12-27T01:19:46Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
-    "Feliz Navidad": 21,
+    "Feliz Navidad": 22,
     "All I Want for Christmas Is You": 27,
     "Taylor Swift Compilation": 13,
     "Dance Mode": 36,
@@ -14,7 +14,7 @@
     "9 to 5": 15,
     "Santa Shark": 14,
     "Little Drummer Boy": 4,
-    "Best of Michael Jackson": 10,
+    "Best of Michael Jackson": 11,
     "The Polar Express": 11,
     "let_it_go": 10,
     "Hot Chocolate": 7,
@@ -35,7 +35,7 @@
     "Christmas Eve Sarajevo": 5,
     "Shut Up and Dance": 3,
     "Magic": 3,
-    "Candy Cane Lane": 10,
+    "Candy Cane Lane": 11,
     "Don't Start Now": 4,
     "in_summer": 2,
     "show_yourself": 1,
@@ -63,9 +63,9 @@
    "plays": {
     "How Far I'll Go from Moana": 31,
     "KPOP Demon Hunters": 68,
-    "Feliz Navidad": 39,
+    "Feliz Navidad": 40,
     "All I Want for Christmas Is You": 48,
-    "PSA_Santa": 368,
+    "PSA_Santa": 369,
     "Little Drummer Boy": 24,
     "Santa Shark": 36,
     "Best of Frozen v2": 17,
@@ -87,7 +87,7 @@
     "What Christmas Means to Me": 21,
     "Merry Christmas": 29,
     "December": 24,
-    "Candy Cane Lane": 33,
+    "Candy Cane Lane": 34,
     "Step Into Christmas": 28,
     "Sounding Joy": 21,
     "Kid On Christmas (Innovative Version)": 33,
@@ -107,7 +107,7 @@
     "Lets Groove": 16,
     "Believer": 22,
     "Christmas Eve Sarajevo": 24,
-    "Best of Michael Jackson": 23,
+    "Best of Michael Jackson": 24,
     "Gangnam Style": 20,
     "Fireflies": 18,
     "let_it_go": 32,
@@ -122,7 +122,7 @@
     "into_the_unknown": 23,
     "Santa Claus Is Comin' to Town": 3
    },
-   "totalRequests": 450,
+   "totalRequests": 453,
    "nights": {
     "2026-11-28": {
      "requests": {
@@ -1710,21 +1710,23 @@
      "requests": {
       "All I Want for Christmas Is You": 1,
       "John William Mashup": 1,
-      "Candy Cane Lane": 1,
+      "Candy Cane Lane": 2,
       "Merry Christmas": 1,
       "Taylor Swift Compilation": 1,
       "Danger Zone": 1,
       "It's Beginning To Look a Lot Like Christmas": 1,
       "You Make It Feel Like Christmas": 1,
       "KPOP Demon Hunters": 1,
-      "Encanto Compilation": 1
+      "Encanto Compilation": 1,
+      "Best of Michael Jackson": 1,
+      "Feliz Navidad": 1
      },
      "plays": {
       "frozen_heart": 2,
       "do_you_want_to_build_a_snowman": 2,
       "in_summer": 2,
       "let_it_go": 2,
-      "PSA_Santa": 12,
+      "PSA_Santa": 13,
       "some_things_never_change": 2,
       "into_the_unknown": 2,
       "show_yourself": 2,
@@ -1746,7 +1748,7 @@
       "Christmas Eve Sarajevo": 1,
       "Sounding Joy": 1,
       "You Make It Feel Like Christmas": 2,
-      "Candy Cane Lane": 2,
+      "Candy Cane Lane": 3,
       "Light Of Christmas": 1,
       "Step Into Christmas": 1,
       "Magic": 1,
@@ -1760,9 +1762,11 @@
       "Dont stop the santa man": 1,
       "John William Mashup": 1,
       "Taylor Swift Compilation": 1,
-      "Danger Zone": 1
+      "Danger Zone": 1,
+      "Best of Michael Jackson": 1,
+      "Feliz Navidad": 1
      },
-     "totalRequests": 10
+     "totalRequests": 13
     }
    }
   }
