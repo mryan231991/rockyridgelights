@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T01:19:46Z",
+ "updated": "2026-12-27T01:29:51Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -13,7 +13,7 @@
     "Best of Frozen v2": 3,
     "9 to 5": 15,
     "Santa Shark": 14,
-    "Little Drummer Boy": 4,
+    "Little Drummer Boy": 5,
     "Best of Michael Jackson": 11,
     "The Polar Express": 11,
     "let_it_go": 10,
@@ -58,7 +58,8 @@
     "into_the_unknown": 2,
     "Merry Christmas": 3,
     "Light Of Christmas": 1,
-    "December": 1
+    "December": 1,
+    "Santa Claus Is Comin' to Town": 1
    },
    "plays": {
     "How Far I'll Go from Moana": 31,
@@ -66,7 +67,7 @@
     "Feliz Navidad": 40,
     "All I Want for Christmas Is You": 48,
     "PSA_Santa": 369,
-    "Little Drummer Boy": 24,
+    "Little Drummer Boy": 25,
     "Santa Shark": 36,
     "Best of Frozen v2": 17,
     "disney mashup": 34,
@@ -120,9 +121,9 @@
     "show_yourself": 22,
     "frozen_heart": 25,
     "into_the_unknown": 23,
-    "Santa Claus Is Comin' to Town": 3
+    "Santa Claus Is Comin' to Town": 4
    },
-   "totalRequests": 453,
+   "totalRequests": 455,
    "nights": {
     "2026-11-28": {
      "requests": {
@@ -1719,7 +1720,9 @@
       "KPOP Demon Hunters": 1,
       "Encanto Compilation": 1,
       "Best of Michael Jackson": 1,
-      "Feliz Navidad": 1
+      "Feliz Navidad": 1,
+      "Little Drummer Boy": 1,
+      "Santa Claus Is Comin' to Town": 1
      },
      "plays": {
       "frozen_heart": 2,
@@ -1754,11 +1757,11 @@
       "Magic": 1,
       "It's Beginning To Look a Lot Like Christmas": 2,
       "December": 1,
-      "Little Drummer Boy": 1,
+      "Little Drummer Boy": 2,
       "Christmas Can can": 1,
       "All I Want for Christmas Is You": 2,
       "Sleigh Ride": 1,
-      "Santa Claus Is Comin' to Town": 1,
+      "Santa Claus Is Comin' to Town": 2,
       "Dont stop the santa man": 1,
       "John William Mashup": 1,
       "Taylor Swift Compilation": 1,
@@ -1766,7 +1769,7 @@
       "Best of Michael Jackson": 1,
       "Feliz Navidad": 1
      },
-     "totalRequests": 13
+     "totalRequests": 15
     }
    }
   }
