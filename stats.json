@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T01:50:22Z",
+ "updated": "2026-12-27T02:00:37Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -64,7 +64,7 @@
    "plays": {
     "How Far I'll Go from Moana": 31,
     "KPOP Demon Hunters": 68,
-    "Feliz Navidad": 40,
+    "Feliz Navidad": 41,
     "All I Want for Christmas Is You": 49,
     "PSA_Santa": 372,
     "Little Drummer Boy": 25,
@@ -85,14 +85,14 @@
     "9 to 5": 26,
     "Magic": 27,
     "Dont stop the santa man": 34,
-    "What Christmas Means to Me": 21,
+    "What Christmas Means to Me": 22,
     "Merry Christmas": 29,
     "December": 24,
     "Candy Cane Lane": 34,
     "Step Into Christmas": 28,
     "Sounding Joy": 21,
     "Kid On Christmas (Innovative Version)": 33,
-    "The Christmas Song": 29,
+    "The Christmas Song": 30,
     "It's Beginning To Look a Lot Like Christmas": 29,
     "Light Of Christmas": 25,
     "Noel (He Is Born)": 20,
@@ -105,7 +105,7 @@
     "Best of Wicked Part 1 Medley - Final": 19,
     "Queen Mashup": 19,
     "Danger Zone": 23,
-    "Lets Groove": 16,
+    "Lets Groove": 17,
     "Believer": 22,
     "Christmas Eve Sarajevo": 24,
     "Best of Michael Jackson": 24,
@@ -1771,10 +1771,12 @@
       "Taylor Swift Compilation": 1,
       "Danger Zone": 1,
       "Best of Michael Jackson": 1,
-      "Feliz Navidad": 1,
-      "The Christmas Song": 1,
+      "Feliz Navidad": 2,
+      "The Christmas Song": 2,
       "Gangnam Style": 1,
-      "Queen Mashup": 1
+      "Queen Mashup": 1,
+      "What Christmas Means to Me": 1,
+      "Lets Groove": 1
      },
      "totalRequests": 20
     }
