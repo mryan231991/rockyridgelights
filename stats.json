@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T00:08:00Z",
+ "updated": "2026-12-27T00:18:14Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -64,7 +64,7 @@
     "How Far I'll Go from Moana": 31,
     "KPOP Demon Hunters": 67,
     "Feliz Navidad": 39,
-    "All I Want for Christmas Is You": 46,
+    "All I Want for Christmas Is You": 47,
     "PSA_Santa": 364,
     "Little Drummer Boy": 24,
     "Santa Shark": 36,
@@ -77,7 +77,7 @@
     "Dance Mode": 68,
     "Pirates": 34,
     "Rudolph The Red-Nosed Reindeer": 40,
-    "Sleigh Ride": 23,
+    "Sleigh Ride": 24,
     "Shake The Snow Globe": 24,
     "Taylor Swift Compilation": 27,
     "The Greatest Show": 32,
@@ -120,7 +120,7 @@
     "show_yourself": 22,
     "frozen_heart": 25,
     "into_the_unknown": 23,
-    "Santa Claus Is Comin' to Town": 2
+    "Santa Claus Is Comin' to Town": 3
    },
    "totalRequests": 440,
    "nights": {
@@ -1742,7 +1742,10 @@
       "It's Beginning To Look a Lot Like Christmas": 1,
       "December": 1,
       "Little Drummer Boy": 1,
-      "Christmas Can can": 1
+      "Christmas Can can": 1,
+      "All I Want for Christmas Is You": 1,
+      "Sleigh Ride": 1,
+      "Santa Claus Is Comin' to Town": 1
      },
      "totalRequests": 0
     }
