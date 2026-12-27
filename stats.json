@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-27T00:38:43Z",
+ "updated": "2026-12-27T00:49:02Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
     "Feliz Navidad": 21,
     "All I Want for Christmas Is You": 27,
-    "Taylor Swift Compilation": 12,
+    "Taylor Swift Compilation": 13,
     "Dance Mode": 36,
     "disney mashup": 11,
     "The Greatest Show": 17,
@@ -20,7 +20,7 @@
     "Hot Chocolate": 7,
     "Dont stop the santa man": 6,
     "Best of Star Wars Medley": 8,
-    "Danger Zone": 10,
+    "Danger Zone": 11,
     "do_you_want_to_build_a_snowman": 13,
     "some_things_never_change": 6,
     "Gangnam Style": 8,
@@ -79,7 +79,7 @@
     "Rudolph The Red-Nosed Reindeer": 40,
     "Sleigh Ride": 24,
     "Shake The Snow Globe": 24,
-    "Taylor Swift Compilation": 27,
+    "Taylor Swift Compilation": 28,
     "The Greatest Show": 32,
     "9 to 5": 26,
     "Magic": 27,
@@ -103,7 +103,7 @@
     "John William Mashup": 14,
     "Best of Wicked Part 1 Medley - Final": 19,
     "Queen Mashup": 18,
-    "Danger Zone": 22,
+    "Danger Zone": 23,
     "Lets Groove": 16,
     "Believer": 22,
     "Christmas Eve Sarajevo": 24,
@@ -122,7 +122,7 @@
     "into_the_unknown": 23,
     "Santa Claus Is Comin' to Town": 3
    },
-   "totalRequests": 444,
+   "totalRequests": 446,
    "nights": {
     "2026-11-28": {
      "requests": {
@@ -1711,7 +1711,9 @@
       "All I Want for Christmas Is You": 1,
       "John William Mashup": 1,
       "Candy Cane Lane": 1,
-      "Merry Christmas": 1
+      "Merry Christmas": 1,
+      "Taylor Swift Compilation": 1,
+      "Danger Zone": 1
      },
      "plays": {
       "frozen_heart": 2,
@@ -1752,9 +1754,11 @@
       "Sleigh Ride": 1,
       "Santa Claus Is Comin' to Town": 1,
       "Dont stop the santa man": 1,
-      "John William Mashup": 1
+      "John William Mashup": 1,
+      "Taylor Swift Compilation": 1,
+      "Danger Zone": 1
      },
-     "totalRequests": 4
+     "totalRequests": 6
     }
    }
   }
