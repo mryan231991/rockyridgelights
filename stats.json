@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T02:21:08Z",
+ "updated": "2026-12-27T02:31:23Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -82,7 +82,7 @@
     "Shake The Snow Globe": 24,
     "Taylor Swift Compilation": 28,
     "The Greatest Show": 32,
-    "9 to 5": 26,
+    "9 to 5": 27,
     "Magic": 27,
     "Dont stop the santa man": 34,
     "What Christmas Means to Me": 22,
@@ -102,7 +102,7 @@
     "Don't Start Now": 18,
     "Shut Up and Dance": 18,
     "John William Mashup": 14,
-    "Best of Wicked Part 1 Medley - Final": 19,
+    "Best of Wicked Part 1 Medley - Final": 20,
     "Queen Mashup": 19,
     "Danger Zone": 23,
     "Lets Groove": 17,
@@ -1778,7 +1778,9 @@
       "What Christmas Means to Me": 1,
       "Lets Groove": 1,
       "Cold Heart (PNAU Remix)": 1,
-      "Shut Up and Dance": 1
+      "Shut Up and Dance": 1,
+      "9 to 5": 1,
+      "Best of Wicked Part 1 Medley - Final": 1
      },
      "totalRequests": 20
     }
