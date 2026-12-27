@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-27T01:29:51Z",
+ "updated": "2026-12-27T01:40:06Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
     "Feliz Navidad": 22,
-    "All I Want for Christmas Is You": 27,
+    "All I Want for Christmas Is You": 28,
     "Taylor Swift Compilation": 13,
     "Dance Mode": 36,
     "disney mashup": 11,
@@ -23,7 +23,7 @@
     "Danger Zone": 11,
     "do_you_want_to_build_a_snowman": 13,
     "some_things_never_change": 6,
-    "Gangnam Style": 8,
+    "Gangnam Style": 9,
     "John William Mashup": 6,
     "Pirates": 10,
     "Believer": 14,
@@ -51,7 +51,7 @@
     "Lets Groove": 1,
     "It's Beginning To Look a Lot Like Christmas": 5,
     "You Make It Feel Like Christmas": 3,
-    "The Christmas Song": 3,
+    "The Christmas Song": 4,
     "frozen_heart": 1,
     "What Christmas Means to Me": 2,
     "Christmas Can can": 1,
@@ -65,8 +65,8 @@
     "How Far I'll Go from Moana": 31,
     "KPOP Demon Hunters": 68,
     "Feliz Navidad": 40,
-    "All I Want for Christmas Is You": 48,
-    "PSA_Santa": 369,
+    "All I Want for Christmas Is You": 49,
+    "PSA_Santa": 370,
     "Little Drummer Boy": 25,
     "Santa Shark": 36,
     "Best of Frozen v2": 17,
@@ -92,7 +92,7 @@
     "Step Into Christmas": 28,
     "Sounding Joy": 21,
     "Kid On Christmas (Innovative Version)": 33,
-    "The Christmas Song": 28,
+    "The Christmas Song": 29,
     "It's Beginning To Look a Lot Like Christmas": 29,
     "Light Of Christmas": 25,
     "Noel (He Is Born)": 20,
@@ -109,7 +109,7 @@
     "Believer": 22,
     "Christmas Eve Sarajevo": 24,
     "Best of Michael Jackson": 24,
-    "Gangnam Style": 20,
+    "Gangnam Style": 21,
     "Fireflies": 18,
     "let_it_go": 32,
     "Best of Star Wars Medley": 21,
@@ -123,7 +123,7 @@
     "into_the_unknown": 23,
     "Santa Claus Is Comin' to Town": 4
    },
-   "totalRequests": 455,
+   "totalRequests": 458,
    "nights": {
     "2026-11-28": {
      "requests": {
@@ -1709,7 +1709,7 @@
     },
     "2026-12-26": {
      "requests": {
-      "All I Want for Christmas Is You": 1,
+      "All I Want for Christmas Is You": 2,
       "John William Mashup": 1,
       "Candy Cane Lane": 2,
       "Merry Christmas": 1,
@@ -1722,14 +1722,16 @@
       "Best of Michael Jackson": 1,
       "Feliz Navidad": 1,
       "Little Drummer Boy": 1,
-      "Santa Claus Is Comin' to Town": 1
+      "Santa Claus Is Comin' to Town": 1,
+      "The Christmas Song": 1,
+      "Gangnam Style": 1
      },
      "plays": {
       "frozen_heart": 2,
       "do_you_want_to_build_a_snowman": 2,
       "in_summer": 2,
       "let_it_go": 2,
-      "PSA_Santa": 13,
+      "PSA_Santa": 14,
       "some_things_never_change": 2,
       "into_the_unknown": 2,
       "show_yourself": 2,
@@ -1759,7 +1761,7 @@
       "December": 1,
       "Little Drummer Boy": 2,
       "Christmas Can can": 1,
-      "All I Want for Christmas Is You": 2,
+      "All I Want for Christmas Is You": 3,
       "Sleigh Ride": 1,
       "Santa Claus Is Comin' to Town": 2,
       "Dont stop the santa man": 1,
@@ -1767,9 +1769,11 @@
       "Taylor Swift Compilation": 1,
       "Danger Zone": 1,
       "Best of Michael Jackson": 1,
-      "Feliz Navidad": 1
+      "Feliz Navidad": 1,
+      "The Christmas Song": 1,
+      "Gangnam Style": 1
      },
-     "totalRequests": 15
+     "totalRequests": 18
     }
    }
   }
