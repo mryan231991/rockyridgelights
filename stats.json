@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T23:57:57Z",
+ "updated": "2026-12-27T00:08:00Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -65,13 +65,13 @@
     "KPOP Demon Hunters": 67,
     "Feliz Navidad": 39,
     "All I Want for Christmas Is You": 46,
-    "PSA_Santa": 363,
+    "PSA_Santa": 364,
     "Little Drummer Boy": 24,
     "Santa Shark": 36,
     "Best of Frozen v2": 17,
     "disney mashup": 34,
     "You're Welcome": 36,
-    "The Polar Express": 58,
+    "The Polar Express": 59,
     "Hot Chocolate": 55,
     "Encanto Compilation": 39,
     "Dance Mode": 68,
@@ -96,7 +96,7 @@
     "Light Of Christmas": 25,
     "Noel (He Is Born)": 20,
     "You Make It Feel Like Christmas": 24,
-    "Christmas Can can": 20,
+    "Christmas Can can": 21,
     "Uptown Funk": 24,
     "Don't Start Now": 18,
     "Shut Up and Dance": 17,
@@ -1713,7 +1713,7 @@
       "do_you_want_to_build_a_snowman": 2,
       "in_summer": 2,
       "let_it_go": 2,
-      "PSA_Santa": 7,
+      "PSA_Santa": 8,
       "some_things_never_change": 2,
       "into_the_unknown": 2,
       "show_yourself": 2,
@@ -1723,7 +1723,7 @@
       "How Far I'll Go from Moana": 1,
       "KPOP Demon Hunters": 1,
       "Santa Shark": 1,
-      "The Polar Express": 1,
+      "The Polar Express": 2,
       "You're Welcome": 1,
       "disney mashup": 1,
       "Pirates": 1,
@@ -1741,7 +1741,8 @@
       "Magic": 1,
       "It's Beginning To Look a Lot Like Christmas": 1,
       "December": 1,
-      "Little Drummer Boy": 1
+      "Little Drummer Boy": 1,
+      "Christmas Can can": 1
      },
      "totalRequests": 0
     }
