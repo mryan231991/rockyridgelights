@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T01:10:33Z",
+ "updated": "2026-12-28T01:20:47Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -80,7 +80,7 @@
     "Pirates": 36,
     "Rudolph The Red-Nosed Reindeer": 42,
     "Sleigh Ride": 25,
-    "Shake The Snow Globe": 24,
+    "Shake The Snow Globe": 25,
     "Taylor Swift Compilation": 28,
     "The Greatest Show": 34,
     "9 to 5": 27,
@@ -94,7 +94,7 @@
     "Sounding Joy": 22,
     "Kid On Christmas (Innovative Version)": 34,
     "The Christmas Song": 31,
-    "It's Beginning To Look a Lot Like Christmas": 29,
+    "It's Beginning To Look a Lot Like Christmas": 30,
     "Light Of Christmas": 26,
     "Noel (He Is Born)": 20,
     "You Make It Feel Like Christmas": 26,
@@ -122,7 +122,7 @@
     "show_yourself": 24,
     "frozen_heart": 27,
     "into_the_unknown": 25,
-    "Santa Claus Is Comin' to Town": 4,
+    "Santa Claus Is Comin' to Town": 5,
     "Jing Jing Jing": 2
    },
    "totalRequests": 475,
@@ -1849,7 +1849,10 @@
       "Believer": 1,
       "Sounding Joy": 1,
       "You Make It Feel Like Christmas": 1,
-      "Light Of Christmas": 1
+      "Light Of Christmas": 1,
+      "It's Beginning To Look a Lot Like Christmas": 1,
+      "Santa Claus Is Comin' to Town": 1,
+      "Shake The Snow Globe": 1
      },
      "totalRequests": 15
     }
