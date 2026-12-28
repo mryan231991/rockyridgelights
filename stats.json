@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T22:15:40Z",
+ "updated": "2026-12-28T22:25:56Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -39,14 +39,14 @@
     "Don't Start Now": 5,
     "in_summer": 2,
     "show_yourself": 1,
-    "Rudolph The Red-Nosed Reindeer": 18,
+    "Rudolph The Red-Nosed Reindeer": 19,
     "Cold Heart (PNAU Remix)": 3,
     "Best of Wicked Part 1 Medley - Final": 7,
     "Fireflies": 6,
     "Kid On Christmas (Innovative Version)": 6,
     "Step Into Christmas": 3,
     "Sleigh Ride": 3,
-    "Encanto Compilation": 7,
+    "Encanto Compilation": 8,
     "Queen Mashup": 5,
     "Lets Groove": 1,
     "It's Beginning To Look a Lot Like Christmas": 5,
@@ -75,10 +75,10 @@
     "You're Welcome": 37,
     "The Polar Express": 61,
     "Hot Chocolate": 57,
-    "Encanto Compilation": 42,
+    "Encanto Compilation": 43,
     "Dance Mode": 71,
     "Pirates": 36,
-    "Rudolph The Red-Nosed Reindeer": 43,
+    "Rudolph The Red-Nosed Reindeer": 44,
     "Sleigh Ride": 26,
     "Shake The Snow Globe": 25,
     "Taylor Swift Compilation": 28,
@@ -125,7 +125,7 @@
     "Santa Claus Is Comin' to Town": 5,
     "Jing Jing Jing": 2
    },
-   "totalRequests": 478,
+   "totalRequests": 480,
    "nights": {
     "2026-11-28": {
      "requests": {
@@ -1870,7 +1870,9 @@
      "requests": {
       "All I Want for Christmas Is You": 1,
       "KPOP Demon Hunters": 1,
-      "Don't Start Now": 1
+      "Don't Start Now": 1,
+      "Rudolph The Red-Nosed Reindeer": 1,
+      "Encanto Compilation": 1
      },
      "plays": {
       "frozen_heart": 1,
@@ -1880,9 +1882,11 @@
       "All I Want for Christmas Is You": 1,
       "KPOP Demon Hunters": 1,
       "PSA_Santa": 1,
-      "Don't Start Now": 1
+      "Don't Start Now": 1,
+      "Rudolph The Red-Nosed Reindeer": 1,
+      "Encanto Compilation": 1
      },
-     "totalRequests": 3
+     "totalRequests": 5
     }
    }
   }
