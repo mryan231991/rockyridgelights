@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T00:19:20Z",
+ "updated": "2026-12-28T00:29:35Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -8,7 +8,7 @@
     "Taylor Swift Compilation": 13,
     "Dance Mode": 37,
     "disney mashup": 11,
-    "The Greatest Show": 17,
+    "The Greatest Show": 18,
     "You're Welcome": 9,
     "Best of Frozen v2": 3,
     "9 to 5": 15,
@@ -34,7 +34,7 @@
     "Shake The Snow Globe": 3,
     "Christmas Eve Sarajevo": 7,
     "Shut Up and Dance": 3,
-    "Magic": 3,
+    "Magic": 4,
     "Candy Cane Lane": 11,
     "Don't Start Now": 4,
     "in_summer": 2,
@@ -67,7 +67,7 @@
     "KPOP Demon Hunters": 70,
     "Feliz Navidad": 41,
     "All I Want for Christmas Is You": 50,
-    "PSA_Santa": 385,
+    "PSA_Santa": 386,
     "Little Drummer Boy": 25,
     "Santa Shark": 37,
     "Best of Frozen v2": 17,
@@ -82,9 +82,9 @@
     "Sleigh Ride": 25,
     "Shake The Snow Globe": 24,
     "Taylor Swift Compilation": 28,
-    "The Greatest Show": 33,
+    "The Greatest Show": 34,
     "9 to 5": 27,
-    "Magic": 27,
+    "Magic": 28,
     "Dont stop the santa man": 34,
     "What Christmas Means to Me": 22,
     "Merry Christmas": 30,
@@ -125,7 +125,7 @@
     "Santa Claus Is Comin' to Town": 4,
     "Jing Jing Jing": 1
    },
-   "totalRequests": 470,
+   "totalRequests": 472,
    "nights": {
     "2026-11-28": {
      "requests": {
@@ -1800,14 +1800,16 @@
       "December": 1,
       "Dance Mode": 1,
       "Rudolph The Red-Nosed Reindeer": 1,
-      "Best of Wicked Part 1 Medley - Final": 1
+      "Best of Wicked Part 1 Medley - Final": 1,
+      "Magic": 1,
+      "The Greatest Show": 1
      },
      "plays": {
       "frozen_heart": 2,
       "do_you_want_to_build_a_snowman": 2,
       "in_summer": 2,
       "let_it_go": 2,
-      "PSA_Santa": 9,
+      "PSA_Santa": 10,
       "some_things_never_change": 2,
       "into_the_unknown": 2,
       "show_yourself": 2,
@@ -1836,9 +1838,11 @@
       "Merry Christmas": 1,
       "Christmas Can can": 1,
       "Candy Cane Lane": 1,
-      "Best of Wicked Part 1 Medley - Final": 1
+      "Best of Wicked Part 1 Medley - Final": 1,
+      "Magic": 1,
+      "The Greatest Show": 1
      },
-     "totalRequests": 10
+     "totalRequests": 12
     }
    }
   }
