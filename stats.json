@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T00:39:49Z",
+ "updated": "2026-12-28T00:50:03Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -26,7 +26,7 @@
     "Gangnam Style": 10,
     "John William Mashup": 7,
     "Pirates": 11,
-    "Believer": 14,
+    "Believer": 15,
     "KPOP Demon Hunters": 32,
     "Uptown Funk": 9,
     "How Far I'll Go from Moana": 6,
@@ -67,7 +67,7 @@
     "KPOP Demon Hunters": 70,
     "Feliz Navidad": 41,
     "All I Want for Christmas Is You": 50,
-    "PSA_Santa": 386,
+    "PSA_Santa": 387,
     "Little Drummer Boy": 25,
     "Santa Shark": 37,
     "Best of Frozen v2": 17,
@@ -91,13 +91,13 @@
     "December": 26,
     "Candy Cane Lane": 35,
     "Step Into Christmas": 29,
-    "Sounding Joy": 21,
+    "Sounding Joy": 22,
     "Kid On Christmas (Innovative Version)": 34,
     "The Christmas Song": 31,
     "It's Beginning To Look a Lot Like Christmas": 29,
     "Light Of Christmas": 25,
     "Noel (He Is Born)": 20,
-    "You Make It Feel Like Christmas": 25,
+    "You Make It Feel Like Christmas": 26,
     "Christmas Can can": 22,
     "Uptown Funk": 25,
     "Don't Start Now": 18,
@@ -107,7 +107,7 @@
     "Queen Mashup": 20,
     "Danger Zone": 23,
     "Lets Groove": 17,
-    "Believer": 23,
+    "Believer": 24,
     "Christmas Eve Sarajevo": 27,
     "Best of Michael Jackson": 25,
     "Gangnam Style": 23,
@@ -125,7 +125,7 @@
     "Santa Claus Is Comin' to Town": 4,
     "Jing Jing Jing": 1
    },
-   "totalRequests": 474,
+   "totalRequests": 475,
    "nights": {
     "2026-11-28": {
      "requests": {
@@ -1804,14 +1804,15 @@
       "Magic": 1,
       "The Greatest Show": 1,
       "What Christmas Means to Me": 1,
-      "Gangnam Style": 1
+      "Gangnam Style": 1,
+      "Believer": 1
      },
      "plays": {
       "frozen_heart": 2,
       "do_you_want_to_build_a_snowman": 2,
       "in_summer": 2,
       "let_it_go": 2,
-      "PSA_Santa": 10,
+      "PSA_Santa": 11,
       "some_things_never_change": 2,
       "into_the_unknown": 2,
       "show_yourself": 2,
@@ -1844,9 +1845,12 @@
       "Magic": 1,
       "The Greatest Show": 1,
       "What Christmas Means to Me": 1,
-      "Gangnam Style": 1
+      "Gangnam Style": 1,
+      "Believer": 1,
+      "Sounding Joy": 1,
+      "You Make It Feel Like Christmas": 1
      },
-     "totalRequests": 14
+     "totalRequests": 15
     }
    }
   }
