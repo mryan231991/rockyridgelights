@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T02:01:46Z",
+ "updated": "2026-12-28T02:12:01Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -64,10 +64,10 @@
    },
    "plays": {
     "How Far I'll Go from Moana": 32,
-    "KPOP Demon Hunters": 70,
+    "KPOP Demon Hunters": 71,
     "Feliz Navidad": 42,
     "All I Want for Christmas Is You": 50,
-    "PSA_Santa": 392,
+    "PSA_Santa": 393,
     "Little Drummer Boy": 26,
     "Santa Shark": 37,
     "Best of Frozen v2": 17,
@@ -107,7 +107,7 @@
     "Queen Mashup": 20,
     "Danger Zone": 23,
     "Lets Groove": 17,
-    "Believer": 24,
+    "Believer": 25,
     "Christmas Eve Sarajevo": 27,
     "Best of Michael Jackson": 25,
     "Gangnam Style": 23,
@@ -1812,7 +1812,7 @@
       "do_you_want_to_build_a_snowman": 2,
       "in_summer": 2,
       "let_it_go": 2,
-      "PSA_Santa": 16,
+      "PSA_Santa": 17,
       "some_things_never_change": 2,
       "into_the_unknown": 2,
       "show_yourself": 2,
@@ -1820,7 +1820,7 @@
       "Encanto Compilation": 2,
       "Hot Chocolate": 2,
       "How Far I'll Go from Moana": 1,
-      "KPOP Demon Hunters": 1,
+      "KPOP Demon Hunters": 2,
       "Santa Shark": 1,
       "The Polar Express": 2,
       "You're Welcome": 1,
@@ -1846,7 +1846,7 @@
       "The Greatest Show": 1,
       "What Christmas Means to Me": 2,
       "Gangnam Style": 1,
-      "Believer": 1,
+      "Believer": 2,
       "Sounding Joy": 1,
       "You Make It Feel Like Christmas": 1,
       "Light Of Christmas": 2,
