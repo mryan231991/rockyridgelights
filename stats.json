@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-28T03:03:18Z",
+ "updated": "2026-12-28T22:05:25Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
     "Feliz Navidad": 22,
-    "All I Want for Christmas Is You": 28,
+    "All I Want for Christmas Is You": 29,
     "Taylor Swift Compilation": 13,
     "Dance Mode": 37,
     "disney mashup": 11,
@@ -66,7 +66,7 @@
     "How Far I'll Go from Moana": 32,
     "KPOP Demon Hunters": 71,
     "Feliz Navidad": 42,
-    "All I Want for Christmas Is You": 50,
+    "All I Want for Christmas Is You": 51,
     "PSA_Santa": 396,
     "Little Drummer Boy": 26,
     "Santa Shark": 37,
@@ -112,20 +112,20 @@
     "Best of Michael Jackson": 25,
     "Gangnam Style": 24,
     "Fireflies": 20,
-    "let_it_go": 34,
+    "let_it_go": 35,
     "Best of Star Wars Medley": 24,
     "Cold Heart (PNAU Remix)": 19,
-    "do_you_want_to_build_a_snowman": 37,
+    "do_you_want_to_build_a_snowman": 38,
     "some_things_never_change": 30,
     "when_i_am_older": 5,
-    "in_summer": 27,
+    "in_summer": 28,
     "show_yourself": 24,
-    "frozen_heart": 27,
+    "frozen_heart": 28,
     "into_the_unknown": 25,
     "Santa Claus Is Comin' to Town": 5,
     "Jing Jing Jing": 2
    },
-   "totalRequests": 475,
+   "totalRequests": 476,
    "nights": {
     "2026-11-28": {
      "requests": {
@@ -1865,6 +1865,19 @@
       "Queen Mashup": 1
      },
      "totalRequests": 15
+    },
+    "2026-12-28": {
+     "requests": {
+      "All I Want for Christmas Is You": 1
+     },
+     "plays": {
+      "frozen_heart": 1,
+      "do_you_want_to_build_a_snowman": 1,
+      "in_summer": 1,
+      "let_it_go": 1,
+      "All I Want for Christmas Is You": 1
+     },
+     "totalRequests": 1
     }
    }
   }
