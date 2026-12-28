@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T01:20:47Z",
+ "updated": "2026-12-28T01:31:02Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -65,10 +65,10 @@
    "plays": {
     "How Far I'll Go from Moana": 32,
     "KPOP Demon Hunters": 70,
-    "Feliz Navidad": 41,
+    "Feliz Navidad": 42,
     "All I Want for Christmas Is You": 50,
-    "PSA_Santa": 389,
-    "Little Drummer Boy": 25,
+    "PSA_Santa": 390,
+    "Little Drummer Boy": 26,
     "Santa Shark": 37,
     "Best of Frozen v2": 17,
     "disney mashup": 35,
@@ -85,7 +85,7 @@
     "The Greatest Show": 34,
     "9 to 5": 27,
     "Magic": 29,
-    "Dont stop the santa man": 34,
+    "Dont stop the santa man": 35,
     "What Christmas Means to Me": 24,
     "Merry Christmas": 30,
     "December": 26,
@@ -1812,7 +1812,7 @@
       "do_you_want_to_build_a_snowman": 2,
       "in_summer": 2,
       "let_it_go": 2,
-      "PSA_Santa": 13,
+      "PSA_Santa": 14,
       "some_things_never_change": 2,
       "into_the_unknown": 2,
       "show_yourself": 2,
@@ -1852,7 +1852,10 @@
       "Light Of Christmas": 1,
       "It's Beginning To Look a Lot Like Christmas": 1,
       "Santa Claus Is Comin' to Town": 1,
-      "Shake The Snow Globe": 1
+      "Shake The Snow Globe": 1,
+      "Feliz Navidad": 1,
+      "Dont stop the santa man": 1,
+      "Little Drummer Boy": 1
      },
      "totalRequests": 15
     }
