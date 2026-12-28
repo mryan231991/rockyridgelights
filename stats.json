@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T02:32:31Z",
+ "updated": "2026-12-28T02:42:45Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -67,7 +67,7 @@
     "KPOP Demon Hunters": 71,
     "Feliz Navidad": 42,
     "All I Want for Christmas Is You": 50,
-    "PSA_Santa": 394,
+    "PSA_Santa": 395,
     "Little Drummer Boy": 26,
     "Santa Shark": 37,
     "Best of Frozen v2": 17,
@@ -105,8 +105,8 @@
     "John William Mashup": 15,
     "Best of Wicked Part 1 Medley - Final": 22,
     "Queen Mashup": 20,
-    "Danger Zone": 23,
-    "Lets Groove": 17,
+    "Danger Zone": 24,
+    "Lets Groove": 18,
     "Believer": 25,
     "Christmas Eve Sarajevo": 27,
     "Best of Michael Jackson": 25,
@@ -114,7 +114,7 @@
     "Fireflies": 20,
     "let_it_go": 34,
     "Best of Star Wars Medley": 24,
-    "Cold Heart (PNAU Remix)": 18,
+    "Cold Heart (PNAU Remix)": 19,
     "do_you_want_to_build_a_snowman": 37,
     "some_things_never_change": 30,
     "when_i_am_older": 5,
@@ -1812,7 +1812,7 @@
       "do_you_want_to_build_a_snowman": 2,
       "in_summer": 2,
       "let_it_go": 2,
-      "PSA_Santa": 18,
+      "PSA_Santa": 19,
       "some_things_never_change": 2,
       "into_the_unknown": 2,
       "show_yourself": 2,
@@ -1858,7 +1858,10 @@
       "Little Drummer Boy": 1,
       "Noel (He Is Born)": 1,
       "Don't Start Now": 1,
-      "Shut Up and Dance": 1
+      "Shut Up and Dance": 1,
+      "Lets Groove": 1,
+      "Danger Zone": 1,
+      "Cold Heart (PNAU Remix)": 1
      },
      "totalRequests": 15
     }
