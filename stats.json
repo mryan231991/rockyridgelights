@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T22:05:25Z",
+ "updated": "2026-12-28T22:15:40Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -27,7 +27,7 @@
     "John William Mashup": 7,
     "Pirates": 11,
     "Believer": 15,
-    "KPOP Demon Hunters": 32,
+    "KPOP Demon Hunters": 33,
     "Uptown Funk": 9,
     "How Far I'll Go from Moana": 6,
     "when_i_am_older": 5,
@@ -36,7 +36,7 @@
     "Shut Up and Dance": 3,
     "Magic": 4,
     "Candy Cane Lane": 11,
-    "Don't Start Now": 4,
+    "Don't Start Now": 5,
     "in_summer": 2,
     "show_yourself": 1,
     "Rudolph The Red-Nosed Reindeer": 18,
@@ -64,10 +64,10 @@
    },
    "plays": {
     "How Far I'll Go from Moana": 32,
-    "KPOP Demon Hunters": 71,
+    "KPOP Demon Hunters": 72,
     "Feliz Navidad": 42,
     "All I Want for Christmas Is You": 51,
-    "PSA_Santa": 396,
+    "PSA_Santa": 397,
     "Little Drummer Boy": 26,
     "Santa Shark": 37,
     "Best of Frozen v2": 17,
@@ -100,7 +100,7 @@
     "You Make It Feel Like Christmas": 26,
     "Christmas Can can": 22,
     "Uptown Funk": 25,
-    "Don't Start Now": 19,
+    "Don't Start Now": 20,
     "Shut Up and Dance": 19,
     "John William Mashup": 16,
     "Best of Wicked Part 1 Medley - Final": 22,
@@ -125,7 +125,7 @@
     "Santa Claus Is Comin' to Town": 5,
     "Jing Jing Jing": 2
    },
-   "totalRequests": 476,
+   "totalRequests": 478,
    "nights": {
     "2026-11-28": {
      "requests": {
@@ -1868,16 +1868,21 @@
     },
     "2026-12-28": {
      "requests": {
-      "All I Want for Christmas Is You": 1
+      "All I Want for Christmas Is You": 1,
+      "KPOP Demon Hunters": 1,
+      "Don't Start Now": 1
      },
      "plays": {
       "frozen_heart": 1,
       "do_you_want_to_build_a_snowman": 1,
       "in_summer": 1,
       "let_it_go": 1,
-      "All I Want for Christmas Is You": 1
+      "All I Want for Christmas Is You": 1,
+      "KPOP Demon Hunters": 1,
+      "PSA_Santa": 1,
+      "Don't Start Now": 1
      },
-     "totalRequests": 1
+     "totalRequests": 3
     }
    }
   }
