@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T00:29:35Z",
+ "updated": "2026-12-28T00:39:49Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -23,7 +23,7 @@
     "Danger Zone": 11,
     "do_you_want_to_build_a_snowman": 13,
     "some_things_never_change": 6,
-    "Gangnam Style": 9,
+    "Gangnam Style": 10,
     "John William Mashup": 7,
     "Pirates": 11,
     "Believer": 14,
@@ -53,7 +53,7 @@
     "You Make It Feel Like Christmas": 3,
     "The Christmas Song": 4,
     "frozen_heart": 1,
-    "What Christmas Means to Me": 2,
+    "What Christmas Means to Me": 3,
     "Christmas Can can": 1,
     "into_the_unknown": 2,
     "Merry Christmas": 3,
@@ -86,7 +86,7 @@
     "9 to 5": 27,
     "Magic": 28,
     "Dont stop the santa man": 34,
-    "What Christmas Means to Me": 22,
+    "What Christmas Means to Me": 23,
     "Merry Christmas": 30,
     "December": 26,
     "Candy Cane Lane": 35,
@@ -110,7 +110,7 @@
     "Believer": 23,
     "Christmas Eve Sarajevo": 27,
     "Best of Michael Jackson": 25,
-    "Gangnam Style": 22,
+    "Gangnam Style": 23,
     "Fireflies": 19,
     "let_it_go": 34,
     "Best of Star Wars Medley": 23,
@@ -125,7 +125,7 @@
     "Santa Claus Is Comin' to Town": 4,
     "Jing Jing Jing": 1
    },
-   "totalRequests": 472,
+   "totalRequests": 474,
    "nights": {
     "2026-11-28": {
      "requests": {
@@ -1802,7 +1802,9 @@
       "Rudolph The Red-Nosed Reindeer": 1,
       "Best of Wicked Part 1 Medley - Final": 1,
       "Magic": 1,
-      "The Greatest Show": 1
+      "The Greatest Show": 1,
+      "What Christmas Means to Me": 1,
+      "Gangnam Style": 1
      },
      "plays": {
       "frozen_heart": 2,
@@ -1840,9 +1842,11 @@
       "Candy Cane Lane": 1,
       "Best of Wicked Part 1 Medley - Final": 1,
       "Magic": 1,
-      "The Greatest Show": 1
+      "The Greatest Show": 1,
+      "What Christmas Means to Me": 1,
+      "Gangnam Style": 1
      },
-     "totalRequests": 12
+     "totalRequests": 14
     }
    }
   }
