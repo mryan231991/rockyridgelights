@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T01:31:02Z",
+ "updated": "2026-12-28T01:41:17Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -67,7 +67,7 @@
     "KPOP Demon Hunters": 70,
     "Feliz Navidad": 42,
     "All I Want for Christmas Is You": 50,
-    "PSA_Santa": 390,
+    "PSA_Santa": 391,
     "Little Drummer Boy": 26,
     "Santa Shark": 37,
     "Best of Frozen v2": 17,
@@ -84,7 +84,7 @@
     "Taylor Swift Compilation": 28,
     "The Greatest Show": 34,
     "9 to 5": 27,
-    "Magic": 29,
+    "Magic": 30,
     "Dont stop the santa man": 35,
     "What Christmas Means to Me": 24,
     "Merry Christmas": 30,
@@ -96,7 +96,7 @@
     "The Christmas Song": 31,
     "It's Beginning To Look a Lot Like Christmas": 30,
     "Light Of Christmas": 26,
-    "Noel (He Is Born)": 20,
+    "Noel (He Is Born)": 21,
     "You Make It Feel Like Christmas": 26,
     "Christmas Can can": 22,
     "Uptown Funk": 25,
@@ -1812,7 +1812,7 @@
       "do_you_want_to_build_a_snowman": 2,
       "in_summer": 2,
       "let_it_go": 2,
-      "PSA_Santa": 14,
+      "PSA_Santa": 15,
       "some_things_never_change": 2,
       "into_the_unknown": 2,
       "show_yourself": 2,
@@ -1842,7 +1842,7 @@
       "Christmas Can can": 1,
       "Candy Cane Lane": 1,
       "Best of Wicked Part 1 Medley - Final": 1,
-      "Magic": 2,
+      "Magic": 3,
       "The Greatest Show": 1,
       "What Christmas Means to Me": 2,
       "Gangnam Style": 1,
@@ -1855,7 +1855,8 @@
       "Shake The Snow Globe": 1,
       "Feliz Navidad": 1,
       "Dont stop the santa man": 1,
-      "Little Drummer Boy": 1
+      "Little Drummer Boy": 1,
+      "Noel (He Is Born)": 1
      },
      "totalRequests": 15
     }
