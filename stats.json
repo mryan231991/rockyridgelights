@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T23:27:11Z",
+ "updated": "2026-12-29T23:37:25Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -79,20 +79,20 @@
     "Dance Mode": 72,
     "Pirates": 37,
     "Rudolph The Red-Nosed Reindeer": 45,
-    "Sleigh Ride": 26,
+    "Sleigh Ride": 27,
     "Shake The Snow Globe": 25,
     "Taylor Swift Compilation": 29,
     "The Greatest Show": 35,
     "9 to 5": 27,
     "Magic": 31,
-    "Dont stop the santa man": 35,
+    "Dont stop the santa man": 36,
     "What Christmas Means to Me": 24,
     "Merry Christmas": 30,
     "December": 26,
     "Candy Cane Lane": 35,
     "Step Into Christmas": 31,
     "Sounding Joy": 22,
-    "Kid On Christmas (Innovative Version)": 34,
+    "Kid On Christmas (Innovative Version)": 35,
     "The Christmas Song": 32,
     "It's Beginning To Look a Lot Like Christmas": 30,
     "Light Of Christmas": 27,
@@ -1923,7 +1923,10 @@
       "Taylor Swift Compilation": 1,
       "Feliz Navidad": 1,
       "Noel (He Is Born)": 1,
-      "Step Into Christmas": 1
+      "Step Into Christmas": 1,
+      "Kid On Christmas (Innovative Version)": 1,
+      "Sleigh Ride": 1,
+      "Dont stop the santa man": 1
      },
      "totalRequests": 6
     }
