@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-29T22:56:27Z",
+ "updated": "2026-12-29T23:06:42Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
     "Feliz Navidad": 22,
     "All I Want for Christmas Is You": 29,
-    "Taylor Swift Compilation": 13,
+    "Taylor Swift Compilation": 14,
     "Dance Mode": 37,
     "disney mashup": 11,
     "The Greatest Show": 18,
@@ -27,7 +27,7 @@
     "John William Mashup": 7,
     "Pirates": 11,
     "Believer": 15,
-    "KPOP Demon Hunters": 33,
+    "KPOP Demon Hunters": 34,
     "Uptown Funk": 9,
     "How Far I'll Go from Moana": 6,
     "when_i_am_older": 5,
@@ -67,7 +67,7 @@
     "KPOP Demon Hunters": 73,
     "Feliz Navidad": 42,
     "All I Want for Christmas Is You": 51,
-    "PSA_Santa": 401,
+    "PSA_Santa": 403,
     "Little Drummer Boy": 26,
     "Santa Shark": 38,
     "Best of Frozen v2": 17,
@@ -81,10 +81,10 @@
     "Rudolph The Red-Nosed Reindeer": 45,
     "Sleigh Ride": 26,
     "Shake The Snow Globe": 25,
-    "Taylor Swift Compilation": 28,
+    "Taylor Swift Compilation": 29,
     "The Greatest Show": 35,
     "9 to 5": 27,
-    "Magic": 30,
+    "Magic": 31,
     "Dont stop the santa man": 35,
     "What Christmas Means to Me": 24,
     "Merry Christmas": 30,
@@ -112,11 +112,11 @@
     "Best of Michael Jackson": 25,
     "Gangnam Style": 24,
     "Fireflies": 20,
-    "let_it_go": 36,
+    "let_it_go": 37,
     "Best of Star Wars Medley": 24,
     "Cold Heart (PNAU Remix)": 19,
     "do_you_want_to_build_a_snowman": 40,
-    "some_things_never_change": 32,
+    "some_things_never_change": 33,
     "when_i_am_older": 5,
     "in_summer": 30,
     "show_yourself": 25,
@@ -125,7 +125,7 @@
     "Santa Claus Is Comin' to Town": 5,
     "Jing Jing Jing": 2
    },
-   "totalRequests": 483,
+   "totalRequests": 485,
    "nights": {
     "2026-11-28": {
      "requests": {
@@ -1893,15 +1893,17 @@
      "requests": {
       "Christmas Eve Sarajevo": 1,
       "Rudolph The Red-Nosed Reindeer": 1,
-      "The Polar Express": 1
+      "The Polar Express": 1,
+      "KPOP Demon Hunters": 1,
+      "Taylor Swift Compilation": 1
      },
      "plays": {
       "frozen_heart": 2,
       "do_you_want_to_build_a_snowman": 2,
       "in_summer": 2,
-      "let_it_go": 1,
-      "PSA_Santa": 3,
-      "some_things_never_change": 1,
+      "let_it_go": 2,
+      "PSA_Santa": 5,
+      "some_things_never_change": 2,
       "into_the_unknown": 1,
       "show_yourself": 1,
       "Dance Mode": 1,
@@ -1915,9 +1917,11 @@
       "disney mashup": 1,
       "Pirates": 1,
       "Christmas Eve Sarajevo": 1,
-      "Rudolph The Red-Nosed Reindeer": 1
+      "Rudolph The Red-Nosed Reindeer": 1,
+      "Magic": 1,
+      "Taylor Swift Compilation": 1
      },
-     "totalRequests": 3
+     "totalRequests": 5
     }
    }
   }
