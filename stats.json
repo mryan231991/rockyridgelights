@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T23:37:25Z",
+ "updated": "2026-12-29T23:47:40Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -67,7 +67,7 @@
     "KPOP Demon Hunters": 73,
     "Feliz Navidad": 43,
     "All I Want for Christmas Is You": 51,
-    "PSA_Santa": 405,
+    "PSA_Santa": 406,
     "Little Drummer Boy": 26,
     "Santa Shark": 38,
     "Best of Frozen v2": 17,
@@ -78,7 +78,7 @@
     "Encanto Compilation": 44,
     "Dance Mode": 72,
     "Pirates": 37,
-    "Rudolph The Red-Nosed Reindeer": 45,
+    "Rudolph The Red-Nosed Reindeer": 46,
     "Sleigh Ride": 27,
     "Shake The Snow Globe": 25,
     "Taylor Swift Compilation": 29,
@@ -95,9 +95,9 @@
     "Kid On Christmas (Innovative Version)": 35,
     "The Christmas Song": 32,
     "It's Beginning To Look a Lot Like Christmas": 30,
-    "Light Of Christmas": 27,
+    "Light Of Christmas": 28,
     "Noel (He Is Born)": 22,
-    "You Make It Feel Like Christmas": 26,
+    "You Make It Feel Like Christmas": 27,
     "Christmas Can can": 22,
     "Uptown Funk": 25,
     "Don't Start Now": 20,
@@ -122,7 +122,7 @@
     "show_yourself": 25,
     "frozen_heart": 30,
     "into_the_unknown": 26,
-    "Santa Claus Is Comin' to Town": 5,
+    "Santa Claus Is Comin' to Town": 6,
     "Jing Jing Jing": 2
    },
    "totalRequests": 486,
@@ -1903,7 +1903,7 @@
       "do_you_want_to_build_a_snowman": 2,
       "in_summer": 2,
       "let_it_go": 2,
-      "PSA_Santa": 7,
+      "PSA_Santa": 8,
       "some_things_never_change": 2,
       "into_the_unknown": 1,
       "show_yourself": 1,
@@ -1918,7 +1918,7 @@
       "disney mashup": 1,
       "Pirates": 1,
       "Christmas Eve Sarajevo": 2,
-      "Rudolph The Red-Nosed Reindeer": 1,
+      "Rudolph The Red-Nosed Reindeer": 2,
       "Magic": 1,
       "Taylor Swift Compilation": 1,
       "Feliz Navidad": 1,
@@ -1926,7 +1926,10 @@
       "Step Into Christmas": 1,
       "Kid On Christmas (Innovative Version)": 1,
       "Sleigh Ride": 1,
-      "Dont stop the santa man": 1
+      "Dont stop the santa man": 1,
+      "Light Of Christmas": 1,
+      "You Make It Feel Like Christmas": 1,
+      "Santa Claus Is Comin' to Town": 1
      },
      "totalRequests": 6
     }
