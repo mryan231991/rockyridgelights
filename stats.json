@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T23:16:56Z",
+ "updated": "2026-12-29T23:27:11Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -67,7 +67,7 @@
     "KPOP Demon Hunters": 73,
     "Feliz Navidad": 43,
     "All I Want for Christmas Is You": 51,
-    "PSA_Santa": 404,
+    "PSA_Santa": 405,
     "Little Drummer Boy": 26,
     "Santa Shark": 38,
     "Best of Frozen v2": 17,
@@ -90,7 +90,7 @@
     "Merry Christmas": 30,
     "December": 26,
     "Candy Cane Lane": 35,
-    "Step Into Christmas": 30,
+    "Step Into Christmas": 31,
     "Sounding Joy": 22,
     "Kid On Christmas (Innovative Version)": 34,
     "The Christmas Song": 32,
@@ -108,7 +108,7 @@
     "Danger Zone": 24,
     "Lets Groove": 18,
     "Believer": 25,
-    "Christmas Eve Sarajevo": 28,
+    "Christmas Eve Sarajevo": 29,
     "Best of Michael Jackson": 25,
     "Gangnam Style": 24,
     "Fireflies": 20,
@@ -1903,7 +1903,7 @@
       "do_you_want_to_build_a_snowman": 2,
       "in_summer": 2,
       "let_it_go": 2,
-      "PSA_Santa": 6,
+      "PSA_Santa": 7,
       "some_things_never_change": 2,
       "into_the_unknown": 1,
       "show_yourself": 1,
@@ -1917,12 +1917,13 @@
       "You're Welcome": 1,
       "disney mashup": 1,
       "Pirates": 1,
-      "Christmas Eve Sarajevo": 1,
+      "Christmas Eve Sarajevo": 2,
       "Rudolph The Red-Nosed Reindeer": 1,
       "Magic": 1,
       "Taylor Swift Compilation": 1,
       "Feliz Navidad": 1,
-      "Noel (He Is Born)": 1
+      "Noel (He Is Born)": 1,
+      "Step Into Christmas": 1
      },
      "totalRequests": 6
     }
