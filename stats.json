@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-29T23:06:42Z",
+ "updated": "2026-12-29T23:16:56Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
-    "Feliz Navidad": 22,
+    "Feliz Navidad": 23,
     "All I Want for Christmas Is You": 29,
     "Taylor Swift Compilation": 14,
     "Dance Mode": 37,
@@ -65,9 +65,9 @@
    "plays": {
     "How Far I'll Go from Moana": 33,
     "KPOP Demon Hunters": 73,
-    "Feliz Navidad": 42,
+    "Feliz Navidad": 43,
     "All I Want for Christmas Is You": 51,
-    "PSA_Santa": 403,
+    "PSA_Santa": 404,
     "Little Drummer Boy": 26,
     "Santa Shark": 38,
     "Best of Frozen v2": 17,
@@ -96,7 +96,7 @@
     "The Christmas Song": 32,
     "It's Beginning To Look a Lot Like Christmas": 30,
     "Light Of Christmas": 27,
-    "Noel (He Is Born)": 21,
+    "Noel (He Is Born)": 22,
     "You Make It Feel Like Christmas": 26,
     "Christmas Can can": 22,
     "Uptown Funk": 25,
@@ -125,7 +125,7 @@
     "Santa Claus Is Comin' to Town": 5,
     "Jing Jing Jing": 2
    },
-   "totalRequests": 485,
+   "totalRequests": 486,
    "nights": {
     "2026-11-28": {
      "requests": {
@@ -1895,14 +1895,15 @@
       "Rudolph The Red-Nosed Reindeer": 1,
       "The Polar Express": 1,
       "KPOP Demon Hunters": 1,
-      "Taylor Swift Compilation": 1
+      "Taylor Swift Compilation": 1,
+      "Feliz Navidad": 1
      },
      "plays": {
       "frozen_heart": 2,
       "do_you_want_to_build_a_snowman": 2,
       "in_summer": 2,
       "let_it_go": 2,
-      "PSA_Santa": 5,
+      "PSA_Santa": 6,
       "some_things_never_change": 2,
       "into_the_unknown": 1,
       "show_yourself": 1,
@@ -1919,9 +1920,11 @@
       "Christmas Eve Sarajevo": 1,
       "Rudolph The Red-Nosed Reindeer": 1,
       "Magic": 1,
-      "Taylor Swift Compilation": 1
+      "Taylor Swift Compilation": 1,
+      "Feliz Navidad": 1,
+      "Noel (He Is Born)": 1
      },
-     "totalRequests": 5
+     "totalRequests": 6
     }
    }
   }
