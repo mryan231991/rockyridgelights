@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T00:59:23Z",
+ "updated": "2026-12-30T01:09:39Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -21,7 +21,7 @@
     "Dont stop the santa man": 6,
     "Best of Star Wars Medley": 9,
     "Danger Zone": 11,
-    "do_you_want_to_build_a_snowman": 13,
+    "do_you_want_to_build_a_snowman": 14,
     "some_things_never_change": 6,
     "Gangnam Style": 10,
     "John William Mashup": 7,
@@ -46,7 +46,7 @@
     "Kid On Christmas (Innovative Version)": 6,
     "Step Into Christmas": 3,
     "Sleigh Ride": 3,
-    "Encanto Compilation": 8,
+    "Encanto Compilation": 9,
     "Queen Mashup": 5,
     "Lets Groove": 1,
     "It's Beginning To Look a Lot Like Christmas": 5,
@@ -75,7 +75,7 @@
     "You're Welcome": 38,
     "The Polar Express": 64,
     "Hot Chocolate": 59,
-    "Encanto Compilation": 44,
+    "Encanto Compilation": 45,
     "Dance Mode": 72,
     "Pirates": 37,
     "Rudolph The Red-Nosed Reindeer": 46,
@@ -99,7 +99,7 @@
     "Noel (He Is Born)": 22,
     "You Make It Feel Like Christmas": 27,
     "Christmas Can can": 22,
-    "Uptown Funk": 26,
+    "Uptown Funk": 27,
     "Don't Start Now": 21,
     "Shut Up and Dance": 19,
     "John William Mashup": 16,
@@ -115,7 +115,7 @@
     "let_it_go": 37,
     "Best of Star Wars Medley": 24,
     "Cold Heart (PNAU Remix)": 19,
-    "do_you_want_to_build_a_snowman": 40,
+    "do_you_want_to_build_a_snowman": 41,
     "some_things_never_change": 33,
     "when_i_am_older": 5,
     "in_summer": 30,
@@ -125,7 +125,7 @@
     "Santa Claus Is Comin' to Town": 6,
     "Jing Jing Jing": 3
    },
-   "totalRequests": 492,
+   "totalRequests": 494,
    "nights": {
     "2026-11-28": {
      "requests": {
@@ -1899,11 +1899,13 @@
       "Feliz Navidad": 1,
       "Santa Shark": 1,
       "Uptown Funk": 1,
-      "Don't Start Now": 1
+      "Don't Start Now": 1,
+      "do_you_want_to_build_a_snowman": 1,
+      "Encanto Compilation": 1
      },
      "plays": {
       "frozen_heart": 2,
-      "do_you_want_to_build_a_snowman": 2,
+      "do_you_want_to_build_a_snowman": 3,
       "in_summer": 2,
       "let_it_go": 2,
       "PSA_Santa": 13,
@@ -1911,7 +1913,7 @@
       "into_the_unknown": 1,
       "show_yourself": 1,
       "Dance Mode": 1,
-      "Encanto Compilation": 1,
+      "Encanto Compilation": 2,
       "Hot Chocolate": 2,
       "How Far I'll Go from Moana": 1,
       "KPOP Demon Hunters": 3,
@@ -1943,10 +1945,10 @@
       "Merry Christmas": 1,
       "Candy Cane Lane": 1,
       "It's Beginning To Look a Lot Like Christmas": 1,
-      "Uptown Funk": 1,
+      "Uptown Funk": 2,
       "Don't Start Now": 1
      },
-     "totalRequests": 12
+     "totalRequests": 14
     }
    }
   }
