@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T00:08:09Z",
+ "updated": "2026-12-30T00:18:23Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -80,7 +80,7 @@
     "Pirates": 37,
     "Rudolph The Red-Nosed Reindeer": 46,
     "Sleigh Ride": 27,
-    "Shake The Snow Globe": 25,
+    "Shake The Snow Globe": 26,
     "Taylor Swift Compilation": 29,
     "The Greatest Show": 35,
     "9 to 5": 27,
@@ -91,7 +91,7 @@
     "December": 27,
     "Candy Cane Lane": 35,
     "Step Into Christmas": 31,
-    "Sounding Joy": 22,
+    "Sounding Joy": 23,
     "Kid On Christmas (Innovative Version)": 35,
     "The Christmas Song": 33,
     "It's Beginning To Look a Lot Like Christmas": 30,
@@ -1934,7 +1934,9 @@
       "All I Want for Christmas Is You": 1,
       "December": 1,
       "The Christmas Song": 1,
-      "Little Drummer Boy": 1
+      "Little Drummer Boy": 1,
+      "Sounding Joy": 1,
+      "Shake The Snow Globe": 1
      },
      "totalRequests": 6
     }
