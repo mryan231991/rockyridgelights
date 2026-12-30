@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T23:47:39Z",
+ "updated": "2026-12-30T23:57:55Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -67,7 +67,7 @@
     "KPOP Demon Hunters": 77,
     "Feliz Navidad": 44,
     "All I Want for Christmas Is You": 52,
-    "PSA_Santa": 420,
+    "PSA_Santa": 421,
     "Little Drummer Boy": 28,
     "Santa Shark": 40,
     "Best of Frozen v2": 17,
@@ -87,8 +87,8 @@
     "Magic": 32,
     "Dont stop the santa man": 36,
     "What Christmas Means to Me": 25,
-    "Merry Christmas": 31,
-    "December": 27,
+    "Merry Christmas": 32,
+    "December": 28,
     "Candy Cane Lane": 37,
     "Step Into Christmas": 32,
     "Sounding Joy": 23,
@@ -108,7 +108,7 @@
     "Danger Zone": 25,
     "Lets Groove": 18,
     "Believer": 26,
-    "Christmas Eve Sarajevo": 29,
+    "Christmas Eve Sarajevo": 30,
     "Best of Michael Jackson": 25,
     "Gangnam Style": 24,
     "Fireflies": 21,
@@ -1965,7 +1965,7 @@
       "do_you_want_to_build_a_snowman": 2,
       "in_summer": 2,
       "let_it_go": 2,
-      "PSA_Santa": 6,
+      "PSA_Santa": 7,
       "some_things_never_change": 2,
       "into_the_unknown": 2,
       "show_yourself": 2,
@@ -1990,7 +1990,10 @@
       "Magic": 1,
       "Candy Cane Lane": 1,
       "Step Into Christmas": 1,
-      "It's Beginning To Look a Lot Like Christmas": 1
+      "It's Beginning To Look a Lot Like Christmas": 1,
+      "December": 1,
+      "Merry Christmas": 1,
+      "Christmas Eve Sarajevo": 1
      },
      "totalRequests": 0
     }
