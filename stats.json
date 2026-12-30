@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T00:28:39Z",
+ "updated": "2026-12-30T00:38:54Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -27,7 +27,7 @@
     "John William Mashup": 7,
     "Pirates": 11,
     "Believer": 15,
-    "KPOP Demon Hunters": 34,
+    "KPOP Demon Hunters": 35,
     "Uptown Funk": 9,
     "How Far I'll Go from Moana": 6,
     "when_i_am_older": 5,
@@ -64,10 +64,10 @@
    },
    "plays": {
     "How Far I'll Go from Moana": 33,
-    "KPOP Demon Hunters": 73,
+    "KPOP Demon Hunters": 74,
     "Feliz Navidad": 43,
     "All I Want for Christmas Is You": 52,
-    "PSA_Santa": 409,
+    "PSA_Santa": 410,
     "Little Drummer Boy": 27,
     "Santa Shark": 38,
     "Best of Frozen v2": 17,
@@ -94,7 +94,7 @@
     "Sounding Joy": 23,
     "Kid On Christmas (Innovative Version)": 35,
     "The Christmas Song": 33,
-    "It's Beginning To Look a Lot Like Christmas": 30,
+    "It's Beginning To Look a Lot Like Christmas": 31,
     "Light Of Christmas": 28,
     "Noel (He Is Born)": 22,
     "You Make It Feel Like Christmas": 27,
@@ -125,7 +125,7 @@
     "Santa Claus Is Comin' to Town": 6,
     "Jing Jing Jing": 3
    },
-   "totalRequests": 486,
+   "totalRequests": 487,
    "nights": {
     "2026-11-28": {
      "requests": {
@@ -1894,7 +1894,7 @@
       "Christmas Eve Sarajevo": 1,
       "Rudolph The Red-Nosed Reindeer": 1,
       "The Polar Express": 1,
-      "KPOP Demon Hunters": 1,
+      "KPOP Demon Hunters": 2,
       "Taylor Swift Compilation": 1,
       "Feliz Navidad": 1
      },
@@ -1903,7 +1903,7 @@
       "do_you_want_to_build_a_snowman": 2,
       "in_summer": 2,
       "let_it_go": 2,
-      "PSA_Santa": 11,
+      "PSA_Santa": 12,
       "some_things_never_change": 2,
       "into_the_unknown": 1,
       "show_yourself": 1,
@@ -1911,7 +1911,7 @@
       "Encanto Compilation": 1,
       "Hot Chocolate": 2,
       "How Far I'll Go from Moana": 1,
-      "KPOP Demon Hunters": 1,
+      "KPOP Demon Hunters": 2,
       "Santa Shark": 1,
       "The Polar Express": 3,
       "You're Welcome": 1,
@@ -1938,9 +1938,10 @@
       "Sounding Joy": 1,
       "Shake The Snow Globe": 1,
       "Merry Christmas": 1,
-      "Candy Cane Lane": 1
+      "Candy Cane Lane": 1,
+      "It's Beginning To Look a Lot Like Christmas": 1
      },
-     "totalRequests": 6
+     "totalRequests": 7
     }
    }
   }
