@@ -1,18 +1,18 @@
 {
- "updated": "2026-12-30T00:38:54Z",
+ "updated": "2026-12-30T00:49:09Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
     "Feliz Navidad": 23,
     "All I Want for Christmas Is You": 29,
-    "Taylor Swift Compilation": 14,
+    "Taylor Swift Compilation": 15,
     "Dance Mode": 37,
     "disney mashup": 11,
     "The Greatest Show": 18,
     "You're Welcome": 9,
     "Best of Frozen v2": 3,
     "9 to 5": 15,
-    "Santa Shark": 14,
+    "Santa Shark": 15,
     "Little Drummer Boy": 5,
     "Best of Michael Jackson": 11,
     "The Polar Express": 12,
@@ -67,9 +67,9 @@
     "KPOP Demon Hunters": 74,
     "Feliz Navidad": 43,
     "All I Want for Christmas Is You": 52,
-    "PSA_Santa": 410,
+    "PSA_Santa": 411,
     "Little Drummer Boy": 27,
-    "Santa Shark": 38,
+    "Santa Shark": 39,
     "Best of Frozen v2": 17,
     "disney mashup": 36,
     "You're Welcome": 38,
@@ -81,7 +81,7 @@
     "Rudolph The Red-Nosed Reindeer": 46,
     "Sleigh Ride": 27,
     "Shake The Snow Globe": 26,
-    "Taylor Swift Compilation": 29,
+    "Taylor Swift Compilation": 30,
     "The Greatest Show": 35,
     "9 to 5": 27,
     "Magic": 31,
@@ -125,7 +125,7 @@
     "Santa Claus Is Comin' to Town": 6,
     "Jing Jing Jing": 3
    },
-   "totalRequests": 487,
+   "totalRequests": 489,
    "nights": {
     "2026-11-28": {
      "requests": {
@@ -1895,15 +1895,16 @@
       "Rudolph The Red-Nosed Reindeer": 1,
       "The Polar Express": 1,
       "KPOP Demon Hunters": 2,
-      "Taylor Swift Compilation": 1,
-      "Feliz Navidad": 1
+      "Taylor Swift Compilation": 2,
+      "Feliz Navidad": 1,
+      "Santa Shark": 1
      },
      "plays": {
       "frozen_heart": 2,
       "do_you_want_to_build_a_snowman": 2,
       "in_summer": 2,
       "let_it_go": 2,
-      "PSA_Santa": 12,
+      "PSA_Santa": 13,
       "some_things_never_change": 2,
       "into_the_unknown": 1,
       "show_yourself": 1,
@@ -1912,7 +1913,7 @@
       "Hot Chocolate": 2,
       "How Far I'll Go from Moana": 1,
       "KPOP Demon Hunters": 2,
-      "Santa Shark": 1,
+      "Santa Shark": 2,
       "The Polar Express": 3,
       "You're Welcome": 1,
       "disney mashup": 1,
@@ -1920,7 +1921,7 @@
       "Christmas Eve Sarajevo": 2,
       "Rudolph The Red-Nosed Reindeer": 2,
       "Magic": 1,
-      "Taylor Swift Compilation": 1,
+      "Taylor Swift Compilation": 2,
       "Feliz Navidad": 1,
       "Noel (He Is Born)": 1,
       "Step Into Christmas": 1,
@@ -1941,7 +1942,7 @@
       "Candy Cane Lane": 1,
       "It's Beginning To Look a Lot Like Christmas": 1
      },
-     "totalRequests": 7
+     "totalRequests": 9
     }
    }
   }
