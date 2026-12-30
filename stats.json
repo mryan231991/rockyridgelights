@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T22:35:55Z",
+ "updated": "2026-12-30T22:46:10Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -67,17 +67,17 @@
     "KPOP Demon Hunters": 77,
     "Feliz Navidad": 43,
     "All I Want for Christmas Is You": 52,
-    "PSA_Santa": 416,
+    "PSA_Santa": 417,
     "Little Drummer Boy": 27,
     "Santa Shark": 40,
     "Best of Frozen v2": 17,
-    "disney mashup": 36,
-    "You're Welcome": 38,
+    "disney mashup": 37,
+    "You're Welcome": 39,
     "The Polar Express": 65,
     "Hot Chocolate": 60,
     "Encanto Compilation": 46,
     "Dance Mode": 73,
-    "Pirates": 37,
+    "Pirates": 38,
     "Rudolph The Red-Nosed Reindeer": 46,
     "Sleigh Ride": 27,
     "Shake The Snow Globe": 26,
@@ -120,7 +120,7 @@
     "when_i_am_older": 5,
     "in_summer": 31,
     "show_yourself": 26,
-    "frozen_heart": 31,
+    "frozen_heart": 32,
     "into_the_unknown": 27,
     "Santa Claus Is Comin' to Town": 6,
     "Jing Jing Jing": 3
@@ -1961,11 +1961,11 @@
     "2026-12-30": {
      "requests": {},
      "plays": {
-      "frozen_heart": 1,
+      "frozen_heart": 2,
       "do_you_want_to_build_a_snowman": 1,
       "in_summer": 1,
       "let_it_go": 1,
-      "PSA_Santa": 2,
+      "PSA_Santa": 3,
       "some_things_never_change": 1,
       "into_the_unknown": 1,
       "show_yourself": 1,
@@ -1975,7 +1975,10 @@
       "How Far I'll Go from Moana": 1,
       "KPOP Demon Hunters": 1,
       "Santa Shark": 1,
-      "The Polar Express": 1
+      "The Polar Express": 1,
+      "You're Welcome": 1,
+      "disney mashup": 1,
+      "Pirates": 1
      },
      "totalRequests": 0
     }
