@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T01:19:54Z",
+ "updated": "2026-12-30T01:30:08Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -67,7 +67,7 @@
     "KPOP Demon Hunters": 75,
     "Feliz Navidad": 43,
     "All I Want for Christmas Is You": 52,
-    "PSA_Santa": 411,
+    "PSA_Santa": 412,
     "Little Drummer Boy": 27,
     "Santa Shark": 39,
     "Best of Frozen v2": 17,
@@ -83,7 +83,7 @@
     "Shake The Snow Globe": 26,
     "Taylor Swift Compilation": 30,
     "The Greatest Show": 35,
-    "9 to 5": 27,
+    "9 to 5": 28,
     "Magic": 31,
     "Dont stop the santa man": 36,
     "What Christmas Means to Me": 24,
@@ -100,7 +100,7 @@
     "You Make It Feel Like Christmas": 27,
     "Christmas Can can": 22,
     "Uptown Funk": 27,
-    "Don't Start Now": 21,
+    "Don't Start Now": 22,
     "Shut Up and Dance": 19,
     "John William Mashup": 16,
     "Best of Wicked Part 1 Medley - Final": 23,
@@ -1908,7 +1908,7 @@
       "do_you_want_to_build_a_snowman": 3,
       "in_summer": 2,
       "let_it_go": 2,
-      "PSA_Santa": 13,
+      "PSA_Santa": 14,
       "some_things_never_change": 2,
       "into_the_unknown": 1,
       "show_yourself": 1,
@@ -1946,8 +1946,9 @@
       "Candy Cane Lane": 1,
       "It's Beginning To Look a Lot Like Christmas": 1,
       "Uptown Funk": 2,
-      "Don't Start Now": 1,
-      "Best of Wicked Part 1 Medley - Final": 1
+      "Don't Start Now": 2,
+      "Best of Wicked Part 1 Medley - Final": 1,
+      "9 to 5": 1
      },
      "totalRequests": 14
     }
