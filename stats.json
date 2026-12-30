@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T01:30:08Z",
+ "updated": "2026-12-30T01:40:23Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -67,7 +67,7 @@
     "KPOP Demon Hunters": 75,
     "Feliz Navidad": 43,
     "All I Want for Christmas Is You": 52,
-    "PSA_Santa": 412,
+    "PSA_Santa": 413,
     "Little Drummer Boy": 27,
     "Santa Shark": 39,
     "Best of Frozen v2": 17,
@@ -81,7 +81,7 @@
     "Rudolph The Red-Nosed Reindeer": 46,
     "Sleigh Ride": 27,
     "Shake The Snow Globe": 26,
-    "Taylor Swift Compilation": 30,
+    "Taylor Swift Compilation": 31,
     "The Greatest Show": 35,
     "9 to 5": 28,
     "Magic": 31,
@@ -111,10 +111,10 @@
     "Christmas Eve Sarajevo": 29,
     "Best of Michael Jackson": 25,
     "Gangnam Style": 24,
-    "Fireflies": 20,
+    "Fireflies": 21,
     "let_it_go": 37,
     "Best of Star Wars Medley": 24,
-    "Cold Heart (PNAU Remix)": 19,
+    "Cold Heart (PNAU Remix)": 20,
     "do_you_want_to_build_a_snowman": 41,
     "some_things_never_change": 33,
     "when_i_am_older": 5,
@@ -1908,7 +1908,7 @@
       "do_you_want_to_build_a_snowman": 3,
       "in_summer": 2,
       "let_it_go": 2,
-      "PSA_Santa": 14,
+      "PSA_Santa": 15,
       "some_things_never_change": 2,
       "into_the_unknown": 1,
       "show_yourself": 1,
@@ -1925,7 +1925,7 @@
       "Christmas Eve Sarajevo": 2,
       "Rudolph The Red-Nosed Reindeer": 2,
       "Magic": 1,
-      "Taylor Swift Compilation": 2,
+      "Taylor Swift Compilation": 3,
       "Feliz Navidad": 1,
       "Noel (He Is Born)": 1,
       "Step Into Christmas": 1,
@@ -1948,7 +1948,9 @@
       "Uptown Funk": 2,
       "Don't Start Now": 2,
       "Best of Wicked Part 1 Medley - Final": 1,
-      "9 to 5": 1
+      "9 to 5": 1,
+      "Cold Heart (PNAU Remix)": 1,
+      "Fireflies": 1
      },
      "totalRequests": 14
     }
