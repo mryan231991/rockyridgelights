@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T00:18:23Z",
+ "updated": "2026-12-30T00:28:39Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -67,14 +67,14 @@
     "KPOP Demon Hunters": 73,
     "Feliz Navidad": 43,
     "All I Want for Christmas Is You": 52,
-    "PSA_Santa": 408,
+    "PSA_Santa": 409,
     "Little Drummer Boy": 27,
     "Santa Shark": 38,
     "Best of Frozen v2": 17,
     "disney mashup": 36,
     "You're Welcome": 38,
-    "The Polar Express": 63,
-    "Hot Chocolate": 58,
+    "The Polar Express": 64,
+    "Hot Chocolate": 59,
     "Encanto Compilation": 44,
     "Dance Mode": 72,
     "Pirates": 37,
@@ -87,9 +87,9 @@
     "Magic": 31,
     "Dont stop the santa man": 36,
     "What Christmas Means to Me": 24,
-    "Merry Christmas": 30,
+    "Merry Christmas": 31,
     "December": 27,
-    "Candy Cane Lane": 35,
+    "Candy Cane Lane": 36,
     "Step Into Christmas": 31,
     "Sounding Joy": 23,
     "Kid On Christmas (Innovative Version)": 35,
@@ -1903,17 +1903,17 @@
       "do_you_want_to_build_a_snowman": 2,
       "in_summer": 2,
       "let_it_go": 2,
-      "PSA_Santa": 10,
+      "PSA_Santa": 11,
       "some_things_never_change": 2,
       "into_the_unknown": 1,
       "show_yourself": 1,
       "Dance Mode": 1,
       "Encanto Compilation": 1,
-      "Hot Chocolate": 1,
+      "Hot Chocolate": 2,
       "How Far I'll Go from Moana": 1,
       "KPOP Demon Hunters": 1,
       "Santa Shark": 1,
-      "The Polar Express": 2,
+      "The Polar Express": 3,
       "You're Welcome": 1,
       "disney mashup": 1,
       "Pirates": 1,
@@ -1936,7 +1936,9 @@
       "The Christmas Song": 1,
       "Little Drummer Boy": 1,
       "Sounding Joy": 1,
-      "Shake The Snow Globe": 1
+      "Shake The Snow Globe": 1,
+      "Merry Christmas": 1,
+      "Candy Cane Lane": 1
      },
      "totalRequests": 6
     }
