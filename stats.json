@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T23:57:54Z",
+ "updated": "2026-12-30T00:08:09Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -67,8 +67,8 @@
     "KPOP Demon Hunters": 73,
     "Feliz Navidad": 43,
     "All I Want for Christmas Is You": 52,
-    "PSA_Santa": 407,
-    "Little Drummer Boy": 26,
+    "PSA_Santa": 408,
+    "Little Drummer Boy": 27,
     "Santa Shark": 38,
     "Best of Frozen v2": 17,
     "disney mashup": 36,
@@ -88,12 +88,12 @@
     "Dont stop the santa man": 36,
     "What Christmas Means to Me": 24,
     "Merry Christmas": 30,
-    "December": 26,
+    "December": 27,
     "Candy Cane Lane": 35,
     "Step Into Christmas": 31,
     "Sounding Joy": 22,
     "Kid On Christmas (Innovative Version)": 35,
-    "The Christmas Song": 32,
+    "The Christmas Song": 33,
     "It's Beginning To Look a Lot Like Christmas": 30,
     "Light Of Christmas": 28,
     "Noel (He Is Born)": 22,
@@ -1903,7 +1903,7 @@
       "do_you_want_to_build_a_snowman": 2,
       "in_summer": 2,
       "let_it_go": 2,
-      "PSA_Santa": 9,
+      "PSA_Santa": 10,
       "some_things_never_change": 2,
       "into_the_unknown": 1,
       "show_yourself": 1,
@@ -1931,7 +1931,10 @@
       "You Make It Feel Like Christmas": 1,
       "Santa Claus Is Comin' to Town": 1,
       "Jing Jing Jing": 1,
-      "All I Want for Christmas Is You": 1
+      "All I Want for Christmas Is You": 1,
+      "December": 1,
+      "The Christmas Song": 1,
+      "Little Drummer Boy": 1
      },
      "totalRequests": 6
     }
