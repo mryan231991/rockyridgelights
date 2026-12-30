@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T23:27:11Z",
+ "updated": "2026-12-30T23:37:25Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -84,7 +84,7 @@
     "Taylor Swift Compilation": 31,
     "The Greatest Show": 36,
     "9 to 5": 28,
-    "Magic": 31,
+    "Magic": 32,
     "Dont stop the santa man": 36,
     "What Christmas Means to Me": 25,
     "Merry Christmas": 31,
@@ -122,7 +122,7 @@
     "show_yourself": 27,
     "frozen_heart": 32,
     "into_the_unknown": 28,
-    "Santa Claus Is Comin' to Town": 6,
+    "Santa Claus Is Comin' to Town": 7,
     "Jing Jing Jing": 3
    },
    "totalRequests": 494,
@@ -1985,7 +1985,9 @@
       "Christmas Can can": 1,
       "Shake The Snow Globe": 1,
       "What Christmas Means to Me": 1,
-      "Feliz Navidad": 1
+      "Feliz Navidad": 1,
+      "Santa Claus Is Comin' to Town": 1,
+      "Magic": 1
      },
      "totalRequests": 0
     }
