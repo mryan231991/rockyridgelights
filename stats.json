@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T23:37:25Z",
+ "updated": "2026-12-30T23:47:39Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -67,7 +67,7 @@
     "KPOP Demon Hunters": 77,
     "Feliz Navidad": 44,
     "All I Want for Christmas Is You": 52,
-    "PSA_Santa": 419,
+    "PSA_Santa": 420,
     "Little Drummer Boy": 28,
     "Santa Shark": 40,
     "Best of Frozen v2": 17,
@@ -89,12 +89,12 @@
     "What Christmas Means to Me": 25,
     "Merry Christmas": 31,
     "December": 27,
-    "Candy Cane Lane": 36,
-    "Step Into Christmas": 31,
+    "Candy Cane Lane": 37,
+    "Step Into Christmas": 32,
     "Sounding Joy": 23,
     "Kid On Christmas (Innovative Version)": 35,
     "The Christmas Song": 33,
-    "It's Beginning To Look a Lot Like Christmas": 31,
+    "It's Beginning To Look a Lot Like Christmas": 32,
     "Light Of Christmas": 29,
     "Noel (He Is Born)": 22,
     "You Make It Feel Like Christmas": 28,
@@ -1965,7 +1965,7 @@
       "do_you_want_to_build_a_snowman": 2,
       "in_summer": 2,
       "let_it_go": 2,
-      "PSA_Santa": 5,
+      "PSA_Santa": 6,
       "some_things_never_change": 2,
       "into_the_unknown": 2,
       "show_yourself": 2,
@@ -1987,7 +1987,10 @@
       "What Christmas Means to Me": 1,
       "Feliz Navidad": 1,
       "Santa Claus Is Comin' to Town": 1,
-      "Magic": 1
+      "Magic": 1,
+      "Candy Cane Lane": 1,
+      "Step Into Christmas": 1,
+      "It's Beginning To Look a Lot Like Christmas": 1
      },
      "totalRequests": 0
     }
