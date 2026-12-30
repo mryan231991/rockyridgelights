@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T01:09:39Z",
+ "updated": "2026-12-30T01:19:54Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -103,7 +103,7 @@
     "Don't Start Now": 21,
     "Shut Up and Dance": 19,
     "John William Mashup": 16,
-    "Best of Wicked Part 1 Medley - Final": 22,
+    "Best of Wicked Part 1 Medley - Final": 23,
     "Queen Mashup": 21,
     "Danger Zone": 24,
     "Lets Groove": 18,
@@ -1946,7 +1946,8 @@
       "Candy Cane Lane": 1,
       "It's Beginning To Look a Lot Like Christmas": 1,
       "Uptown Funk": 2,
-      "Don't Start Now": 1
+      "Don't Start Now": 1,
+      "Best of Wicked Part 1 Medley - Final": 1
      },
      "totalRequests": 14
     }
