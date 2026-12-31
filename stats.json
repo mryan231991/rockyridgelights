@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T00:28:39Z",
+ "updated": "2026-12-31T00:38:53Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -67,13 +67,13 @@
     "KPOP Demon Hunters": 77,
     "Feliz Navidad": 44,
     "All I Want for Christmas Is You": 53,
-    "PSA_Santa": 423,
+    "PSA_Santa": 424,
     "Little Drummer Boy": 28,
     "Santa Shark": 40,
     "Best of Frozen v2": 17,
     "disney mashup": 37,
     "You're Welcome": 39,
-    "The Polar Express": 65,
+    "The Polar Express": 66,
     "Hot Chocolate": 61,
     "Encanto Compilation": 47,
     "Dance Mode": 74,
@@ -85,7 +85,7 @@
     "The Greatest Show": 36,
     "9 to 5": 28,
     "Magic": 32,
-    "Dont stop the santa man": 36,
+    "Dont stop the santa man": 37,
     "What Christmas Means to Me": 25,
     "Merry Christmas": 32,
     "December": 28,
@@ -1965,7 +1965,7 @@
       "do_you_want_to_build_a_snowman": 2,
       "in_summer": 2,
       "let_it_go": 2,
-      "PSA_Santa": 9,
+      "PSA_Santa": 10,
       "some_things_never_change": 2,
       "into_the_unknown": 2,
       "show_yourself": 2,
@@ -1975,7 +1975,7 @@
       "How Far I'll Go from Moana": 1,
       "KPOP Demon Hunters": 1,
       "Santa Shark": 1,
-      "The Polar Express": 1,
+      "The Polar Express": 2,
       "You're Welcome": 1,
       "disney mashup": 1,
       "Pirates": 1,
@@ -2001,7 +2001,8 @@
       "Noel (He Is Born)": 1,
       "Sounding Joy": 1,
       "Rudolph The Red-Nosed Reindeer": 1,
-      "Sleigh Ride": 1
+      "Sleigh Ride": 1,
+      "Dont stop the santa man": 1
      },
      "totalRequests": 0
     }
