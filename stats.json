@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T22:56:53Z",
+ "updated": "2026-12-31T23:07:09Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -22,7 +22,7 @@
     "Best of Star Wars Medley": 10,
     "Danger Zone": 11,
     "do_you_want_to_build_a_snowman": 14,
-    "some_things_never_change": 6,
+    "some_things_never_change": 7,
     "Gangnam Style": 10,
     "John William Mashup": 8,
     "Pirates": 11,
@@ -67,7 +67,7 @@
     "KPOP Demon Hunters": 79,
     "Feliz Navidad": 44,
     "All I Want for Christmas Is You": 53,
-    "PSA_Santa": 433,
+    "PSA_Santa": 434,
     "Little Drummer Boy": 28,
     "Santa Shark": 41,
     "Best of Frozen v2": 17,
@@ -92,11 +92,11 @@
     "Candy Cane Lane": 37,
     "Step Into Christmas": 32,
     "Sounding Joy": 24,
-    "Kid On Christmas (Innovative Version)": 36,
+    "Kid On Christmas (Innovative Version)": 37,
     "The Christmas Song": 34,
     "It's Beginning To Look a Lot Like Christmas": 33,
     "Light Of Christmas": 29,
-    "Noel (He Is Born)": 23,
+    "Noel (He Is Born)": 24,
     "You Make It Feel Like Christmas": 28,
     "Christmas Can can": 23,
     "Uptown Funk": 28,
@@ -116,7 +116,7 @@
     "Best of Star Wars Medley": 25,
     "Cold Heart (PNAU Remix)": 21,
     "do_you_want_to_build_a_snowman": 44,
-    "some_things_never_change": 36,
+    "some_things_never_change": 37,
     "when_i_am_older": 6,
     "in_summer": 33,
     "show_yourself": 28,
@@ -125,7 +125,7 @@
     "Santa Claus Is Comin' to Town": 7,
     "Jing Jing Jing": 4
    },
-   "totalRequests": 506,
+   "totalRequests": 507,
    "nights": {
     "2026-11-28": {
      "requests": {
@@ -2034,15 +2034,16 @@
       "Dont stop the santa man": 1,
       "Christmas Eve Sarajevo": 1,
       "when_i_am_older": 1,
-      "You're Welcome": 1
+      "You're Welcome": 1,
+      "some_things_never_change": 1
      },
      "plays": {
       "frozen_heart": 1,
       "do_you_want_to_build_a_snowman": 1,
       "in_summer": 1,
       "let_it_go": 1,
-      "PSA_Santa": 4,
-      "some_things_never_change": 1,
+      "PSA_Santa": 5,
+      "some_things_never_change": 2,
       "into_the_unknown": 1,
       "show_yourself": 1,
       "Dance Mode": 2,
@@ -2056,9 +2057,11 @@
       "disney mashup": 1,
       "Dont stop the santa man": 1,
       "Christmas Eve Sarajevo": 1,
-      "when_i_am_older": 1
+      "when_i_am_older": 1,
+      "Kid On Christmas (Innovative Version)": 1,
+      "Noel (He Is Born)": 1
      },
-     "totalRequests": 5
+     "totalRequests": 6
     }
    }
   }
