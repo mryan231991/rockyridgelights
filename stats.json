@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T00:38:53Z",
+ "updated": "2026-12-31T00:49:08Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -19,7 +19,7 @@
     "let_it_go": 10,
     "Hot Chocolate": 7,
     "Dont stop the santa man": 6,
-    "Best of Star Wars Medley": 9,
+    "Best of Star Wars Medley": 10,
     "Danger Zone": 11,
     "do_you_want_to_build_a_snowman": 14,
     "some_things_never_change": 6,
@@ -53,12 +53,12 @@
     "You Make It Feel Like Christmas": 3,
     "The Christmas Song": 4,
     "frozen_heart": 1,
-    "What Christmas Means to Me": 3,
+    "What Christmas Means to Me": 4,
     "Christmas Can can": 1,
     "into_the_unknown": 2,
     "Merry Christmas": 3,
     "Light Of Christmas": 1,
-    "December": 2,
+    "December": 3,
     "Santa Claus Is Comin' to Town": 1,
     "Jing Jing Jing": 1
    },
@@ -86,9 +86,9 @@
     "9 to 5": 28,
     "Magic": 32,
     "Dont stop the santa man": 37,
-    "What Christmas Means to Me": 25,
+    "What Christmas Means to Me": 26,
     "Merry Christmas": 32,
-    "December": 28,
+    "December": 29,
     "Candy Cane Lane": 37,
     "Step Into Christmas": 32,
     "Sounding Joy": 24,
@@ -113,7 +113,7 @@
     "Gangnam Style": 24,
     "Fireflies": 21,
     "let_it_go": 39,
-    "Best of Star Wars Medley": 24,
+    "Best of Star Wars Medley": 25,
     "Cold Heart (PNAU Remix)": 20,
     "do_you_want_to_build_a_snowman": 43,
     "some_things_never_change": 35,
@@ -125,7 +125,7 @@
     "Santa Claus Is Comin' to Town": 7,
     "Jing Jing Jing": 4
    },
-   "totalRequests": 494,
+   "totalRequests": 497,
    "nights": {
     "2026-11-28": {
      "requests": {
@@ -1959,7 +1959,11 @@
      "totalRequests": 14
     },
     "2026-12-30": {
-     "requests": {},
+     "requests": {
+      "What Christmas Means to Me": 1,
+      "Best of Star Wars Medley": 1,
+      "December": 1
+     },
      "plays": {
       "frozen_heart": 2,
       "do_you_want_to_build_a_snowman": 2,
@@ -1984,14 +1988,14 @@
       "You Make It Feel Like Christmas": 1,
       "Christmas Can can": 1,
       "Shake The Snow Globe": 1,
-      "What Christmas Means to Me": 1,
+      "What Christmas Means to Me": 2,
       "Feliz Navidad": 1,
       "Santa Claus Is Comin' to Town": 1,
       "Magic": 1,
       "Candy Cane Lane": 1,
       "Step Into Christmas": 1,
       "It's Beginning To Look a Lot Like Christmas": 1,
-      "December": 1,
+      "December": 2,
       "Merry Christmas": 1,
       "Christmas Eve Sarajevo": 1,
       "Jing Jing Jing": 1,
@@ -2002,9 +2006,10 @@
       "Sounding Joy": 1,
       "Rudolph The Red-Nosed Reindeer": 1,
       "Sleigh Ride": 1,
-      "Dont stop the santa man": 1
+      "Dont stop the santa man": 1,
+      "Best of Star Wars Medley": 1
      },
-     "totalRequests": 0
+     "totalRequests": 3
     }
    }
   }
