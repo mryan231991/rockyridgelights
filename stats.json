@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-31T22:36:24Z",
+ "updated": "2026-12-31T22:46:38Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
     "Feliz Navidad": 23,
     "All I Want for Christmas Is You": 29,
     "Taylor Swift Compilation": 15,
-    "Dance Mode": 38,
+    "Dance Mode": 39,
     "disney mashup": 11,
     "The Greatest Show": 18,
     "You're Welcome": 9,
@@ -18,7 +18,7 @@
     "The Polar Express": 12,
     "let_it_go": 10,
     "Hot Chocolate": 7,
-    "Dont stop the santa man": 6,
+    "Dont stop the santa man": 7,
     "Best of Star Wars Medley": 10,
     "Danger Zone": 11,
     "do_you_want_to_build_a_snowman": 14,
@@ -71,12 +71,12 @@
     "Little Drummer Boy": 28,
     "Santa Shark": 41,
     "Best of Frozen v2": 17,
-    "disney mashup": 37,
-    "You're Welcome": 39,
+    "disney mashup": 38,
+    "You're Welcome": 40,
     "The Polar Express": 67,
     "Hot Chocolate": 62,
     "Encanto Compilation": 48,
-    "Dance Mode": 76,
+    "Dance Mode": 77,
     "Pirates": 38,
     "Rudolph The Red-Nosed Reindeer": 47,
     "Sleigh Ride": 28,
@@ -85,7 +85,7 @@
     "The Greatest Show": 36,
     "9 to 5": 29,
     "Magic": 32,
-    "Dont stop the santa man": 37,
+    "Dont stop the santa man": 38,
     "What Christmas Means to Me": 26,
     "Merry Christmas": 32,
     "December": 29,
@@ -125,7 +125,7 @@
     "Santa Claus Is Comin' to Town": 7,
     "Jing Jing Jing": 4
    },
-   "totalRequests": 501,
+   "totalRequests": 503,
    "nights": {
     "2026-11-28": {
      "requests": {
@@ -2029,7 +2029,10 @@
      "totalRequests": 7
     },
     "2026-12-31": {
-     "requests": {},
+     "requests": {
+      "Dance Mode": 1,
+      "Dont stop the santa man": 1
+     },
      "plays": {
       "frozen_heart": 1,
       "do_you_want_to_build_a_snowman": 1,
@@ -2039,15 +2042,18 @@
       "some_things_never_change": 1,
       "into_the_unknown": 1,
       "show_yourself": 1,
-      "Dance Mode": 1,
+      "Dance Mode": 2,
       "Encanto Compilation": 1,
       "Hot Chocolate": 1,
       "How Far I'll Go from Moana": 1,
       "KPOP Demon Hunters": 1,
       "Santa Shark": 1,
-      "The Polar Express": 1
+      "The Polar Express": 1,
+      "You're Welcome": 1,
+      "disney mashup": 1,
+      "Dont stop the santa man": 1
      },
-     "totalRequests": 0
+     "totalRequests": 2
     }
    }
   }
