@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T00:18:24Z",
+ "updated": "2026-12-31T00:28:39Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -67,7 +67,7 @@
     "KPOP Demon Hunters": 77,
     "Feliz Navidad": 44,
     "All I Want for Christmas Is You": 53,
-    "PSA_Santa": 422,
+    "PSA_Santa": 423,
     "Little Drummer Boy": 28,
     "Santa Shark": 40,
     "Best of Frozen v2": 17,
@@ -78,8 +78,8 @@
     "Encanto Compilation": 47,
     "Dance Mode": 74,
     "Pirates": 38,
-    "Rudolph The Red-Nosed Reindeer": 46,
-    "Sleigh Ride": 27,
+    "Rudolph The Red-Nosed Reindeer": 47,
+    "Sleigh Ride": 28,
     "Shake The Snow Globe": 27,
     "Taylor Swift Compilation": 31,
     "The Greatest Show": 36,
@@ -91,7 +91,7 @@
     "December": 28,
     "Candy Cane Lane": 37,
     "Step Into Christmas": 32,
-    "Sounding Joy": 23,
+    "Sounding Joy": 24,
     "Kid On Christmas (Innovative Version)": 36,
     "The Christmas Song": 34,
     "It's Beginning To Look a Lot Like Christmas": 32,
@@ -1965,7 +1965,7 @@
       "do_you_want_to_build_a_snowman": 2,
       "in_summer": 2,
       "let_it_go": 2,
-      "PSA_Santa": 8,
+      "PSA_Santa": 9,
       "some_things_never_change": 2,
       "into_the_unknown": 2,
       "show_yourself": 2,
@@ -1998,7 +1998,10 @@
       "All I Want for Christmas Is You": 1,
       "The Christmas Song": 1,
       "Kid On Christmas (Innovative Version)": 1,
-      "Noel (He Is Born)": 1
+      "Noel (He Is Born)": 1,
+      "Sounding Joy": 1,
+      "Rudolph The Red-Nosed Reindeer": 1,
+      "Sleigh Ride": 1
      },
      "totalRequests": 0
     }
