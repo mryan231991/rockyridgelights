@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T01:19:51Z",
+ "updated": "2026-12-31T01:30:07Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -64,10 +64,10 @@
    },
    "plays": {
     "How Far I'll Go from Moana": 34,
-    "KPOP Demon Hunters": 77,
+    "KPOP Demon Hunters": 78,
     "Feliz Navidad": 44,
     "All I Want for Christmas Is You": 53,
-    "PSA_Santa": 426,
+    "PSA_Santa": 427,
     "Little Drummer Boy": 28,
     "Santa Shark": 40,
     "Best of Frozen v2": 17,
@@ -101,11 +101,11 @@
     "Christmas Can can": 23,
     "Uptown Funk": 27,
     "Don't Start Now": 22,
-    "Shut Up and Dance": 20,
+    "Shut Up and Dance": 21,
     "John William Mashup": 18,
     "Best of Wicked Part 1 Medley - Final": 24,
     "Queen Mashup": 21,
-    "Danger Zone": 25,
+    "Danger Zone": 26,
     "Lets Groove": 18,
     "Believer": 27,
     "Christmas Eve Sarajevo": 30,
@@ -1973,7 +1973,7 @@
       "do_you_want_to_build_a_snowman": 2,
       "in_summer": 2,
       "let_it_go": 2,
-      "PSA_Santa": 12,
+      "PSA_Santa": 13,
       "some_things_never_change": 2,
       "into_the_unknown": 2,
       "show_yourself": 2,
@@ -1981,7 +1981,7 @@
       "Encanto Compilation": 2,
       "Hot Chocolate": 2,
       "How Far I'll Go from Moana": 1,
-      "KPOP Demon Hunters": 1,
+      "KPOP Demon Hunters": 2,
       "Santa Shark": 1,
       "The Polar Express": 2,
       "You're Welcome": 1,
@@ -2015,7 +2015,9 @@
       "John William Mashup": 2,
       "Cold Heart (PNAU Remix)": 1,
       "Best of Wicked Part 1 Medley - Final": 1,
-      "Believer": 1
+      "Believer": 1,
+      "Danger Zone": 1,
+      "Shut Up and Dance": 1
      },
      "totalRequests": 7
     }
