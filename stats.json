@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T23:07:09Z",
+ "updated": "2026-12-31T23:17:23Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -67,7 +67,7 @@
     "KPOP Demon Hunters": 79,
     "Feliz Navidad": 44,
     "All I Want for Christmas Is You": 53,
-    "PSA_Santa": 434,
+    "PSA_Santa": 435,
     "Little Drummer Boy": 28,
     "Santa Shark": 41,
     "Best of Frozen v2": 17,
@@ -90,14 +90,14 @@
     "Merry Christmas": 32,
     "December": 29,
     "Candy Cane Lane": 37,
-    "Step Into Christmas": 32,
+    "Step Into Christmas": 33,
     "Sounding Joy": 24,
     "Kid On Christmas (Innovative Version)": 37,
-    "The Christmas Song": 34,
+    "The Christmas Song": 35,
     "It's Beginning To Look a Lot Like Christmas": 33,
     "Light Of Christmas": 29,
     "Noel (He Is Born)": 24,
-    "You Make It Feel Like Christmas": 28,
+    "You Make It Feel Like Christmas": 29,
     "Christmas Can can": 23,
     "Uptown Funk": 28,
     "Don't Start Now": 23,
@@ -2042,7 +2042,7 @@
       "do_you_want_to_build_a_snowman": 1,
       "in_summer": 1,
       "let_it_go": 1,
-      "PSA_Santa": 5,
+      "PSA_Santa": 6,
       "some_things_never_change": 2,
       "into_the_unknown": 1,
       "show_yourself": 1,
@@ -2059,7 +2059,10 @@
       "Christmas Eve Sarajevo": 1,
       "when_i_am_older": 1,
       "Kid On Christmas (Innovative Version)": 1,
-      "Noel (He Is Born)": 1
+      "Noel (He Is Born)": 1,
+      "You Make It Feel Like Christmas": 1,
+      "Step Into Christmas": 1,
+      "The Christmas Song": 1
      },
      "totalRequests": 6
     }
