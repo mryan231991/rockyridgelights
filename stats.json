@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T23:48:06Z",
+ "updated": "2026-12-31T23:58:21Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -65,9 +65,9 @@
    "plays": {
     "How Far I'll Go from Moana": 35,
     "KPOP Demon Hunters": 79,
-    "Feliz Navidad": 44,
+    "Feliz Navidad": 45,
     "All I Want for Christmas Is You": 53,
-    "PSA_Santa": 437,
+    "PSA_Santa": 438,
     "Little Drummer Boy": 28,
     "Santa Shark": 41,
     "Best of Frozen v2": 17,
@@ -78,7 +78,7 @@
     "Encanto Compilation": 48,
     "Dance Mode": 77,
     "Pirates": 38,
-    "Rudolph The Red-Nosed Reindeer": 47,
+    "Rudolph The Red-Nosed Reindeer": 48,
     "Sleigh Ride": 29,
     "Shake The Snow Globe": 27,
     "Taylor Swift Compilation": 32,
@@ -108,7 +108,7 @@
     "Danger Zone": 26,
     "Lets Groove": 19,
     "Believer": 27,
-    "Christmas Eve Sarajevo": 31,
+    "Christmas Eve Sarajevo": 32,
     "Best of Michael Jackson": 25,
     "Gangnam Style": 25,
     "Fireflies": 21,
@@ -2042,7 +2042,7 @@
       "do_you_want_to_build_a_snowman": 1,
       "in_summer": 1,
       "let_it_go": 1,
-      "PSA_Santa": 8,
+      "PSA_Santa": 9,
       "some_things_never_change": 2,
       "into_the_unknown": 1,
       "show_yourself": 1,
@@ -2056,7 +2056,7 @@
       "You're Welcome": 2,
       "disney mashup": 1,
       "Dont stop the santa man": 2,
-      "Christmas Eve Sarajevo": 1,
+      "Christmas Eve Sarajevo": 2,
       "when_i_am_older": 1,
       "Kid On Christmas (Innovative Version)": 1,
       "Noel (He Is Born)": 1,
@@ -2069,7 +2069,9 @@
       "Sounding Joy": 1,
       "Jing Jing Jing": 1,
       "It's Beginning To Look a Lot Like Christmas": 1,
-      "Santa Claus Is Comin' to Town": 1
+      "Santa Claus Is Comin' to Town": 1,
+      "Rudolph The Red-Nosed Reindeer": 1,
+      "Feliz Navidad": 1
      },
      "totalRequests": 6
     }
