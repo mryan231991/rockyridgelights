@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T01:40:27Z",
+ "updated": "2026-12-31T01:50:43Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -81,9 +81,9 @@
     "Rudolph The Red-Nosed Reindeer": 47,
     "Sleigh Ride": 28,
     "Shake The Snow Globe": 27,
-    "Taylor Swift Compilation": 31,
+    "Taylor Swift Compilation": 32,
     "The Greatest Show": 36,
-    "9 to 5": 28,
+    "9 to 5": 29,
     "Magic": 32,
     "Dont stop the santa man": 37,
     "What Christmas Means to Me": 26,
@@ -110,7 +110,7 @@
     "Believer": 27,
     "Christmas Eve Sarajevo": 30,
     "Best of Michael Jackson": 25,
-    "Gangnam Style": 24,
+    "Gangnam Style": 25,
     "Fireflies": 21,
     "let_it_go": 39,
     "Best of Star Wars Medley": 25,
@@ -2019,7 +2019,10 @@
       "Danger Zone": 1,
       "Shut Up and Dance": 1,
       "Uptown Funk": 1,
-      "Lets Groove": 1
+      "Lets Groove": 1,
+      "9 to 5": 1,
+      "Gangnam Style": 1,
+      "Taylor Swift Compilation": 1
      },
      "totalRequests": 7
     }
