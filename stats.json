@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T23:37:52Z",
+ "updated": "2026-12-31T23:48:06Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -85,7 +85,7 @@
     "The Greatest Show": 36,
     "9 to 5": 29,
     "Magic": 32,
-    "Dont stop the santa man": 38,
+    "Dont stop the santa man": 39,
     "What Christmas Means to Me": 26,
     "Merry Christmas": 32,
     "December": 29,
@@ -122,7 +122,7 @@
     "show_yourself": 28,
     "frozen_heart": 33,
     "into_the_unknown": 29,
-    "Santa Claus Is Comin' to Town": 7,
+    "Santa Claus Is Comin' to Town": 8,
     "Jing Jing Jing": 5
    },
    "totalRequests": 507,
@@ -2055,7 +2055,7 @@
       "The Polar Express": 1,
       "You're Welcome": 2,
       "disney mashup": 1,
-      "Dont stop the santa man": 1,
+      "Dont stop the santa man": 2,
       "Christmas Eve Sarajevo": 1,
       "when_i_am_older": 1,
       "Kid On Christmas (Innovative Version)": 1,
@@ -2068,7 +2068,8 @@
       "Candy Cane Lane": 1,
       "Sounding Joy": 1,
       "Jing Jing Jing": 1,
-      "It's Beginning To Look a Lot Like Christmas": 1
+      "It's Beginning To Look a Lot Like Christmas": 1,
+      "Santa Claus Is Comin' to Town": 1
      },
      "totalRequests": 6
     }
