@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T00:49:35Z",
+ "updated": "2027-01-01T00:59:49Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -67,7 +67,7 @@
     "KPOP Demon Hunters": 80,
     "Feliz Navidad": 45,
     "All I Want for Christmas Is You": 54,
-    "PSA_Santa": 441,
+    "PSA_Santa": 442,
     "Little Drummer Boy": 29,
     "Santa Shark": 41,
     "Best of Frozen v2": 17,
@@ -78,7 +78,7 @@
     "Encanto Compilation": 48,
     "Dance Mode": 79,
     "Pirates": 38,
-    "Rudolph The Red-Nosed Reindeer": 48,
+    "Rudolph The Red-Nosed Reindeer": 49,
     "Sleigh Ride": 29,
     "Shake The Snow Globe": 28,
     "Taylor Swift Compilation": 32,
@@ -87,7 +87,7 @@
     "Magic": 33,
     "Dont stop the santa man": 39,
     "What Christmas Means to Me": 27,
-    "Merry Christmas": 32,
+    "Merry Christmas": 33,
     "December": 30,
     "Candy Cane Lane": 38,
     "Step Into Christmas": 33,
@@ -95,7 +95,7 @@
     "Kid On Christmas (Innovative Version)": 37,
     "The Christmas Song": 35,
     "It's Beginning To Look a Lot Like Christmas": 34,
-    "Light Of Christmas": 29,
+    "Light Of Christmas": 30,
     "Noel (He Is Born)": 24,
     "You Make It Feel Like Christmas": 29,
     "Christmas Can can": 24,
@@ -2047,7 +2047,7 @@
       "do_you_want_to_build_a_snowman": 1,
       "in_summer": 1,
       "let_it_go": 1,
-      "PSA_Santa": 12,
+      "PSA_Santa": 13,
       "some_things_never_change": 2,
       "into_the_unknown": 1,
       "show_yourself": 1,
@@ -2075,7 +2075,7 @@
       "Jing Jing Jing": 1,
       "It's Beginning To Look a Lot Like Christmas": 1,
       "Santa Claus Is Comin' to Town": 1,
-      "Rudolph The Red-Nosed Reindeer": 1,
+      "Rudolph The Red-Nosed Reindeer": 2,
       "Feliz Navidad": 1,
       "Little Drummer Boy": 1,
       "Danger Zone": 1,
@@ -2084,7 +2084,9 @@
       "All I Want for Christmas Is You": 1,
       "Magic": 1,
       "What Christmas Means to Me": 1,
-      "December": 1
+      "December": 1,
+      "Merry Christmas": 1,
+      "Light Of Christmas": 1
      },
      "totalRequests": 14
     }
