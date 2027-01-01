@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T23:58:21Z",
+ "updated": "2027-01-01T00:08:35Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -15,9 +15,9 @@
     "Santa Shark": 15,
     "Little Drummer Boy": 5,
     "Best of Michael Jackson": 11,
-    "The Polar Express": 12,
+    "The Polar Express": 13,
     "let_it_go": 10,
-    "Hot Chocolate": 7,
+    "Hot Chocolate": 8,
     "Dont stop the santa man": 7,
     "Best of Star Wars Medley": 10,
     "Danger Zone": 11,
@@ -68,13 +68,13 @@
     "Feliz Navidad": 45,
     "All I Want for Christmas Is You": 53,
     "PSA_Santa": 438,
-    "Little Drummer Boy": 28,
+    "Little Drummer Boy": 29,
     "Santa Shark": 41,
     "Best of Frozen v2": 17,
     "disney mashup": 38,
     "You're Welcome": 41,
-    "The Polar Express": 67,
-    "Hot Chocolate": 62,
+    "The Polar Express": 68,
+    "Hot Chocolate": 64,
     "Encanto Compilation": 48,
     "Dance Mode": 77,
     "Pirates": 38,
@@ -125,7 +125,7 @@
     "Santa Claus Is Comin' to Town": 8,
     "Jing Jing Jing": 5
    },
-   "totalRequests": 507,
+   "totalRequests": 509,
    "nights": {
     "2026-11-28": {
      "requests": {
@@ -2035,7 +2035,9 @@
       "Christmas Eve Sarajevo": 1,
       "when_i_am_older": 1,
       "You're Welcome": 1,
-      "some_things_never_change": 1
+      "some_things_never_change": 1,
+      "Hot Chocolate": 1,
+      "The Polar Express": 1
      },
      "plays": {
       "frozen_heart": 1,
@@ -2048,11 +2050,11 @@
       "show_yourself": 1,
       "Dance Mode": 2,
       "Encanto Compilation": 1,
-      "Hot Chocolate": 1,
+      "Hot Chocolate": 3,
       "How Far I'll Go from Moana": 1,
       "KPOP Demon Hunters": 1,
       "Santa Shark": 1,
-      "The Polar Express": 1,
+      "The Polar Express": 2,
       "You're Welcome": 2,
       "disney mashup": 1,
       "Dont stop the santa man": 2,
@@ -2071,9 +2073,10 @@
       "It's Beginning To Look a Lot Like Christmas": 1,
       "Santa Claus Is Comin' to Town": 1,
       "Rudolph The Red-Nosed Reindeer": 1,
-      "Feliz Navidad": 1
+      "Feliz Navidad": 1,
+      "Little Drummer Boy": 1
      },
-     "totalRequests": 6
+     "totalRequests": 8
     }
    }
   }
