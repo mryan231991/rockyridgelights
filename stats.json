@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T00:39:20Z",
+ "updated": "2027-01-01T00:49:35Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -84,11 +84,11 @@
     "Taylor Swift Compilation": 32,
     "The Greatest Show": 36,
     "9 to 5": 29,
-    "Magic": 32,
+    "Magic": 33,
     "Dont stop the santa man": 39,
-    "What Christmas Means to Me": 26,
+    "What Christmas Means to Me": 27,
     "Merry Christmas": 32,
-    "December": 29,
+    "December": 30,
     "Candy Cane Lane": 38,
     "Step Into Christmas": 33,
     "Sounding Joy": 25,
@@ -2081,7 +2081,10 @@
       "Danger Zone": 1,
       "Gangnam Style": 1,
       "Shake The Snow Globe": 1,
-      "All I Want for Christmas Is You": 1
+      "All I Want for Christmas Is You": 1,
+      "Magic": 1,
+      "What Christmas Means to Me": 1,
+      "December": 1
      },
      "totalRequests": 14
     }
