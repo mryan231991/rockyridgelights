@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T23:37:43Z",
+ "updated": "2027-01-01T23:47:58Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -51,7 +51,7 @@
     "Lets Groove": 1,
     "It's Beginning To Look a Lot Like Christmas": 6,
     "You Make It Feel Like Christmas": 3,
-    "The Christmas Song": 4,
+    "The Christmas Song": 5,
     "frozen_heart": 1,
     "What Christmas Means to Me": 4,
     "Christmas Can can": 1,
@@ -67,7 +67,7 @@
     "KPOP Demon Hunters": 82,
     "Feliz Navidad": 45,
     "All I Want for Christmas Is You": 55,
-    "PSA_Santa": 454,
+    "PSA_Santa": 455,
     "Little Drummer Boy": 30,
     "Santa Shark": 41,
     "Best of Frozen v2": 17,
@@ -93,9 +93,9 @@
     "Step Into Christmas": 33,
     "Sounding Joy": 25,
     "Kid On Christmas (Innovative Version)": 37,
-    "The Christmas Song": 35,
+    "The Christmas Song": 36,
     "It's Beginning To Look a Lot Like Christmas": 34,
-    "Light Of Christmas": 30,
+    "Light Of Christmas": 31,
     "Noel (He Is Born)": 24,
     "You Make It Feel Like Christmas": 29,
     "Christmas Can can": 24,
@@ -123,9 +123,9 @@
     "frozen_heart": 34,
     "into_the_unknown": 30,
     "Santa Claus Is Comin' to Town": 8,
-    "Jing Jing Jing": 6
+    "Jing Jing Jing": 7
    },
-   "totalRequests": 533,
+   "totalRequests": 534,
    "nights": {
     "2026-11-28": {
      "requests": {
@@ -2118,18 +2118,19 @@
       "Sleigh Ride": 1,
       "The Polar Express": 1,
       "You're Welcome": 1,
-      "Candy Cane Lane": 1
+      "Candy Cane Lane": 1,
+      "The Christmas Song": 1
      },
      "plays": {
       "frozen_heart": 1,
       "Fireflies": 1,
-      "PSA_Santa": 8,
+      "PSA_Santa": 9,
       "Rudolph The Red-Nosed Reindeer": 2,
       "Best of Star Wars Medley": 1,
       "Danger Zone": 1,
       "9 to 5": 2,
       "disney mashup": 1,
-      "Jing Jing Jing": 1,
+      "Jing Jing Jing": 2,
       "All I Want for Christmas Is You": 1,
       "do_you_want_to_build_a_snowman": 2,
       "in_summer": 1,
@@ -2148,9 +2149,11 @@
       "The Polar Express": 1,
       "You're Welcome": 1,
       "Little Drummer Boy": 1,
-      "Candy Cane Lane": 1
+      "Candy Cane Lane": 1,
+      "The Christmas Song": 1,
+      "Light Of Christmas": 1
      },
-     "totalRequests": 18
+     "totalRequests": 19
     }
    }
   }
