@@ -1,10 +1,10 @@
 {
- "updated": "2027-01-01T22:25:59Z",
+ "updated": "2027-01-01T22:36:14Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
     "Feliz Navidad": 23,
-    "All I Want for Christmas Is You": 29,
+    "All I Want for Christmas Is You": 30,
     "Taylor Swift Compilation": 15,
     "Dance Mode": 41,
     "disney mashup": 12,
@@ -66,8 +66,8 @@
     "How Far I'll Go from Moana": 35,
     "KPOP Demon Hunters": 81,
     "Feliz Navidad": 45,
-    "All I Want for Christmas Is You": 54,
-    "PSA_Santa": 448,
+    "All I Want for Christmas Is You": 55,
+    "PSA_Santa": 450,
     "Little Drummer Boy": 29,
     "Santa Shark": 41,
     "Best of Frozen v2": 17,
@@ -112,20 +112,20 @@
     "Best of Michael Jackson": 26,
     "Gangnam Style": 27,
     "Fireflies": 23,
-    "let_it_go": 40,
+    "let_it_go": 41,
     "Best of Star Wars Medley": 27,
     "Cold Heart (PNAU Remix)": 22,
-    "do_you_want_to_build_a_snowman": 44,
-    "some_things_never_change": 37,
+    "do_you_want_to_build_a_snowman": 45,
+    "some_things_never_change": 38,
     "when_i_am_older": 6,
-    "in_summer": 33,
+    "in_summer": 34,
     "show_yourself": 28,
     "frozen_heart": 34,
     "into_the_unknown": 29,
     "Santa Claus Is Comin' to Town": 8,
     "Jing Jing Jing": 6
    },
-   "totalRequests": 522,
+   "totalRequests": 523,
    "nights": {
     "2026-11-28": {
      "requests": {
@@ -2110,20 +2110,26 @@
       "Danger Zone": 1,
       "9 to 5": 1,
       "disney mashup": 1,
-      "Jing Jing Jing": 1
+      "Jing Jing Jing": 1,
+      "All I Want for Christmas Is You": 1
      },
      "plays": {
       "frozen_heart": 1,
       "Fireflies": 1,
-      "PSA_Santa": 2,
+      "PSA_Santa": 4,
       "Rudolph The Red-Nosed Reindeer": 1,
       "Best of Star Wars Medley": 1,
       "Danger Zone": 1,
       "9 to 5": 1,
       "disney mashup": 1,
-      "Jing Jing Jing": 1
+      "Jing Jing Jing": 1,
+      "All I Want for Christmas Is You": 1,
+      "do_you_want_to_build_a_snowman": 1,
+      "in_summer": 1,
+      "let_it_go": 1,
+      "some_things_never_change": 1
      },
-     "totalRequests": 7
+     "totalRequests": 8
     }
    }
   }
