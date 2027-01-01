@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T22:05:28Z",
+ "updated": "2027-01-01T22:15:44Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -11,7 +11,7 @@
     "The Greatest Show": 18,
     "You're Welcome": 10,
     "Best of Frozen v2": 3,
-    "9 to 5": 15,
+    "9 to 5": 16,
     "Santa Shark": 15,
     "Little Drummer Boy": 5,
     "Best of Michael Jackson": 11,
@@ -19,8 +19,8 @@
     "let_it_go": 10,
     "Hot Chocolate": 9,
     "Dont stop the santa man": 7,
-    "Best of Star Wars Medley": 10,
-    "Danger Zone": 12,
+    "Best of Star Wars Medley": 11,
+    "Danger Zone": 13,
     "do_you_want_to_build_a_snowman": 14,
     "some_things_never_change": 7,
     "Gangnam Style": 11,
@@ -67,7 +67,7 @@
     "KPOP Demon Hunters": 81,
     "Feliz Navidad": 45,
     "All I Want for Christmas Is You": 54,
-    "PSA_Santa": 447,
+    "PSA_Santa": 448,
     "Little Drummer Boy": 29,
     "Santa Shark": 41,
     "Best of Frozen v2": 17,
@@ -83,7 +83,7 @@
     "Shake The Snow Globe": 28,
     "Taylor Swift Compilation": 33,
     "The Greatest Show": 36,
-    "9 to 5": 30,
+    "9 to 5": 31,
     "Magic": 33,
     "Dont stop the santa man": 39,
     "What Christmas Means to Me": 27,
@@ -105,7 +105,7 @@
     "John William Mashup": 18,
     "Best of Wicked Part 1 Medley - Final": 25,
     "Queen Mashup": 22,
-    "Danger Zone": 27,
+    "Danger Zone": 28,
     "Lets Groove": 20,
     "Believer": 28,
     "Christmas Eve Sarajevo": 32,
@@ -113,7 +113,7 @@
     "Gangnam Style": 27,
     "Fireflies": 23,
     "let_it_go": 40,
-    "Best of Star Wars Medley": 26,
+    "Best of Star Wars Medley": 27,
     "Cold Heart (PNAU Remix)": 22,
     "do_you_want_to_build_a_snowman": 44,
     "some_things_never_change": 37,
@@ -125,7 +125,7 @@
     "Santa Claus Is Comin' to Town": 8,
     "Jing Jing Jing": 5
    },
-   "totalRequests": 517,
+   "totalRequests": 520,
    "nights": {
     "2026-11-28": {
      "requests": {
@@ -2105,15 +2105,21 @@
     "2027-01-01": {
      "requests": {
       "Fireflies": 1,
-      "Rudolph The Red-Nosed Reindeer": 1
+      "Rudolph The Red-Nosed Reindeer": 1,
+      "Best of Star Wars Medley": 1,
+      "Danger Zone": 1,
+      "9 to 5": 1
      },
      "plays": {
       "frozen_heart": 1,
       "Fireflies": 1,
-      "PSA_Santa": 1,
-      "Rudolph The Red-Nosed Reindeer": 1
+      "PSA_Santa": 2,
+      "Rudolph The Red-Nosed Reindeer": 1,
+      "Best of Star Wars Medley": 1,
+      "Danger Zone": 1,
+      "9 to 5": 1
      },
-     "totalRequests": 2
+     "totalRequests": 5
     }
    }
   }
