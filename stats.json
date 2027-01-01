@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T02:01:19Z",
+ "updated": "2027-01-01T22:05:28Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -39,10 +39,10 @@
     "Don't Start Now": 6,
     "in_summer": 2,
     "show_yourself": 1,
-    "Rudolph The Red-Nosed Reindeer": 20,
+    "Rudolph The Red-Nosed Reindeer": 21,
     "Cold Heart (PNAU Remix)": 3,
     "Best of Wicked Part 1 Medley - Final": 8,
-    "Fireflies": 6,
+    "Fireflies": 7,
     "Kid On Christmas (Innovative Version)": 6,
     "Step Into Christmas": 3,
     "Sleigh Ride": 3,
@@ -67,7 +67,7 @@
     "KPOP Demon Hunters": 81,
     "Feliz Navidad": 45,
     "All I Want for Christmas Is You": 54,
-    "PSA_Santa": 446,
+    "PSA_Santa": 447,
     "Little Drummer Boy": 29,
     "Santa Shark": 41,
     "Best of Frozen v2": 17,
@@ -78,7 +78,7 @@
     "Encanto Compilation": 48,
     "Dance Mode": 79,
     "Pirates": 38,
-    "Rudolph The Red-Nosed Reindeer": 49,
+    "Rudolph The Red-Nosed Reindeer": 50,
     "Sleigh Ride": 29,
     "Shake The Snow Globe": 28,
     "Taylor Swift Compilation": 33,
@@ -111,7 +111,7 @@
     "Christmas Eve Sarajevo": 32,
     "Best of Michael Jackson": 26,
     "Gangnam Style": 27,
-    "Fireflies": 22,
+    "Fireflies": 23,
     "let_it_go": 40,
     "Best of Star Wars Medley": 26,
     "Cold Heart (PNAU Remix)": 22,
@@ -120,12 +120,12 @@
     "when_i_am_older": 6,
     "in_summer": 33,
     "show_yourself": 28,
-    "frozen_heart": 33,
+    "frozen_heart": 34,
     "into_the_unknown": 29,
     "Santa Claus Is Comin' to Town": 8,
     "Jing Jing Jing": 5
    },
-   "totalRequests": 515,
+   "totalRequests": 517,
    "nights": {
     "2026-11-28": {
      "requests": {
@@ -2101,6 +2101,19 @@
       "Best of Wicked Part 1 Medley - Final": 1
      },
      "totalRequests": 14
+    },
+    "2027-01-01": {
+     "requests": {
+      "Fireflies": 1,
+      "Rudolph The Red-Nosed Reindeer": 1
+     },
+     "plays": {
+      "frozen_heart": 1,
+      "Fireflies": 1,
+      "PSA_Santa": 1,
+      "Rudolph The Red-Nosed Reindeer": 1
+     },
+     "totalRequests": 2
     }
    }
   }
