@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T23:47:58Z",
+ "updated": "2027-01-01T23:58:13Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -67,19 +67,19 @@
     "KPOP Demon Hunters": 82,
     "Feliz Navidad": 45,
     "All I Want for Christmas Is You": 55,
-    "PSA_Santa": 455,
+    "PSA_Santa": 456,
     "Little Drummer Boy": 30,
     "Santa Shark": 41,
     "Best of Frozen v2": 17,
     "disney mashup": 39,
     "You're Welcome": 42,
-    "The Polar Express": 70,
+    "The Polar Express": 71,
     "Hot Chocolate": 67,
     "Encanto Compilation": 49,
     "Dance Mode": 82,
     "Pirates": 38,
     "Rudolph The Red-Nosed Reindeer": 51,
-    "Sleigh Ride": 30,
+    "Sleigh Ride": 31,
     "Shake The Snow Globe": 28,
     "Taylor Swift Compilation": 33,
     "The Greatest Show": 36,
@@ -92,7 +92,7 @@
     "Candy Cane Lane": 39,
     "Step Into Christmas": 33,
     "Sounding Joy": 25,
-    "Kid On Christmas (Innovative Version)": 37,
+    "Kid On Christmas (Innovative Version)": 38,
     "The Christmas Song": 36,
     "It's Beginning To Look a Lot Like Christmas": 34,
     "Light Of Christmas": 31,
@@ -2124,7 +2124,7 @@
      "plays": {
       "frozen_heart": 1,
       "Fireflies": 1,
-      "PSA_Santa": 9,
+      "PSA_Santa": 10,
       "Rudolph The Red-Nosed Reindeer": 2,
       "Best of Star Wars Medley": 1,
       "Danger Zone": 1,
@@ -2145,13 +2145,14 @@
       "KPOP Demon Hunters": 1,
       "Magic": 1,
       "Merry Christmas": 1,
-      "Sleigh Ride": 1,
-      "The Polar Express": 1,
+      "Sleigh Ride": 2,
+      "The Polar Express": 2,
       "You're Welcome": 1,
       "Little Drummer Boy": 1,
       "Candy Cane Lane": 1,
       "The Christmas Song": 1,
-      "Light Of Christmas": 1
+      "Light Of Christmas": 1,
+      "Kid On Christmas (Innovative Version)": 1
      },
      "totalRequests": 19
     }
