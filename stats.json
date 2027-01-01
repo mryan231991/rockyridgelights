@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T22:56:43Z",
+ "updated": "2027-01-01T23:06:58Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -84,10 +84,10 @@
     "Taylor Swift Compilation": 33,
     "The Greatest Show": 36,
     "9 to 5": 31,
-    "Magic": 33,
+    "Magic": 34,
     "Dont stop the santa man": 39,
     "What Christmas Means to Me": 27,
-    "Merry Christmas": 33,
+    "Merry Christmas": 34,
     "December": 30,
     "Candy Cane Lane": 38,
     "Step Into Christmas": 33,
@@ -2134,7 +2134,9 @@
       "Encanto Compilation": 1,
       "Hot Chocolate": 1,
       "How Far I'll Go from Moana": 1,
-      "KPOP Demon Hunters": 1
+      "KPOP Demon Hunters": 1,
+      "Magic": 1,
+      "Merry Christmas": 1
      },
      "totalRequests": 8
     }
