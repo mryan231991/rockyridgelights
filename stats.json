@@ -1,12 +1,12 @@
 {
- "updated": "2027-01-01T23:27:28Z",
+ "updated": "2027-01-01T23:37:43Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
     "Feliz Navidad": 23,
     "All I Want for Christmas Is You": 30,
     "Taylor Swift Compilation": 15,
-    "Dance Mode": 42,
+    "Dance Mode": 43,
     "disney mashup": 12,
     "The Greatest Show": 18,
     "You're Welcome": 11,
@@ -35,7 +35,7 @@
     "Christmas Eve Sarajevo": 9,
     "Shut Up and Dance": 3,
     "Magic": 4,
-    "Candy Cane Lane": 11,
+    "Candy Cane Lane": 12,
     "Don't Start Now": 6,
     "in_summer": 2,
     "show_yourself": 1,
@@ -67,8 +67,8 @@
     "KPOP Demon Hunters": 82,
     "Feliz Navidad": 45,
     "All I Want for Christmas Is You": 55,
-    "PSA_Santa": 453,
-    "Little Drummer Boy": 29,
+    "PSA_Santa": 454,
+    "Little Drummer Boy": 30,
     "Santa Shark": 41,
     "Best of Frozen v2": 17,
     "disney mashup": 39,
@@ -76,7 +76,7 @@
     "The Polar Express": 70,
     "Hot Chocolate": 67,
     "Encanto Compilation": 49,
-    "Dance Mode": 81,
+    "Dance Mode": 82,
     "Pirates": 38,
     "Rudolph The Red-Nosed Reindeer": 51,
     "Sleigh Ride": 30,
@@ -89,7 +89,7 @@
     "What Christmas Means to Me": 27,
     "Merry Christmas": 34,
     "December": 30,
-    "Candy Cane Lane": 38,
+    "Candy Cane Lane": 39,
     "Step Into Christmas": 33,
     "Sounding Joy": 25,
     "Kid On Christmas (Innovative Version)": 37,
@@ -125,7 +125,7 @@
     "Santa Claus Is Comin' to Town": 8,
     "Jing Jing Jing": 6
    },
-   "totalRequests": 531,
+   "totalRequests": 533,
    "nights": {
     "2026-11-28": {
      "requests": {
@@ -2114,15 +2114,16 @@
       "All I Want for Christmas Is You": 1,
       "Hot Chocolate": 1,
       "do_you_want_to_build_a_snowman": 1,
-      "Dance Mode": 1,
+      "Dance Mode": 2,
       "Sleigh Ride": 1,
       "The Polar Express": 1,
-      "You're Welcome": 1
+      "You're Welcome": 1,
+      "Candy Cane Lane": 1
      },
      "plays": {
       "frozen_heart": 1,
       "Fireflies": 1,
-      "PSA_Santa": 7,
+      "PSA_Santa": 8,
       "Rudolph The Red-Nosed Reindeer": 2,
       "Best of Star Wars Medley": 1,
       "Danger Zone": 1,
@@ -2136,7 +2137,7 @@
       "some_things_never_change": 1,
       "into_the_unknown": 1,
       "show_yourself": 1,
-      "Dance Mode": 2,
+      "Dance Mode": 3,
       "Encanto Compilation": 1,
       "Hot Chocolate": 2,
       "How Far I'll Go from Moana": 1,
@@ -2145,9 +2146,11 @@
       "Merry Christmas": 1,
       "Sleigh Ride": 1,
       "The Polar Express": 1,
-      "You're Welcome": 1
+      "You're Welcome": 1,
+      "Little Drummer Boy": 1,
+      "Candy Cane Lane": 1
      },
-     "totalRequests": 16
+     "totalRequests": 18
     }
    }
   }
