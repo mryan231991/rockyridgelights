@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T00:29:05Z",
+ "updated": "2027-01-01T00:39:20Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -66,21 +66,21 @@
     "How Far I'll Go from Moana": 35,
     "KPOP Demon Hunters": 80,
     "Feliz Navidad": 45,
-    "All I Want for Christmas Is You": 53,
-    "PSA_Santa": 440,
+    "All I Want for Christmas Is You": 54,
+    "PSA_Santa": 441,
     "Little Drummer Boy": 29,
     "Santa Shark": 41,
     "Best of Frozen v2": 17,
     "disney mashup": 38,
     "You're Welcome": 41,
-    "The Polar Express": 68,
+    "The Polar Express": 69,
     "Hot Chocolate": 65,
     "Encanto Compilation": 48,
     "Dance Mode": 79,
     "Pirates": 38,
     "Rudolph The Red-Nosed Reindeer": 48,
     "Sleigh Ride": 29,
-    "Shake The Snow Globe": 27,
+    "Shake The Snow Globe": 28,
     "Taylor Swift Compilation": 32,
     "The Greatest Show": 36,
     "9 to 5": 29,
@@ -2047,7 +2047,7 @@
       "do_you_want_to_build_a_snowman": 1,
       "in_summer": 1,
       "let_it_go": 1,
-      "PSA_Santa": 11,
+      "PSA_Santa": 12,
       "some_things_never_change": 2,
       "into_the_unknown": 1,
       "show_yourself": 1,
@@ -2057,7 +2057,7 @@
       "How Far I'll Go from Moana": 1,
       "KPOP Demon Hunters": 2,
       "Santa Shark": 1,
-      "The Polar Express": 2,
+      "The Polar Express": 3,
       "You're Welcome": 2,
       "disney mashup": 1,
       "Dont stop the santa man": 2,
@@ -2079,7 +2079,9 @@
       "Feliz Navidad": 1,
       "Little Drummer Boy": 1,
       "Danger Zone": 1,
-      "Gangnam Style": 1
+      "Gangnam Style": 1,
+      "Shake The Snow Globe": 1,
+      "All I Want for Christmas Is You": 1
      },
      "totalRequests": 14
     }
