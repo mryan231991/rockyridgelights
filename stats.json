@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T01:51:04Z",
+ "updated": "2027-01-01T02:01:19Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -99,11 +99,11 @@
     "Noel (He Is Born)": 24,
     "You Make It Feel Like Christmas": 29,
     "Christmas Can can": 24,
-    "Uptown Funk": 28,
+    "Uptown Funk": 29,
     "Don't Start Now": 24,
     "Shut Up and Dance": 22,
     "John William Mashup": 18,
-    "Best of Wicked Part 1 Medley - Final": 24,
+    "Best of Wicked Part 1 Medley - Final": 25,
     "Queen Mashup": 22,
     "Danger Zone": 27,
     "Lets Groove": 20,
@@ -2096,7 +2096,9 @@
       "Shut Up and Dance": 1,
       "Taylor Swift Compilation": 1,
       "Believer": 1,
-      "Cold Heart (PNAU Remix)": 1
+      "Cold Heart (PNAU Remix)": 1,
+      "Uptown Funk": 1,
+      "Best of Wicked Part 1 Medley - Final": 1
      },
      "totalRequests": 14
     }
