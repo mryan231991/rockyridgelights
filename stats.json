@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T01:20:18Z",
+ "updated": "2027-01-01T01:30:34Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -64,10 +64,10 @@
    },
    "plays": {
     "How Far I'll Go from Moana": 35,
-    "KPOP Demon Hunters": 80,
+    "KPOP Demon Hunters": 81,
     "Feliz Navidad": 45,
     "All I Want for Christmas Is You": 54,
-    "PSA_Santa": 443,
+    "PSA_Santa": 444,
     "Little Drummer Boy": 29,
     "Santa Shark": 41,
     "Best of Frozen v2": 17,
@@ -83,7 +83,7 @@
     "Shake The Snow Globe": 28,
     "Taylor Swift Compilation": 32,
     "The Greatest Show": 36,
-    "9 to 5": 29,
+    "9 to 5": 30,
     "Magic": 33,
     "Dont stop the santa man": 39,
     "What Christmas Means to Me": 27,
@@ -113,7 +113,7 @@
     "Gangnam Style": 27,
     "Fireflies": 22,
     "let_it_go": 40,
-    "Best of Star Wars Medley": 25,
+    "Best of Star Wars Medley": 26,
     "Cold Heart (PNAU Remix)": 21,
     "do_you_want_to_build_a_snowman": 44,
     "some_things_never_change": 37,
@@ -2047,7 +2047,7 @@
       "do_you_want_to_build_a_snowman": 1,
       "in_summer": 1,
       "let_it_go": 1,
-      "PSA_Santa": 14,
+      "PSA_Santa": 15,
       "some_things_never_change": 2,
       "into_the_unknown": 1,
       "show_yourself": 1,
@@ -2055,7 +2055,7 @@
       "Encanto Compilation": 1,
       "Hot Chocolate": 4,
       "How Far I'll Go from Moana": 1,
-      "KPOP Demon Hunters": 2,
+      "KPOP Demon Hunters": 3,
       "Santa Shark": 1,
       "The Polar Express": 3,
       "You're Welcome": 2,
@@ -2090,7 +2090,9 @@
       "Lets Groove": 1,
       "Don't Start Now": 1,
       "Best of Michael Jackson": 1,
-      "Fireflies": 1
+      "Fireflies": 1,
+      "Best of Star Wars Medley": 1,
+      "9 to 5": 1
      },
      "totalRequests": 14
     }
