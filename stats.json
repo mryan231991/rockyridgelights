@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T01:30:34Z",
+ "updated": "2027-01-01T01:40:49Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -67,7 +67,7 @@
     "KPOP Demon Hunters": 81,
     "Feliz Navidad": 45,
     "All I Want for Christmas Is You": 54,
-    "PSA_Santa": 444,
+    "PSA_Santa": 445,
     "Little Drummer Boy": 29,
     "Santa Shark": 41,
     "Best of Frozen v2": 17,
@@ -81,7 +81,7 @@
     "Rudolph The Red-Nosed Reindeer": 49,
     "Sleigh Ride": 29,
     "Shake The Snow Globe": 28,
-    "Taylor Swift Compilation": 32,
+    "Taylor Swift Compilation": 33,
     "The Greatest Show": 36,
     "9 to 5": 30,
     "Magic": 33,
@@ -101,7 +101,7 @@
     "Christmas Can can": 24,
     "Uptown Funk": 28,
     "Don't Start Now": 24,
-    "Shut Up and Dance": 21,
+    "Shut Up and Dance": 22,
     "John William Mashup": 18,
     "Best of Wicked Part 1 Medley - Final": 24,
     "Queen Mashup": 22,
@@ -2047,7 +2047,7 @@
       "do_you_want_to_build_a_snowman": 1,
       "in_summer": 1,
       "let_it_go": 1,
-      "PSA_Santa": 15,
+      "PSA_Santa": 16,
       "some_things_never_change": 2,
       "into_the_unknown": 1,
       "show_yourself": 1,
@@ -2092,7 +2092,9 @@
       "Best of Michael Jackson": 1,
       "Fireflies": 1,
       "Best of Star Wars Medley": 1,
-      "9 to 5": 1
+      "9 to 5": 1,
+      "Shut Up and Dance": 1,
+      "Taylor Swift Compilation": 1
      },
      "totalRequests": 14
     }
