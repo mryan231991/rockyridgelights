@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T23:17:13Z",
+ "updated": "2027-01-01T23:27:28Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -9,13 +9,13 @@
     "Dance Mode": 42,
     "disney mashup": 12,
     "The Greatest Show": 18,
-    "You're Welcome": 10,
+    "You're Welcome": 11,
     "Best of Frozen v2": 3,
     "9 to 5": 17,
     "Santa Shark": 15,
     "Little Drummer Boy": 5,
     "Best of Michael Jackson": 11,
-    "The Polar Express": 13,
+    "The Polar Express": 14,
     "let_it_go": 10,
     "Hot Chocolate": 10,
     "Dont stop the santa man": 7,
@@ -45,7 +45,7 @@
     "Fireflies": 7,
     "Kid On Christmas (Innovative Version)": 6,
     "Step Into Christmas": 3,
-    "Sleigh Ride": 3,
+    "Sleigh Ride": 4,
     "Encanto Compilation": 9,
     "Queen Mashup": 5,
     "Lets Groove": 1,
@@ -67,19 +67,19 @@
     "KPOP Demon Hunters": 82,
     "Feliz Navidad": 45,
     "All I Want for Christmas Is You": 55,
-    "PSA_Santa": 452,
+    "PSA_Santa": 453,
     "Little Drummer Boy": 29,
     "Santa Shark": 41,
     "Best of Frozen v2": 17,
     "disney mashup": 39,
-    "You're Welcome": 41,
-    "The Polar Express": 69,
+    "You're Welcome": 42,
+    "The Polar Express": 70,
     "Hot Chocolate": 67,
     "Encanto Compilation": 49,
     "Dance Mode": 81,
     "Pirates": 38,
     "Rudolph The Red-Nosed Reindeer": 51,
-    "Sleigh Ride": 29,
+    "Sleigh Ride": 30,
     "Shake The Snow Globe": 28,
     "Taylor Swift Compilation": 33,
     "The Greatest Show": 36,
@@ -125,7 +125,7 @@
     "Santa Claus Is Comin' to Town": 8,
     "Jing Jing Jing": 6
    },
-   "totalRequests": 528,
+   "totalRequests": 531,
    "nights": {
     "2026-11-28": {
      "requests": {
@@ -2114,12 +2114,15 @@
       "All I Want for Christmas Is You": 1,
       "Hot Chocolate": 1,
       "do_you_want_to_build_a_snowman": 1,
-      "Dance Mode": 1
+      "Dance Mode": 1,
+      "Sleigh Ride": 1,
+      "The Polar Express": 1,
+      "You're Welcome": 1
      },
      "plays": {
       "frozen_heart": 1,
       "Fireflies": 1,
-      "PSA_Santa": 6,
+      "PSA_Santa": 7,
       "Rudolph The Red-Nosed Reindeer": 2,
       "Best of Star Wars Medley": 1,
       "Danger Zone": 1,
@@ -2139,9 +2142,12 @@
       "How Far I'll Go from Moana": 1,
       "KPOP Demon Hunters": 1,
       "Magic": 1,
-      "Merry Christmas": 1
+      "Merry Christmas": 1,
+      "Sleigh Ride": 1,
+      "The Polar Express": 1,
+      "You're Welcome": 1
      },
-     "totalRequests": 13
+     "totalRequests": 16
     }
    }
   }
