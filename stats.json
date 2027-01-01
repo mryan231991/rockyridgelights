@@ -1,12 +1,12 @@
 {
- "updated": "2027-01-01T00:08:35Z",
+ "updated": "2027-01-01T00:18:50Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
     "Feliz Navidad": 23,
     "All I Want for Christmas Is You": 29,
     "Taylor Swift Compilation": 15,
-    "Dance Mode": 39,
+    "Dance Mode": 40,
     "disney mashup": 11,
     "The Greatest Show": 18,
     "You're Welcome": 10,
@@ -17,10 +17,10 @@
     "Best of Michael Jackson": 11,
     "The Polar Express": 13,
     "let_it_go": 10,
-    "Hot Chocolate": 8,
+    "Hot Chocolate": 9,
     "Dont stop the santa man": 7,
     "Best of Star Wars Medley": 10,
-    "Danger Zone": 11,
+    "Danger Zone": 12,
     "do_you_want_to_build_a_snowman": 14,
     "some_things_never_change": 7,
     "Gangnam Style": 10,
@@ -67,16 +67,16 @@
     "KPOP Demon Hunters": 79,
     "Feliz Navidad": 45,
     "All I Want for Christmas Is You": 53,
-    "PSA_Santa": 438,
+    "PSA_Santa": 439,
     "Little Drummer Boy": 29,
     "Santa Shark": 41,
     "Best of Frozen v2": 17,
     "disney mashup": 38,
     "You're Welcome": 41,
     "The Polar Express": 68,
-    "Hot Chocolate": 64,
+    "Hot Chocolate": 65,
     "Encanto Compilation": 48,
-    "Dance Mode": 77,
+    "Dance Mode": 78,
     "Pirates": 38,
     "Rudolph The Red-Nosed Reindeer": 48,
     "Sleigh Ride": 29,
@@ -105,7 +105,7 @@
     "John William Mashup": 18,
     "Best of Wicked Part 1 Medley - Final": 24,
     "Queen Mashup": 22,
-    "Danger Zone": 26,
+    "Danger Zone": 27,
     "Lets Groove": 19,
     "Believer": 27,
     "Christmas Eve Sarajevo": 32,
@@ -125,7 +125,7 @@
     "Santa Claus Is Comin' to Town": 8,
     "Jing Jing Jing": 5
    },
-   "totalRequests": 509,
+   "totalRequests": 512,
    "nights": {
     "2026-11-28": {
      "requests": {
@@ -2030,27 +2030,28 @@
     },
     "2026-12-31": {
      "requests": {
-      "Dance Mode": 1,
+      "Dance Mode": 2,
       "Dont stop the santa man": 1,
       "Christmas Eve Sarajevo": 1,
       "when_i_am_older": 1,
       "You're Welcome": 1,
       "some_things_never_change": 1,
-      "Hot Chocolate": 1,
-      "The Polar Express": 1
+      "Hot Chocolate": 2,
+      "The Polar Express": 1,
+      "Danger Zone": 1
      },
      "plays": {
       "frozen_heart": 1,
       "do_you_want_to_build_a_snowman": 1,
       "in_summer": 1,
       "let_it_go": 1,
-      "PSA_Santa": 9,
+      "PSA_Santa": 10,
       "some_things_never_change": 2,
       "into_the_unknown": 1,
       "show_yourself": 1,
-      "Dance Mode": 2,
+      "Dance Mode": 3,
       "Encanto Compilation": 1,
-      "Hot Chocolate": 3,
+      "Hot Chocolate": 4,
       "How Far I'll Go from Moana": 1,
       "KPOP Demon Hunters": 1,
       "Santa Shark": 1,
@@ -2074,9 +2075,10 @@
       "Santa Claus Is Comin' to Town": 1,
       "Rudolph The Red-Nosed Reindeer": 1,
       "Feliz Navidad": 1,
-      "Little Drummer Boy": 1
+      "Little Drummer Boy": 1,
+      "Danger Zone": 1
      },
-     "totalRequests": 8
+     "totalRequests": 11
     }
    }
   }
