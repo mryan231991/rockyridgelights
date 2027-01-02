@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T01:30:31Z",
+ "updated": "2027-01-02T01:40:46Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -29,7 +29,7 @@
     "Believer": 15,
     "KPOP Demon Hunters": 37,
     "Uptown Funk": 10,
-    "How Far I'll Go from Moana": 6,
+    "How Far I'll Go from Moana": 7,
     "when_i_am_older": 6,
     "Shake The Snow Globe": 3,
     "Christmas Eve Sarajevo": 9,
@@ -46,7 +46,7 @@
     "Kid On Christmas (Innovative Version)": 6,
     "Step Into Christmas": 3,
     "Sleigh Ride": 4,
-    "Encanto Compilation": 9,
+    "Encanto Compilation": 10,
     "Queen Mashup": 5,
     "Lets Groove": 1,
     "It's Beginning To Look a Lot Like Christmas": 6,
@@ -63,11 +63,11 @@
     "Jing Jing Jing": 2
    },
    "plays": {
-    "How Far I'll Go from Moana": 36,
+    "How Far I'll Go from Moana": 37,
     "KPOP Demon Hunters": 82,
     "Feliz Navidad": 46,
     "All I Want for Christmas Is You": 56,
-    "PSA_Santa": 461,
+    "PSA_Santa": 463,
     "Little Drummer Boy": 30,
     "Santa Shark": 42,
     "Best of Frozen v2": 17,
@@ -75,7 +75,7 @@
     "You're Welcome": 42,
     "The Polar Express": 71,
     "Hot Chocolate": 68,
-    "Encanto Compilation": 49,
+    "Encanto Compilation": 50,
     "Dance Mode": 83,
     "Pirates": 38,
     "Rudolph The Red-Nosed Reindeer": 52,
@@ -125,7 +125,7 @@
     "Santa Claus Is Comin' to Town": 9,
     "Jing Jing Jing": 7
    },
-   "totalRequests": 540,
+   "totalRequests": 542,
    "nights": {
     "2026-11-28": {
      "requests": {
@@ -2123,12 +2123,14 @@
       "Best of Michael Jackson": 1,
       "Santa Shark": 1,
       "let_it_go": 1,
-      "Best of Wicked Part 1 Medley - Final": 1
+      "Best of Wicked Part 1 Medley - Final": 1,
+      "How Far I'll Go from Moana": 1,
+      "Encanto Compilation": 1
      },
      "plays": {
       "frozen_heart": 1,
       "Fireflies": 1,
-      "PSA_Santa": 15,
+      "PSA_Santa": 17,
       "Rudolph The Red-Nosed Reindeer": 3,
       "Best of Star Wars Medley": 1,
       "Danger Zone": 1,
@@ -2143,9 +2145,9 @@
       "into_the_unknown": 1,
       "show_yourself": 1,
       "Dance Mode": 4,
-      "Encanto Compilation": 1,
+      "Encanto Compilation": 2,
       "Hot Chocolate": 3,
-      "How Far I'll Go from Moana": 1,
+      "How Far I'll Go from Moana": 2,
       "KPOP Demon Hunters": 1,
       "Magic": 1,
       "Merry Christmas": 1,
@@ -2174,7 +2176,7 @@
       "Santa Shark": 1,
       "Best of Wicked Part 1 Medley - Final": 1
      },
-     "totalRequests": 25
+     "totalRequests": 27
     }
    }
   }
