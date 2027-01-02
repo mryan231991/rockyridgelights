@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T01:20:16Z",
+ "updated": "2027-01-02T01:30:31Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -16,7 +16,7 @@
     "Little Drummer Boy": 5,
     "Best of Michael Jackson": 12,
     "The Polar Express": 14,
-    "let_it_go": 10,
+    "let_it_go": 11,
     "Hot Chocolate": 10,
     "Dont stop the santa man": 7,
     "Best of Star Wars Medley": 11,
@@ -41,7 +41,7 @@
     "show_yourself": 1,
     "Rudolph The Red-Nosed Reindeer": 22,
     "Cold Heart (PNAU Remix)": 3,
-    "Best of Wicked Part 1 Medley - Final": 8,
+    "Best of Wicked Part 1 Medley - Final": 9,
     "Fireflies": 7,
     "Kid On Christmas (Innovative Version)": 6,
     "Step Into Christmas": 3,
@@ -103,7 +103,7 @@
     "Don't Start Now": 24,
     "Shut Up and Dance": 22,
     "John William Mashup": 18,
-    "Best of Wicked Part 1 Medley - Final": 25,
+    "Best of Wicked Part 1 Medley - Final": 26,
     "Queen Mashup": 22,
     "Danger Zone": 28,
     "Lets Groove": 20,
@@ -112,7 +112,7 @@
     "Best of Michael Jackson": 28,
     "Gangnam Style": 27,
     "Fireflies": 23,
-    "let_it_go": 41,
+    "let_it_go": 42,
     "Best of Star Wars Medley": 27,
     "Cold Heart (PNAU Remix)": 22,
     "do_you_want_to_build_a_snowman": 46,
@@ -125,7 +125,7 @@
     "Santa Claus Is Comin' to Town": 9,
     "Jing Jing Jing": 7
    },
-   "totalRequests": 538,
+   "totalRequests": 540,
    "nights": {
     "2026-11-28": {
      "requests": {
@@ -2121,7 +2121,9 @@
       "Candy Cane Lane": 1,
       "The Christmas Song": 1,
       "Best of Michael Jackson": 1,
-      "Santa Shark": 1
+      "Santa Shark": 1,
+      "let_it_go": 1,
+      "Best of Wicked Part 1 Medley - Final": 1
      },
      "plays": {
       "frozen_heart": 1,
@@ -2136,7 +2138,7 @@
       "All I Want for Christmas Is You": 2,
       "do_you_want_to_build_a_snowman": 2,
       "in_summer": 1,
-      "let_it_go": 1,
+      "let_it_go": 2,
       "some_things_never_change": 1,
       "into_the_unknown": 1,
       "show_yourself": 1,
@@ -2169,9 +2171,10 @@
       "Dont stop the santa man": 1,
       "What Christmas Means to Me": 1,
       "Best of Michael Jackson": 2,
-      "Santa Shark": 1
+      "Santa Shark": 1,
+      "Best of Wicked Part 1 Medley - Final": 1
      },
-     "totalRequests": 23
+     "totalRequests": 25
     }
    }
   }
