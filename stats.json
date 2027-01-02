@@ -1,20 +1,20 @@
 {
- "updated": "2027-01-02T01:10:01Z",
+ "updated": "2027-01-02T01:20:16Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
     "Feliz Navidad": 23,
     "All I Want for Christmas Is You": 30,
     "Taylor Swift Compilation": 15,
-    "Dance Mode": 43,
+    "Dance Mode": 44,
     "disney mashup": 13,
     "The Greatest Show": 18,
     "You're Welcome": 11,
     "Best of Frozen v2": 3,
     "9 to 5": 17,
-    "Santa Shark": 15,
+    "Santa Shark": 16,
     "Little Drummer Boy": 5,
-    "Best of Michael Jackson": 11,
+    "Best of Michael Jackson": 12,
     "The Polar Express": 14,
     "let_it_go": 10,
     "Hot Chocolate": 10,
@@ -67,16 +67,16 @@
     "KPOP Demon Hunters": 82,
     "Feliz Navidad": 46,
     "All I Want for Christmas Is You": 56,
-    "PSA_Santa": 460,
+    "PSA_Santa": 461,
     "Little Drummer Boy": 30,
-    "Santa Shark": 41,
+    "Santa Shark": 42,
     "Best of Frozen v2": 17,
     "disney mashup": 40,
     "You're Welcome": 42,
     "The Polar Express": 71,
     "Hot Chocolate": 68,
     "Encanto Compilation": 49,
-    "Dance Mode": 82,
+    "Dance Mode": 83,
     "Pirates": 38,
     "Rudolph The Red-Nosed Reindeer": 52,
     "Sleigh Ride": 31,
@@ -109,7 +109,7 @@
     "Lets Groove": 20,
     "Believer": 28,
     "Christmas Eve Sarajevo": 33,
-    "Best of Michael Jackson": 27,
+    "Best of Michael Jackson": 28,
     "Gangnam Style": 27,
     "Fireflies": 23,
     "let_it_go": 41,
@@ -125,7 +125,7 @@
     "Santa Claus Is Comin' to Town": 9,
     "Jing Jing Jing": 7
    },
-   "totalRequests": 535,
+   "totalRequests": 538,
    "nights": {
     "2026-11-28": {
      "requests": {
@@ -2114,17 +2114,19 @@
       "All I Want for Christmas Is You": 1,
       "Hot Chocolate": 1,
       "do_you_want_to_build_a_snowman": 1,
-      "Dance Mode": 2,
+      "Dance Mode": 3,
       "Sleigh Ride": 1,
       "The Polar Express": 1,
       "You're Welcome": 1,
       "Candy Cane Lane": 1,
-      "The Christmas Song": 1
+      "The Christmas Song": 1,
+      "Best of Michael Jackson": 1,
+      "Santa Shark": 1
      },
      "plays": {
       "frozen_heart": 1,
       "Fireflies": 1,
-      "PSA_Santa": 14,
+      "PSA_Santa": 15,
       "Rudolph The Red-Nosed Reindeer": 3,
       "Best of Star Wars Medley": 1,
       "Danger Zone": 1,
@@ -2138,7 +2140,7 @@
       "some_things_never_change": 1,
       "into_the_unknown": 1,
       "show_yourself": 1,
-      "Dance Mode": 3,
+      "Dance Mode": 4,
       "Encanto Compilation": 1,
       "Hot Chocolate": 3,
       "How Far I'll Go from Moana": 1,
@@ -2166,9 +2168,10 @@
       "You Make It Feel Like Christmas": 1,
       "Dont stop the santa man": 1,
       "What Christmas Means to Me": 1,
-      "Best of Michael Jackson": 1
+      "Best of Michael Jackson": 2,
+      "Santa Shark": 1
      },
-     "totalRequests": 20
+     "totalRequests": 23
     }
    }
   }
