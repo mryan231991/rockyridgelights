@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T23:58:13Z",
+ "updated": "2027-01-02T00:08:29Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -67,7 +67,7 @@
     "KPOP Demon Hunters": 82,
     "Feliz Navidad": 45,
     "All I Want for Christmas Is You": 55,
-    "PSA_Santa": 456,
+    "PSA_Santa": 457,
     "Little Drummer Boy": 30,
     "Santa Shark": 41,
     "Best of Frozen v2": 17,
@@ -80,7 +80,7 @@
     "Pirates": 38,
     "Rudolph The Red-Nosed Reindeer": 51,
     "Sleigh Ride": 31,
-    "Shake The Snow Globe": 28,
+    "Shake The Snow Globe": 29,
     "Taylor Swift Compilation": 33,
     "The Greatest Show": 36,
     "9 to 5": 32,
@@ -90,7 +90,7 @@
     "Merry Christmas": 34,
     "December": 30,
     "Candy Cane Lane": 39,
-    "Step Into Christmas": 33,
+    "Step Into Christmas": 34,
     "Sounding Joy": 25,
     "Kid On Christmas (Innovative Version)": 38,
     "The Christmas Song": 36,
@@ -108,7 +108,7 @@
     "Danger Zone": 28,
     "Lets Groove": 20,
     "Believer": 28,
-    "Christmas Eve Sarajevo": 32,
+    "Christmas Eve Sarajevo": 33,
     "Best of Michael Jackson": 26,
     "Gangnam Style": 27,
     "Fireflies": 23,
@@ -2124,7 +2124,7 @@
      "plays": {
       "frozen_heart": 1,
       "Fireflies": 1,
-      "PSA_Santa": 10,
+      "PSA_Santa": 11,
       "Rudolph The Red-Nosed Reindeer": 2,
       "Best of Star Wars Medley": 1,
       "Danger Zone": 1,
@@ -2152,7 +2152,10 @@
       "Candy Cane Lane": 1,
       "The Christmas Song": 1,
       "Light Of Christmas": 1,
-      "Kid On Christmas (Innovative Version)": 1
+      "Kid On Christmas (Innovative Version)": 1,
+      "Shake The Snow Globe": 1,
+      "Step Into Christmas": 1,
+      "Christmas Eve Sarajevo": 1
      },
      "totalRequests": 19
     }
