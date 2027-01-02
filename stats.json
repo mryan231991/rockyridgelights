@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T00:49:30Z",
+ "updated": "2027-01-02T00:59:46Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -67,7 +67,7 @@
     "KPOP Demon Hunters": 82,
     "Feliz Navidad": 46,
     "All I Want for Christmas Is You": 56,
-    "PSA_Santa": 459,
+    "PSA_Santa": 460,
     "Little Drummer Boy": 30,
     "Santa Shark": 41,
     "Best of Frozen v2": 17,
@@ -85,8 +85,8 @@
     "The Greatest Show": 36,
     "9 to 5": 32,
     "Magic": 34,
-    "Dont stop the santa man": 39,
-    "What Christmas Means to Me": 27,
+    "Dont stop the santa man": 40,
+    "What Christmas Means to Me": 28,
     "Merry Christmas": 34,
     "December": 31,
     "Candy Cane Lane": 40,
@@ -2124,7 +2124,7 @@
      "plays": {
       "frozen_heart": 1,
       "Fireflies": 1,
-      "PSA_Santa": 13,
+      "PSA_Santa": 14,
       "Rudolph The Red-Nosed Reindeer": 3,
       "Best of Star Wars Medley": 1,
       "Danger Zone": 1,
@@ -2163,7 +2163,9 @@
       "Sounding Joy": 1,
       "It's Beginning To Look a Lot Like Christmas": 1,
       "Santa Claus Is Comin' to Town": 1,
-      "You Make It Feel Like Christmas": 1
+      "You Make It Feel Like Christmas": 1,
+      "Dont stop the santa man": 1,
+      "What Christmas Means to Me": 1
      },
      "totalRequests": 19
     }
