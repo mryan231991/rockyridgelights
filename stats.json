@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T00:08:29Z",
+ "updated": "2027-01-02T00:18:44Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -88,7 +88,7 @@
     "Dont stop the santa man": 39,
     "What Christmas Means to Me": 27,
     "Merry Christmas": 34,
-    "December": 30,
+    "December": 31,
     "Candy Cane Lane": 39,
     "Step Into Christmas": 34,
     "Sounding Joy": 25,
@@ -96,7 +96,7 @@
     "The Christmas Song": 36,
     "It's Beginning To Look a Lot Like Christmas": 34,
     "Light Of Christmas": 31,
-    "Noel (He Is Born)": 24,
+    "Noel (He Is Born)": 25,
     "You Make It Feel Like Christmas": 29,
     "Christmas Can can": 24,
     "Uptown Funk": 29,
@@ -2155,7 +2155,9 @@
       "Kid On Christmas (Innovative Version)": 1,
       "Shake The Snow Globe": 1,
       "Step Into Christmas": 1,
-      "Christmas Eve Sarajevo": 1
+      "Christmas Eve Sarajevo": 1,
+      "December": 1,
+      "Noel (He Is Born)": 1
      },
      "totalRequests": 19
     }
