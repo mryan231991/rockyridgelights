@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T00:18:44Z",
+ "updated": "2027-01-02T00:29:00Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -65,9 +65,9 @@
    "plays": {
     "How Far I'll Go from Moana": 36,
     "KPOP Demon Hunters": 82,
-    "Feliz Navidad": 45,
+    "Feliz Navidad": 46,
     "All I Want for Christmas Is You": 55,
-    "PSA_Santa": 457,
+    "PSA_Santa": 458,
     "Little Drummer Boy": 30,
     "Santa Shark": 41,
     "Best of Frozen v2": 17,
@@ -91,14 +91,14 @@
     "December": 31,
     "Candy Cane Lane": 39,
     "Step Into Christmas": 34,
-    "Sounding Joy": 25,
+    "Sounding Joy": 26,
     "Kid On Christmas (Innovative Version)": 38,
     "The Christmas Song": 36,
     "It's Beginning To Look a Lot Like Christmas": 34,
     "Light Of Christmas": 31,
     "Noel (He Is Born)": 25,
     "You Make It Feel Like Christmas": 29,
-    "Christmas Can can": 24,
+    "Christmas Can can": 25,
     "Uptown Funk": 29,
     "Don't Start Now": 24,
     "Shut Up and Dance": 22,
@@ -2124,7 +2124,7 @@
      "plays": {
       "frozen_heart": 1,
       "Fireflies": 1,
-      "PSA_Santa": 11,
+      "PSA_Santa": 12,
       "Rudolph The Red-Nosed Reindeer": 2,
       "Best of Star Wars Medley": 1,
       "Danger Zone": 1,
@@ -2157,7 +2157,10 @@
       "Step Into Christmas": 1,
       "Christmas Eve Sarajevo": 1,
       "December": 1,
-      "Noel (He Is Born)": 1
+      "Noel (He Is Born)": 1,
+      "Christmas Can can": 1,
+      "Feliz Navidad": 1,
+      "Sounding Joy": 1
      },
      "totalRequests": 19
     }
