@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T00:29:00Z",
+ "updated": "2027-01-02T00:39:15Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -66,8 +66,8 @@
     "How Far I'll Go from Moana": 36,
     "KPOP Demon Hunters": 82,
     "Feliz Navidad": 46,
-    "All I Want for Christmas Is You": 55,
-    "PSA_Santa": 458,
+    "All I Want for Christmas Is You": 56,
+    "PSA_Santa": 459,
     "Little Drummer Boy": 30,
     "Santa Shark": 41,
     "Best of Frozen v2": 17,
@@ -89,12 +89,12 @@
     "What Christmas Means to Me": 27,
     "Merry Christmas": 34,
     "December": 31,
-    "Candy Cane Lane": 39,
+    "Candy Cane Lane": 40,
     "Step Into Christmas": 34,
     "Sounding Joy": 26,
     "Kid On Christmas (Innovative Version)": 38,
     "The Christmas Song": 36,
-    "It's Beginning To Look a Lot Like Christmas": 34,
+    "It's Beginning To Look a Lot Like Christmas": 35,
     "Light Of Christmas": 31,
     "Noel (He Is Born)": 25,
     "You Make It Feel Like Christmas": 29,
@@ -2124,14 +2124,14 @@
      "plays": {
       "frozen_heart": 1,
       "Fireflies": 1,
-      "PSA_Santa": 12,
+      "PSA_Santa": 13,
       "Rudolph The Red-Nosed Reindeer": 2,
       "Best of Star Wars Medley": 1,
       "Danger Zone": 1,
       "9 to 5": 2,
       "disney mashup": 1,
       "Jing Jing Jing": 2,
-      "All I Want for Christmas Is You": 1,
+      "All I Want for Christmas Is You": 2,
       "do_you_want_to_build_a_snowman": 2,
       "in_summer": 1,
       "let_it_go": 1,
@@ -2149,7 +2149,7 @@
       "The Polar Express": 2,
       "You're Welcome": 1,
       "Little Drummer Boy": 1,
-      "Candy Cane Lane": 1,
+      "Candy Cane Lane": 2,
       "The Christmas Song": 1,
       "Light Of Christmas": 1,
       "Kid On Christmas (Innovative Version)": 1,
@@ -2160,7 +2160,8 @@
       "Noel (He Is Born)": 1,
       "Christmas Can can": 1,
       "Feliz Navidad": 1,
-      "Sounding Joy": 1
+      "Sounding Joy": 1,
+      "It's Beginning To Look a Lot Like Christmas": 1
      },
      "totalRequests": 19
     }
