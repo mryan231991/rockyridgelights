@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T00:39:15Z",
+ "updated": "2027-01-02T00:49:30Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -74,11 +74,11 @@
     "disney mashup": 39,
     "You're Welcome": 42,
     "The Polar Express": 71,
-    "Hot Chocolate": 67,
+    "Hot Chocolate": 68,
     "Encanto Compilation": 49,
     "Dance Mode": 82,
     "Pirates": 38,
-    "Rudolph The Red-Nosed Reindeer": 51,
+    "Rudolph The Red-Nosed Reindeer": 52,
     "Sleigh Ride": 31,
     "Shake The Snow Globe": 29,
     "Taylor Swift Compilation": 33,
@@ -97,7 +97,7 @@
     "It's Beginning To Look a Lot Like Christmas": 35,
     "Light Of Christmas": 31,
     "Noel (He Is Born)": 25,
-    "You Make It Feel Like Christmas": 29,
+    "You Make It Feel Like Christmas": 30,
     "Christmas Can can": 25,
     "Uptown Funk": 29,
     "Don't Start Now": 24,
@@ -122,7 +122,7 @@
     "show_yourself": 29,
     "frozen_heart": 34,
     "into_the_unknown": 30,
-    "Santa Claus Is Comin' to Town": 8,
+    "Santa Claus Is Comin' to Town": 9,
     "Jing Jing Jing": 7
    },
    "totalRequests": 534,
@@ -2125,7 +2125,7 @@
       "frozen_heart": 1,
       "Fireflies": 1,
       "PSA_Santa": 13,
-      "Rudolph The Red-Nosed Reindeer": 2,
+      "Rudolph The Red-Nosed Reindeer": 3,
       "Best of Star Wars Medley": 1,
       "Danger Zone": 1,
       "9 to 5": 2,
@@ -2140,7 +2140,7 @@
       "show_yourself": 1,
       "Dance Mode": 3,
       "Encanto Compilation": 1,
-      "Hot Chocolate": 2,
+      "Hot Chocolate": 3,
       "How Far I'll Go from Moana": 1,
       "KPOP Demon Hunters": 1,
       "Magic": 1,
@@ -2161,7 +2161,9 @@
       "Christmas Can can": 1,
       "Feliz Navidad": 1,
       "Sounding Joy": 1,
-      "It's Beginning To Look a Lot Like Christmas": 1
+      "It's Beginning To Look a Lot Like Christmas": 1,
+      "Santa Claus Is Comin' to Town": 1,
+      "You Make It Feel Like Christmas": 1
      },
      "totalRequests": 19
     }
