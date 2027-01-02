@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T00:59:46Z",
+ "updated": "2027-01-02T01:10:01Z",
  "seasons": {
   "christmas-2026": {
    "requests": {
@@ -7,7 +7,7 @@
     "All I Want for Christmas Is You": 30,
     "Taylor Swift Compilation": 15,
     "Dance Mode": 43,
-    "disney mashup": 12,
+    "disney mashup": 13,
     "The Greatest Show": 18,
     "You're Welcome": 11,
     "Best of Frozen v2": 3,
@@ -71,7 +71,7 @@
     "Little Drummer Boy": 30,
     "Santa Shark": 41,
     "Best of Frozen v2": 17,
-    "disney mashup": 39,
+    "disney mashup": 40,
     "You're Welcome": 42,
     "The Polar Express": 71,
     "Hot Chocolate": 68,
@@ -109,7 +109,7 @@
     "Lets Groove": 20,
     "Believer": 28,
     "Christmas Eve Sarajevo": 33,
-    "Best of Michael Jackson": 26,
+    "Best of Michael Jackson": 27,
     "Gangnam Style": 27,
     "Fireflies": 23,
     "let_it_go": 41,
@@ -125,7 +125,7 @@
     "Santa Claus Is Comin' to Town": 9,
     "Jing Jing Jing": 7
    },
-   "totalRequests": 534,
+   "totalRequests": 535,
    "nights": {
     "2026-11-28": {
      "requests": {
@@ -2109,7 +2109,7 @@
       "Best of Star Wars Medley": 1,
       "Danger Zone": 1,
       "9 to 5": 2,
-      "disney mashup": 1,
+      "disney mashup": 2,
       "Jing Jing Jing": 1,
       "All I Want for Christmas Is You": 1,
       "Hot Chocolate": 1,
@@ -2129,7 +2129,7 @@
       "Best of Star Wars Medley": 1,
       "Danger Zone": 1,
       "9 to 5": 2,
-      "disney mashup": 1,
+      "disney mashup": 2,
       "Jing Jing Jing": 2,
       "All I Want for Christmas Is You": 2,
       "do_you_want_to_build_a_snowman": 2,
@@ -2165,9 +2165,10 @@
       "Santa Claus Is Comin' to Town": 1,
       "You Make It Feel Like Christmas": 1,
       "Dont stop the santa man": 1,
-      "What Christmas Means to Me": 1
+      "What Christmas Means to Me": 1,
+      "Best of Michael Jackson": 1
      },
-     "totalRequests": 19
+     "totalRequests": 20
     }
    }
   }
